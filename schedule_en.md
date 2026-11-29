@@ -16,7 +16,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 12:45. "Teremky". 0-10 Unranked Tournament.
+* 12:30. "Teremky". 0-15 Ranked Tournament.
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
