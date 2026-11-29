@@ -16,7 +16,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 12:30. "Teremky". 0-15 Ranked Tournament.
+* 12:30 - 15:30. "Teremky". 0-15 Ranked Tournament. [Sign up](https://teremky.club/tournaments).
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
@@ -121,6 +121,7 @@
 * 10:30. "Orion". Unranked Tournament for beginners who have never had a UTTF rating.
 * 11:00. "Quiks". 0-15 Ranked Tournament.
 * 11:00. "Start". Unranked Tournament (beginners, amateurs).
+* 14:00 - 17:00, December 6. "Teremky". Charity Tournament. [Sign up](https://teremky.club/tournaments).
 * 15:00. "Gourmet". 0-10 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
 * 15:00. "Orion". 0-10 Ranked Tournament.
