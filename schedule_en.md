@@ -61,7 +61,6 @@
 * 19:00. "Orion". 0-15 Unranked Tournament.
 * 19:15 - 23:00. "Raketka". Coach-Guided Matches (Monday and Thursday group).
 * 20:15. "Club 17". Tournament.
-  * November 26: 0-60 Ranked Tournament.
 
 <h3 id="friday">Friday</h3>
 
@@ -69,7 +68,6 @@
 * 11:00 - 15:00. "Orion". Ladder.
 * 17:00 - 19:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
-* 17:15, November 27. "Leader (RC)". 0-100 Ranked Tournament "TOP-12 Leader".
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00 - 20:30. "Himars". Coach-Guided Matches.
 * 18:00. "Quiks". 0-5 Ranked Tournament.
@@ -83,7 +81,6 @@
 
 * 08:00. "Spin Up" (at "Himars"). League 1. 10-30 Ranked Tournament. Prior registration is mandatory.
 * 08:00. "Spin Up" (at "Quiks"). League 2. 0-10 Ranked Tournament. Prior registration is mandatory.
-* 09:30, November 28. "Gatne, SC" (Yurivka). Children's [Charity Tournament](assets/temp/2026-11-28-Yurivka.jpg) in memory of Viktor Shvets.
 * 10:00. "Gourmet". 0-25 Ranked Tournament.
 * 10:00. "Grand-Prix". 0-20 Ranked Tournament. Prior registration is mandatory.
 * 10:00. "Leader (RC)". Children's Tournament (up to 17 years old inclusive). Three difficulty levels (the challenging level is 0-100 Ranked Tournament, two others are unranked). Fee — ₴250. Gifts for all participants.
@@ -110,11 +107,8 @@
 <h3 id="sunday">Sunday</h3>
 
 * 10:00 - 14:00. "Drahomanov University Sports Complex". Ladder.
-* 10:00, November 29. "Gatne, SC" (Yurivka). Kyiv Oblast Championship for children born in 2014 and younger. [Source](https://www.facebook.com/share/p/1MpZdjhdJy/).
 * 10:00. "Gourmet". 0-40 Ranked Tournament.
-* 10:00, November 29. "Leader (RC)". 0-15 Ranked Tournament.
 * 10:00. "Raketka". Ranked Tournament.
-  * November 29: 0-15 and 0-40 Ranked Tournaments will start at the same time.
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:30. "Orion". 0-100 Ranked Tournament.
@@ -129,5 +123,3 @@
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00. "Club 17". Tournament.
-  * November 29: Doubles Tournament.
-* 19:00 - 22:00, November 29. "KUTT". Ladder.
