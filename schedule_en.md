@@ -129,3 +129,4 @@
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00. "Club 17". Tournament.
   * November 29: Doubles Tournament.
+* 19:00 - 22:00, November 29. "KUTT". Ladder.
