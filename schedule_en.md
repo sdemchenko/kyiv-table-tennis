@@ -16,7 +16,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 12:30 - 15:30. "Teremky". 0-15 Ranked Tournament. [Sign up](https://teremky.club/tournaments).
+* 12:30 - 15:30. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
@@ -42,8 +42,8 @@
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Monday, Wednesday, Friday group).
 * 19:15 - 23:00. "Raketka". Coach-Guided Matches (Wednesday and Saturday group).
-* 19:30. "Sports School #21". 0-100 Unranked Tournament, everyone plays everyone in best‑of‑five matches.
-* 20:00. "Tviy Tennis". 0-20 Unranked Tournament. Prior registration is mandatory.
+* 19:30. "Sports School #21". 0-100 Unranked Tournament, round-robin in best‑of‑five matches.
+* 20:00. "Tviy Tennis". 0-20 Unranked Tournament. Pre-registration required.
 
 <h3 id="thursday">Thursday</h3>
 
@@ -71,7 +71,7 @@
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00 - 20:30. "Himars". Coach-Guided Matches.
 * 18:00. "Quiks". 0-5 Ranked Tournament.
-* 18:00. "Sports School #21". 0-100 Unranked Tournament, everyone plays everyone in best‑of‑five matches.
+* 18:00. "Sports School #21". 0-100 Unranked Tournament, round-robin in best‑of‑five matches.
 * 18:00 - 22:30. "Volia". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Monday, Wednesday, Friday group).
@@ -79,18 +79,18 @@
 
 <h3 id="saturday">Saturday</h3>
 
-* 08:00. "Spin Up" (at "Himars"). League 1. 10-30 Ranked Tournament. Prior registration is mandatory.
-* 08:00. "Spin Up" (at "Quiks"). League 2. 0-10 Ranked Tournament. Prior registration is mandatory.
+* 08:00. "Spin Up" (at "Himars"). League 1. 10-30 Ranked Tournament. Pre-registration required.
+* 08:00. "Spin Up" (at "Quiks"). League 2. 0-10 Ranked Tournament. Pre-registration required.
 * 10:00. "Gourmet". 0-25 Ranked Tournament.
-* 10:00. "Grand-Prix". 0-20 Ranked Tournament. Prior registration is mandatory.
-* 10:00. "Leader (RC)". Children's Tournament (up to 17 years old inclusive). Three difficulty levels (the challenging level is 0-100 Ranked Tournament, two others are unranked). Fee — ₴250. Gifts for all participants.
+* 10:00. "Grand-Prix". 0-20 Ranked Tournament. Pre-registration required.
+* 10:00. "Leader (RC)". Children's Tournament (ages 17 and under). Three difficulty levels (the challenging level is 0-100 Ranked Tournament, the other two are unranked). Fee — ₴250. Gifts for all participants.
 * 10:00 - 12:00. "Leader (Sports School)". Ladder (Tuesday, Thursday, Saturday group).
 * 10:00. "Top Spin (Brovary)". 0-40 Ranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:05. "Breiks". 0-100 Ranked Tournament.
 * 10:30. "Orion". 0-30 Ranked Tournament.
 * 10:30. "Orion". 0-5 Ranked Tournament.
-* 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Prior registration is mandatory.
+* 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
   * December 5: ❌
 * 11:10. "Himars". 0-100 Ranked Tournament.
@@ -116,7 +116,7 @@
 * 10:30. "Orion". Unranked Tournament for beginners who have never had a UTTF rating.
 * 11:00. "Quiks". 0-15 Ranked Tournament.
 * 11:00. "Start". Unranked Tournament (beginners, amateurs).
-* 14:00 - 17:00, December 6. "Teremky". Charity Tournament. [Sign up](https://teremky.club/tournaments).
+* 14:00 - 17:00, December 6. "Teremky". Charity Tournament. Pre-registration required.
 * 15:00. "Gourmet". 0-10 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
 * 15:00. "Orion". 0-10 Ranked Tournament.
