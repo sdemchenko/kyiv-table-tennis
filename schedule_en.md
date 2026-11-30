@@ -116,6 +116,7 @@
 * 10:30. "Orion". Unranked Tournament for beginners who have never had a UTTF rating.
 * 11:00. "Quiks". 0-15 Ranked Tournament.
 * 11:00. "Start". Unranked Tournament (beginners, amateurs).
+* 13:00, December 6. "TT Republic". 0-100 Charity Unranked Tournament. [Details](assets/temp/2026-12-06-tt-republic.jpg).
 * 14:00 - 17:00, December 6. "Teremky". Charity Tournament. Pre-registration required.
 * 15:00. "Gourmet". 0-10 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
