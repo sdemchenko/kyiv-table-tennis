@@ -170,9 +170,6 @@ div#newsContainer > div:first-child { margin-top: 0.2rem; }
 
 details > summary {
     list-style: none;
-    -webkit-user-select: none; /* Safari */
-    -ms-user-select: none; /* IE 10 and IE 11 */
-    user-select: none; /* Standard syntax */
 }
 summary::-webkit-details-marker { display: none; }
 summary::before {
