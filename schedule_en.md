@@ -93,6 +93,7 @@
 * 10:00. "Top Spin (Brovary)". 0-40 Ranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:05. "Breiks". 0-100 Ranked Tournament.
+* 10:30, December 5. "Gatne, SC" (Yurivka). 0-15 Charity Ranked Tournament. Prior registration is mandatory.
 * 10:30. "Orion". 0-30 Ranked Tournament.
 * 10:30. "Orion". 0-5 Ranked Tournament.
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
