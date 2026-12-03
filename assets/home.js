@@ -467,7 +467,7 @@ function configureSharePlaceSearch() {
     const $search = $('#sharePlaceSearch');
     if (!$search.length || !$.ui || !$.ui.autocomplete) return;
 
-    const labels = getsharePlaceLabels();
+    const labels = getSharePlaceLabels();
 
     $search.autocomplete({
         minLength: 1,
@@ -498,7 +498,7 @@ function configureSharePlaceSearch() {
         select: function (event, ui) {
             event.preventDefault();
             $search.val(ui.item.place.title);
-            selectsharePlace(ui.item.place);
+            selectSharePlace(ui.item.place);
         },
         focus: function (event, ui) {
             event.preventDefault();
@@ -521,7 +521,7 @@ function configureSharePlaceSearch() {
     $('#sharePlaceCopy').on('click', function () {
         const url = $('#sharePlaceLink').val();
         const placeId = $('#sharePlace').data('selectedPlaceId');
-        if (url) copysharePlaceUrl(url, placeId);
+        if (url) copySharePlaceUrl(url, placeId);
     });
 
     if (location.hash) {
@@ -529,42 +529,42 @@ function configureSharePlaceSearch() {
     }
 }
 
-function selectsharePlace(place) {
-    const url = makesharePlaceUrl(place.id);
+function selectSharePlace(place) {
+    const url = makeSharePlaceUrl(place.id);
     history.replaceState(null, '', '#' + place.id);
     $('#sharePlace').data('selectedPlaceId', place.id);
     $('#sharePlaceLink').val(url);
     $('#sharePlaceSelected').prop('hidden', false);
 
-    copysharePlaceUrl(url, place.id).then(copied => {
+    copySharePlaceUrl(url, place.id).then(copied => {
         if (copied) {
     highlightSharedPlace(place.id);
         }
     });
 }
 
-function makesharePlaceUrl(placeId) {
+function makeSharePlaceUrl(placeId) {
     const url = new URL(window.location.href);
     url.hash = placeId;
     return url.toString();
 }
 
-function copysharePlaceUrl(url, placeId) {
-    const labels = getsharePlaceLabels();
+function copySharePlaceUrl(url, placeId) {
+    const labels = getSharePlaceLabels();
 
     if (navigator.clipboard && window.isSecureContext) {
         return navigator.clipboard.writeText(url)
             .then(() => {
-                showsharePlaceStatus(labels.copied, placeId);
+                showSharePlaceStatus(labels.copied, placeId);
                 return true;
             })
-            .catch(() => fallbackCopysharePlaceUrl(url, labels, placeId));
+            .catch(() => fallbackCopySharePlaceUrl(url, labels, placeId));
     }
 
-    return Promise.resolve(fallbackCopysharePlaceUrl(url, labels, placeId));
+    return Promise.resolve(fallbackCopySharePlaceUrl(url, labels, placeId));
 }
 
-function fallbackCopysharePlaceUrl(url, labels, placeId) {
+function fallbackCopySharePlaceUrl(url, labels, placeId) {
     const input = document.getElementById('sharePlaceLink');
     if (!input) return false;
 
@@ -574,16 +574,16 @@ function fallbackCopysharePlaceUrl(url, labels, placeId) {
 
     try {
         const copied = document.execCommand('copy');
-        showsharePlaceStatus(copied ? labels.copied : labels.copyManually, copied ? placeId : null);
+        showSharePlaceStatus(copied ? labels.copied : labels.copyManually, copied ? placeId : null);
         input.blur();
         return copied;
     } catch (e) {
-        showsharePlaceStatus(labels.copyManually, null);
+        showSharePlaceStatus(labels.copyManually, null);
         return false;
     }
 }
 
-function showsharePlaceStatus(message, placeId) {
+function showSharePlaceStatus(message, placeId) {
     $('#sharePlaceStatus').text(message);
 
     if (placeId) {
@@ -610,7 +610,7 @@ function highlightSharedPlace(placeId) {
 }
 
 function showSharedPlaceCopyBadge() {
-    const labels = getsharePlaceLabels();
+    const labels = getSharePlaceLabels();
     const $toast = $('#sharePlaceToast');
     if (!$toast.length) return;
 
@@ -726,7 +726,7 @@ function getCurrentLanguage() {
     return isUkrainian() ? 'uk' : 'en';
 }
 
-function getsharePlaceLabels() {
+function getSharePlaceLabels() {
     return isUkrainian()
         ? {
             club: 'клуб',
