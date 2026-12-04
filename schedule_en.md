@@ -104,6 +104,7 @@
 * 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
 * 15:00. "Quiks". 0-10 Ranked Tournament.
+  * December 5: 0-35 Ranked Tournament.
 * 16:00 - 18:00. "Pechersk". Ladder.
 * 18:00. "Gourmet". 0-15 Ranked Tournament.
 * 18:00 - 22:30. "Volia". Ladder.
