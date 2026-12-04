@@ -234,10 +234,22 @@ window.PLACE_ALIASES = [
         aliases: ["Спаська 13", "Спасская 13", "Spaska 13"]
     },
     {
+        id: "place-sc-gatne",
+        type: club,
+        title: {uk: "SC Gatne", en: "SC Gatne"},
+        aliases: ["Гатне", "Hatne", "Sport Club Gatne", "Sports Club Gatne", "Спортклуб Gatne", "Спорт клуб Gatne"]
+    },
+    {
         id: "place-setka-cup",
         type: club,
         title: {uk: "Setka Cup", en: "Setka Cup"},
         aliases: ["Сітка Кап", "Сетка Кап"]
+    },
+    {
+        id: "place-solomyanka",
+        type: club,
+        title: {uk: "Соломʼянка", en: "Solomyanka"},
+        aliases: ["Солом'янка", "Solomianka", "Соломенка"]
     },
     {
         id: "place-spin-up",
