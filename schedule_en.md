@@ -6,11 +6,11 @@
 * 17:00 - 19:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
-* 18:00 - 20:30. "Himars". Match Play Group.
+* 18:00 - 20:30. "Himars". Match Play.
 * 18:00 - 22:30. "Volia". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Mon, Wed, Fri).
-* 19:15 - 23:00. "Raketka". Match Play Group (Mon & Thu).
+* 19:15 - 23:00. "Raketka". Match Play (Mon & Thu).
 
 <h3 id="tuesday">Tuesday</h3>
 
@@ -20,13 +20,13 @@
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
-* 18:00 - 20:30. "Himars". Match Play Group.
+* 18:00 - 20:30. "Himars". Match Play.
 * 18:00 - 22:30. "Volia". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 19:00. "Orion". 0-40 Ranked Tournament.
 * 19:00. "Orion". 0-10 Unranked Tournament.
-* 19:15 - 23:00. "Raketka". Match Play Group (Tue & Fri).
+* 19:15 - 23:00. "Raketka". Match Play (Tue & Fri).
 
 <h3 id="wednesday">Wednesday</h3>
 
@@ -41,7 +41,7 @@
 * 18:10. "Himars". 0-50 Ranked Tournament.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Mon, Wed, Fri).
-* 19:15 - 23:00. "Raketka". Match Play Group (Wed & Sat).
+* 19:15 - 23:00. "Raketka". Match Play (Wed & Sat).
 * 19:30. "Sports School #21". 0-100 Unranked Tournament, round-robin, best‑of‑five matches.
 * 20:00. "Tviy Tennis". 0-20 Unranked Tournament. Pre-registration required.
 
@@ -52,14 +52,14 @@
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
-* 18:00 - 20:30. "Himars". Match Play Group.
+* 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-15 Ranked Tournament.
 * 18:30. "Volia". 0-45 Ranked Tournament.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 19:00. "Orion". 0-50 Ranked Tournament.
 * 19:00. "Orion". 0-15 Unranked Tournament.
-* 19:15 - 23:00. "Raketka". Match Play Group (Mon & Thu).
+* 19:15 - 23:00. "Raketka". Match Play (Mon & Thu).
 * 20:15. "Club 17". Tournament.
   * December 3: 0-60 Unranked Tournament
   * December 10: 0-60 Ranked Tournament
@@ -73,13 +73,13 @@
 * 17:00 - 19:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
-* 18:00 - 20:30. "Himars". Match Play Group.
+* 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-5 Ranked Tournament.
 * 18:00. "Sports School #21". 0-100 Unranked Tournament, round-robin, best‑of‑five matches.
 * 18:00 - 22:30. "Volia". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Mon, Wed, Fri).
-* 19:15 - 23:00. "Raketka". Match Play Group (Tue & Fri).
+* 19:15 - 23:00. "Raketka". Match Play (Tue & Fri).
 
 <h3 id="saturday">Saturday</h3>
 
@@ -110,7 +110,7 @@
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
-* 19:15 - 23:00. "Raketka". Match Play Group (Wed & Sat).
+* 19:15 - 23:00. "Raketka". Match Play (Wed & Sat).
 
 <h3 id="sunday">Sunday</h3>
 

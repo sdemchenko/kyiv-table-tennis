@@ -30,7 +30,7 @@ The schedule is organized by day of the week (Monday-Sunday). Each entry follows
 
 Event types:
 - "Гра на столи" / "Ladder games" - Informal play where players rotate tables based on wins.
-- "Ігрова група" / "Match Play Group" - Informal play where players rotate as told by coaches. The first part of the session is usually practice.
+- "Ігрова група" / "Match Play" - Informal play where players rotate as told by coaches. The first part of the session is usually practice.
 - "Рейтинговий турнір X-Y" / "Ranked tournament X-Y" - Official tournament affecting UTTF rating, for players rated X to Y.
 - "Нерейтинговий турнір X-Y" / "Unranked tournament X-Y" - Casual tournament, no rating impact.
 
