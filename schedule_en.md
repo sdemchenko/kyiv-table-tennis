@@ -89,7 +89,7 @@
 * 10:00. "Grand-Prix". 0-20 Ranked Tournament. Pre-registration required.
 * 10:00. "Leader (RC)". Children's Tournament (ages 17 and under). Three skill levels (advanced is a 0-100 Ranked Tournament; the other two are unranked). Fee — ₴250. Gifts for all participants.
 * 10:00 - 12:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
-* 10:00, December 5. "Solomyanka". 0-100 Unranked Tournament.
+* 10:00, December 5. "Solomyanka". 0-100 Unranked Tournament. Pre-registration required.
 * 10:00. "Top Spin (Brovary)". 0-40 Ranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:05. "Breiks". 0-100 Ranked Tournament.
