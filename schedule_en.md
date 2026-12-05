@@ -123,6 +123,7 @@
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:30. "Orion". Unranked Tournament for beginners who have never had a UTTF rating.
+* 11:00, December 6. "Leader (Sports School)". Charity Tournament dedicated to the Day of AFU. [Details](https://www.facebook.com/share/p/1CYZzR4rhs/).
 * 11:00. "Quiks". 0-15 Ranked Tournament.
 * 11:00. "Start". 0-100 Unranked Tournament.
 * 12:00 - 17:00, December 6. "Drahomanov University Sports Complex". Charity Tournament dedicated to the Day of the Armed Forces of Ukraine. Donation of ₴500 or more.
