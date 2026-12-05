@@ -121,6 +121,7 @@
 * 10:00. "Raketka". Ranked Tournament.
   * December 6: ❌
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
+* 10:00, December 6. "TT Republic". 0-100 Charity Unranked Tournament. [Details](https://t.me/tt_republic/198).
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:30. "Orion". Unranked Tournament for beginners who have never had a UTTF rating.
 * 11:00, December 6. "Leader (Sports School)". Charity Tournament dedicated to the Day of AFU. [Details](https://www.facebook.com/share/p/1CYZzR4rhs/).
@@ -129,7 +130,6 @@
 * 12:00 - 17:00, December 6. "Drahomanov University Sports Complex". Charity Tournament dedicated to the Day of the Armed Forces of Ukraine. Donation of ₴500 or more.
   * Amateur Tournament — for players without rating.
   * "PROFI" Tournament — for players with rating (every 8-point rating difference gives a 1-point handicap).
-* 13:00, December 6. "TT Republic". 0-100 Charity Unranked Tournament. [Details](https://t.me/tt_republic/198).
 * 14:00 - 17:00, December 6. "Teremky". Charity Tournament. Pre-registration required. [Details](assets/temp/2026-12-06-teremky.jpg).
 * 15:00. "Gourmet". 0-10 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
