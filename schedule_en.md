@@ -137,8 +137,8 @@
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00. "Club 17". Tournament.
-  * December 6: Doubles Tournament
-  * December 13: 0-60 Ranked Tournament
-  * December 20: 0-60 Ranked Tournament
-  * December 27: New Year Tournament
+  * December 6: 0-60 Unranked Tournament.
+  * December 13: 0-60 Ranked Tournament.
+  * December 20: 0-60 Ranked Tournament.
+  * December 27: New Year Tournament.
 
