@@ -141,4 +141,5 @@
   * December 13: 0-60 Ranked Tournament.
   * December 20: 0-60 Ranked Tournament.
   * December 27: New Year Tournament.
+* 19:00 - 22:00. "KUTT". Ladder.
 
