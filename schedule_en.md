@@ -87,6 +87,7 @@
 * 10:00. "Gourmet". 0-25 Ranked Tournament.
 * 10:00. "Grand-Prix". 0-20 Ranked Tournament. Pre-registration required.
 * 10:00. "Leader (RC)". Children's Tournament (ages 17 and under). Three skill levels (advanced is a 0-100 Ranked Tournament; the other two are unranked). Fee — ₴250. Gifts for all participants.
+  * December 12: ❌
 * 10:00 - 12:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 10:00. "Top Spin (Brovary)". 0-40 Ranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
