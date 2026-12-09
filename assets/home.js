@@ -10,7 +10,7 @@ $(document).ready(function () {
     populatePlacesMap();
     configurePlaceNameLinksToOpenPlaceInfoOverlay();
     configureSharePlaceSearch();
-    fetchSchedule();
+    fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
     setInterval(fetchSchedule, 10 * 60 * 1000);
 });
 
@@ -102,7 +102,7 @@ function injectCompetitionSchedulesIntoTables() {
  * (6) fetch and show the schedule changelog (a few dozens of the most recent changes).
  */
 function fetchSchedule() {
-    fetch($('#scheduleContainer').attr('data-src') + '?cacheBuster=' + getCacheKey())
+    return fetch($('#scheduleContainer').attr('data-src') + '?cacheBuster=' + getCacheKey())
         .then(response => {
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             return response.text();
@@ -222,6 +222,13 @@ function highlightToday() {
             $a.removeClass('today');
         }
     })
+}
+
+function reAnchorIfUserLandedViaWeekdayHashBookmark() {
+    let hashValue = window.location.hash.slice(1);
+    if (['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'].includes(hashValue)) {
+        document.getElementById(hashValue)?.scrollIntoView({ behavior: 'instant' });
+    }
 }
 
 /**
