@@ -166,6 +166,11 @@ function configureBackToTopButton() {
 }
 
 function configureCheckboxesFilteringCompetitions() {
+    if (localStorage.getItem('state_showTournaments') === 'off' && localStorage.getItem('state_showOtherCompetitions') === 'off') {
+        // A totally empty schedule on page load would have confused the user
+        localStorage.removeItem('state_showTournaments');
+        localStorage.removeItem('state_showOtherCompetitions');
+    }
     let $showTournaments = $('#showTournaments');
     $showTournaments.prop('checked', localStorage.getItem('state_showTournaments') !== 'off');
     $showTournaments.click(updateTournamentsVisibility);
