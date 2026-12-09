@@ -99,11 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 };
             }
 
-            events.push({
-                '@type': 'ListItem',
-                position: events.length + 1,
-                item: eventObj
-            });
+            events.push(eventObj);
         });
     });
 
@@ -111,10 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scheduleJsonLd = {
         '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: isEn ? 'Weekly Table Tennis Tournaments & Ladders in Kyiv' : 'Розклад щотижневих турнірів та ігор на столи в Києві',
-        numberOfItems: events.length,
-        itemListElement: events
+        '@graph': events
     };
 
     const script = document.createElement('script');
