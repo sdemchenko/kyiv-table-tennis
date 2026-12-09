@@ -524,7 +524,7 @@ function configureSharePlaceSearch() {
         if (url) copySharePlaceUrl(url, placeId);
     });
 
-    if (location.hash) {
+    if (location.hash.startsWith('#place-')) {
         highlightSharedPlace(location.hash.slice(1));
     }
 }

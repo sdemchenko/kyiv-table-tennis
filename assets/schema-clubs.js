@@ -2,8 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const clubsTable = document.getElementById('t_clubs');
     if (!clubsTable) return;
 
-    const lang = typeof getCurrentLanguage === 'function' ? getCurrentLanguage() : 'uk';
-    const isEn = lang === 'en';
+    const isEn = getCurrentLanguage() === 'en';
 
     const socialDomains = [
         't.me', 'facebook.com', 'instagram.com',

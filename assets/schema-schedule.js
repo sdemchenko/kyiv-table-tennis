@@ -1,8 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const lang = typeof getCurrentLanguage === 'function' ? getCurrentLanguage() : 'uk';
-    const isEn = lang === 'en';
-    const baseUrl = `${window.location.origin}${window.location.pathname}`;
-
     // 1. Build a lookup map of clubs from the already-injected clubs JSON-LD
     const clubLookup = new Map();
     document.querySelectorAll('script[type="application/ld+json"]').forEach((script) => {
@@ -33,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!h3) return;
 
         const schemaDay = id[0].toUpperCase() + id.slice(1);
-        const dayUrl = `${baseUrl}#${id}`;
+        const dayUrl = `${window.location.origin}${window.location.pathname}#${id}`;
 
         // Find the <ul> immediately following this weekday <h3>
         let nextEl = h3.nextElementSibling;
@@ -66,22 +62,17 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             const matchedClub = clubLookup.get(hostName.toLowerCase());
-            const locationObj = matchedClub || {
-                '@type': 'SportsActivityLocation',
-                name: hostName,
-                address: {
-                    '@type': 'PostalAddress',
-                    addressLocality: isEn ? 'Kyiv' : 'Київ',
-                    addressCountry: 'UA'
-                }
-            };
+            if (!matchedClub) {
+                console.warn(`Club not found: "${hostName}"`);
+                return;
+            }
 
             const eventObj = {
                 '@type': 'EventSeries',
                 name: `${clubLabel} — ${details}`,
                 sport: 'Table Tennis',
                 url: dayUrl,
-                location: locationObj,
+                location: matchedClub,
                 eventSchedule: {
                     '@type': 'Schedule',
                     repeatFrequency: 'P1W',
