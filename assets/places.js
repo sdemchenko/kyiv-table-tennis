@@ -14,6 +14,12 @@ window.PLACE_ALIASES = [
         aliases: ["пʼятий елемент", "пятый элемент"]
     },
     {
+        id: "place-a-30-area",
+        type: club,
+        title: {uk: "A-30 area", en: "A-30 area"},
+        aliases: ["А 30", "А30", "А тридцять", "А тридцать"]
+    },
+    {
         id: "place-arena-sport",
         type: club,
         title: {uk: "Arena Sport", en: "Arena Sport"},
@@ -79,16 +85,22 @@ window.PLACE_ALIASES = [
         aliases: ["Гран-Прі", "ГранПрі"]
     },
     {
-        id: "place-pingspace",
+        id: "place-gymmaxx",
         type: club,
-        title: {uk: "PingSpace", en: "PingSpace"},
-        aliases: ["Грейт"]
+        title: {uk: "Gymmaxx", en: "Gymmaxx"},
+        aliases: ["Джиммакс", "Джим макс"]
     },
     {
         id: "place-himars",
         type: club,
         title: {uk: "Himars", en: "Himars"},
         aliases: ["Хаймарс", "Хімарс", "Химарс", "Давід", "Давид", "David", "Більшовик", "Большевик"]
+    },
+    {
+        id: "place-holosiiv",
+        type: court,
+        title: {uk: "Голосіїв", en: "Holosiïv"},
+        aliases: ["Holosiiv"],
     },
     {
         id: "place-holosiivsky-park",
@@ -123,10 +135,28 @@ window.PLACE_ALIASES = [
         aliases: ["Кінк Бар", "Кинк Бар"]
     },
     {
+        id: "place-kmshvsm-arena",
+        type: club,
+        title: {uk: "Манеж КМШВСМ", en: "KMShVSM Arena"},
+        aliases: ["Легкоатлетичний манеж", "Track and Field Arena", "Athletics Arena"]
+    },
+    {
+        id: "place-knuba",
+        type: club,
+        title: {uk: "Настільний теніс у КНУБА", en: "Table Tennis at KNUBA"},
+        aliases: ["Університет будівництва i архітектури"]
+    },
+    {
+        id: "place-kolorit",
+        type: club,
+        title: {uk: "Колорит", en: "Kolorit"},
+        aliases: []
+    },
+    {
         id: "place-kutt",
         type: club,
         title: {uk: "KUTT", en: "KUTT"},
-        aliases: ["КУТТ"]
+        aliases: ["КУТТ", "Кут"]
     },
     {
         id: "place-kyiv-mohyla-academy",
@@ -149,16 +179,16 @@ window.PLACE_ALIASES = [
         address: {uk: "вулиця Коласа, 15Б", en: "15B Kolasa Street"}
     },
     {
-        id: "place-kmshvsm-arena",
-        type: club,
-        title: {uk: "Манеж КМШВСМ", en: "KMShVSM Arena"},
-        aliases: ["Легкоатлетичний манеж", "Track and Field Arena", "Athletics Arena"]
-    },
-    {
         id: "place-master",
         type: club,
         title: {uk: "Мастер", en: "Master"},
         aliases: ["Майстер"]
+    },
+    {
+        id: "place-nau-sports-complex",
+        type: club,
+        title: {uk: "Спорткомплекс НАУ", en: "NAU Sports Complex"},
+        aliases: []
     },
     {
         id: "place-orion",
@@ -169,7 +199,7 @@ window.PLACE_ALIASES = [
     {
         id: "place-parkovo-syretska-12a",
         type: court,
-        title: {uk: "вулиця Парково-Сирецька, 12А", en: "Parkovo-Syretska Street, 12А"},
+        title: {uk: "вулиця Парково-Сирецька, 12А", en: "Parkovo-Syretska Street, 12A"},
         aliases: [],
         address: {uk: "вулиця Парково-Сирецька, 12А", en: "Parkovo-Syretska Street, 12А"}
     },
@@ -186,6 +216,12 @@ window.PLACE_ALIASES = [
         aliases: ["Пінг Понг Пойнт", "ПінгПонг", "Пинг Понг", "ПингПонг"]
     },
     {
+        id: "place-pingspace",
+        type: club,
+        title: {uk: "PingSpace", en: "PingSpace"},
+        aliases: ["Грейт"]
+    },
+    {
         id: "place-podacha-9",
         type: club,
         title: {uk: "Podacha#9", en: "Podacha#9"},
@@ -196,6 +232,12 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Podolskiy", en: "Podolskiy"},
         aliases: ["Подольський", "Поділ"]
+    },
+    {
+        id: "place-pokolinnia",
+        type: club,
+        title: {uk: "Покоління", en: "Pokolinnia"},
+        aliases: []
     },
     {
         id: "place-pulse",
@@ -222,10 +264,22 @@ window.PLACE_ALIASES = [
         aliases: ["Ракетник"]
     },
     {
+        id: "place-revutskoho",
+        type: club,
+        title: {uk: "Настільний теніс на Ревуцького", en: "Table Tennis at Revutskoho"},
+        aliases: ["Гага", "Ґаґа", "Gaga"]
+    },
+    {
         id: "place-rsp",
         type: club,
         title: {uk: "RSP", en: "RSP"},
         aliases: ["РСП", "Кіото", "Kioto", "Kyoto", "Киото"]
+    },
+    {
+        id: "place-rudnytskoho",
+        type: club,
+        title: {uk: "Настільний теніс на Рудницького", en: "Table Tennis at Rudnytskoho"},
+        aliases: []
     },
     {
         id: "place-samosad",
@@ -270,10 +324,64 @@ window.PLACE_ALIASES = [
         aliases: ["ДЮСШ 23", "Sports School 23", "Маяковського", "Спортшкола 23"]
     },
     {
+        id: "place-sports-school-brovary",
+        type: club,
+        title: {uk: "ДЮСШ (Бровари)", en: "Sports School (Brovary)"},
+        aliases: []
+    },
+    {
+        id: "place-start",
+        type: club,
+        title: {uk: "Старт", en: "Start"},
+        aliases: []
+    },
+    {
         id: "place-telbin",
         type: club,
         title: {uk: "Озеро Тельбін", en: "Tel'bin Lake"},
         aliases: ["Озеро Тельбин", "Telbin"]
+    },
+    {
+        id: "place-tennis-room-1",
+        type: club,
+        title: {uk: "Tennis Room 1", en: "Tennis Room 1"},
+        aliases: ["Теніс Рум 1"]
+    },
+    {
+        id: "place-tennis-room-2",
+        type: club,
+        title: {uk: "Tennis Room 2", en: "Tennis Room 2"},
+        aliases: ["Теніс Рум 1"]
+    },
+    {
+        id: "place-tennis-room-3",
+        type: club,
+        title: {uk: "Tennis Room 3", en: "Tennis Room 3"},
+        aliases: ["Теніс Рум 1"]
+    },
+    {
+        id: "place-tennis-room-4",
+        type: club,
+        title: {uk: "Tennis Room 4", en: "Tennis Room 4"},
+        aliases: ["Теніс Рум 1"]
+    },
+    {
+        id: "place-tennis-room-5",
+        type: club,
+        title: {uk: "Tennis Room 5", en: "Tennis Room 5"},
+        aliases: ["Теніс Рум 1"]
+    },
+    {
+        id: "place-tennis-room-6",
+        type: club,
+        title: {uk: "Tennis Room 6", en: "Tennis Room 6"},
+        aliases: ["Теніс Рум 1"]
+    },
+    {
+        id: "place-tennis-room-7",
+        type: club,
+        title: {uk: "Tennis Room 7", en: "Tennis Room 7"},
+        aliases: ["Теніс Рум 1"]
     },
     {
         id: "place-teremky",

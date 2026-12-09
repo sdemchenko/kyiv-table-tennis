@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="author" content="Stanislav Demchenko">
-    <meta name="description" content="Довідник з настільного тенісу Києва: клуби та зали, майданчики, розклад змагань">
+    <meta name="description" content="Довідник настільного тенісу в Києві: адреси та контакти 50+ клубів і секцій, карта безкоштовних вуличних майданчиків, розклад щотижневих турнірів та ігор на столи.">
     <meta name="keywords" content="Київ, настільний теніс, пінг-понг, клуби настільного тенісу, майданчики настільного тенісу, турніри з настільного тенісу">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta property="og:title" content="Настільний теніс Києва: Короткий довідник">
@@ -21,17 +21,18 @@
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/jquery-ui-dist@1.13.3/jquery-ui.min.css" rel="stylesheet"/>
-    <link href="assets/light-or-dark-mode.css?cacheBuster=092" rel="stylesheet">
-    <link href="assets/home.css?cacheBuster=092" rel="stylesheet">
+    <link href="assets/light-or-dark-mode.css?cacheBuster=093" rel="stylesheet">
+    <link href="assets/home.css?cacheBuster=093" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/jquery-ui-dist@1.13.3/jquery-ui.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/diff@5.0.0/dist/diff.min.js"></script>
-    <script src="assets/light-or-dark-mode.js?cacheBuster=092"></script>
-    <script src="assets/highlight-tournament-tiers.js?cacheBuster=092"></script>
-    <script src="assets/changelog.js?cacheBuster=092"></script>
-    <script src="assets/places.js?cacheBuster=092"></script>
-    <script src="assets/home.js?cacheBuster=092"></script>
+    <script src="assets/light-or-dark-mode.js?cacheBuster=093"></script>
+    <script src="assets/highlight-tournament-tiers.js?cacheBuster=093"></script>
+    <script src="assets/changelog.js?cacheBuster=093"></script>
+    <script src="assets/places.js?cacheBuster=093"></script>
+    <script src="assets/home.js?cacheBuster=093"></script>
+    <script src="assets/schema-clubs.js?cacheBuster=093" defer></script>
     <!-- Google tag (gtag.js) -->
     <script>
         if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
@@ -211,7 +212,7 @@
     </details>
 </div>
 
-<table id="t_clubs">
+<table id="t_clubs" data-nosnippet>
     <caption>Клуби та зали</caption>
     <thead>
     <tr>
@@ -221,7 +222,7 @@
     </tr>
     </thead>
     <tbody>
-    <tr>
+    <tr data-ld-id="place-5-element">
         <td>5 елемент</td>
         <td>
             <a href="tel:+380444959555" class="phone">+380444959555</a>,
@@ -236,7 +237,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.47835140662311,30.533979174564173">вулиця Електриків, 29А</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-a-30-area">
         <td>A-30 area</td>
         <td>
             <a href="tel:+380948230504" class="phone">+380948230504</a>,
@@ -249,7 +250,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.4087625,30.622653">вулиця Ахматової, 30</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-arena-sport">
         <td>Arena Sport</td>
         <td>
             <a href="https://arenasport.com.ua/">Вебсайт</a>,
@@ -259,7 +260,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.46851418973545,30.601819884070206">вулиця Воскресенська, 14А</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-club-17">
         <td>Club 17</td>
         <td>
             <a href="https://t.me/+VShD6ReBjn7y8IjY">Telegram</a>,
@@ -275,7 +276,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.51732324432058,30.231722529724134">вул. Тищенко, 10, Ірпінь</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-grand-prix">
         <td>Grand-Prix</td>
         <td>
             <a href="tel:+380952823205" class="phone">+380952823205</a>,
@@ -292,7 +293,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.43246526029361,30.509833863509577">вулиця Володимирська, 101</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-gymmaxx">
         <td>Gymmaxx</td>
         <td>
             <a href="tel:+380671081923" class="phone">+380671081923</a>,
@@ -307,7 +308,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.40839663552909,30.548109944345">вулиця Верхогляда, 11Д</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-himars">
         <td>Himars</td>
         <td>
             <a href="tel:+380685150000" class="phone">+380685150000</a>,
@@ -328,12 +329,11 @@
             <a href="assets/himars/himars-left-entry.jpg">вхід ліворуч</a>
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-kutt">
         <td>KUTT</td>
         <td>
-            <a href="https://t.me/kuttclub">Telegram (головний)</a>, <a href="https://t.me/cult_kyt">Telegram (культура)</a>,
+            <a href="https://t.me/kuttclub">Telegram (головний)</a>, <a href="https://t.me/cult_kyt" data-no-ld>Telegram (культура)</a>,
             <a href="https://www.instagram.com/kutt.kyiv/">Instagram</a>,
-            <a href="https://t.me/kuttclub/5922">ціни</a>,
             <a href="https://maps.app.goo.gl/x3MFWGZDiCHHLS1F8" class="google-maps-place">профіль</a>,
             <a href="https://t.me/kuttclub/2736" class="view-place">вигляд</a>.<br>
             Є лаунж-зона, настільний футбол, Wi-Fi, резервне живлення (обмежена ємність),
@@ -347,7 +347,7 @@
             <a href="https://t.me/kuttclub/2841">Шлях до будівлі</a>.
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-orion">
         <td>Orion</td>
         <td>
             <a href="tel:+380733276110" class="phone">+380733276110</a>,
@@ -366,7 +366,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.52000609338275,30.60871615567156">вулиця Бальзака, 66</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-ping-pong-point">
         <td>Ping Pong Point</td>
         <td>
             <a href="tel:+380960973199" class="phone">+380960973199</a>,
@@ -379,7 +379,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.3966618,30.6363449">вулиця Мишуги, 3В</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-pingspace">
         <td>PingSpace</td>
         <td>
             <a href="https://www.instagram.com/pingspace.ua">Instagram</a>,
@@ -392,12 +392,12 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.41352288060412,30.596891760331815">Дніпровська набережна, 15Д</a> (ЖК Great)</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-podacha-9">
         <td>Podacha#9</td>
         <td>
             <a href="https://t.me/PODACHA_9">Telegram</a>, <a href="assets/podacha-9/" class="view-place">вигляд</a>.<br>
             Клуб має окремі роздягальні, кілька душових та туалетів.<br>
-            Кількість місць для паркування <a href="https://t.me/PODACHA_9/87">обмежена</a>.<br>
+            Кількість місць для паркування <a href="https://t.me/PODACHA_9/87" data-no-ld>обмежена</a>.<br>
             Столів: 4
         </td>
         <td>
@@ -405,7 +405,7 @@
             Від метро "Печерська" пішки 7 хвилин.
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-podolskiy">
         <td>Podolskiy</td>
         <td>
             <a href="tel:+380504616178" class="phone">+380504616178</a>,
@@ -420,7 +420,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.47156872422335,30.517737142370162">вулиця Ярославська, 56А</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-pulse">
         <td>Pulse</td>
         <td>
             <a href="tel:+380952110031" class="phone">+380952110031</a>,
@@ -438,7 +438,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.41584060426642,30.444878832606015">проспект Повітряних Сил, 80</a>, третій поверх</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-quiks">
         <td>Quiks</td>
         <td>
             <a href="tel:+380985787777" class="phone">+380985787777</a>,
@@ -458,7 +458,7 @@
             другий поверх (вхід ліворуч від входу до "Фори")
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-raketnik">
         <td>Raketnik</td>
         <td>
             <a href="https://t.me/+fdEWOZ7lu3EzOTVi">Telegram</a>,
@@ -469,7 +469,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.519819,30.203651">вул. Григорія Сковороди 11/4</a> (ЖК Синергія 3), Ірпінь</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-rsp">
         <td>RSP</td>
         <td>
             <a href="tel:+380964664667" class="phone">+380964664667</a>,
@@ -488,7 +488,7 @@
             <a href="https://www.google.com/maps/dir/?api=1&destination=50.46923722838414,30.645689797444035">вулиця Кіото, 25</a>
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-sc-gatne">
         <td>SC Gatne</td>
         <td>
             <a href="tel:+380505578935" class="phone">+380505578935</a>,
@@ -510,7 +510,7 @@
             <a href="https://www.google.com/maps/dir/?api=1&destination=50.35525883656872,30.402698321437168">вулиця Космонавтів, 1 (Гатне)</a>
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-setka-cup">
         <td>Setka Cup</td>
         <td>
             <a href="https://tabletennis.setkacup.com/">Вебсайт</a>,
@@ -524,7 +524,7 @@
         </td>
         <td>Біля метро "Шулявська"</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-spin-up">
         <td>Spin Up</td>
         <td>
             <a href="https://t.me/+yOOJ3CrdhyBjNzhi">Telegram</a>,
@@ -537,7 +537,7 @@
         </td>
         <td></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-1">
         <td>Tennis Room 1</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -553,7 +553,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.4086355,30.3260083">проспект Героїв Небесної Сотні, 40 — ЖК Львівський маєток (Софіївська Борщагівка)</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-2">
         <td>Tennis Room 2</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -569,7 +569,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.3985938,30.3841952">вулиця Малишка 102 — ЖК Софія (Софіївська Борщагівка)</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-3">
         <td>Tennis Room 3</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -585,7 +585,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.3953984,30.3858992">вулиця Боголюбова, 33 — ЖК Софіївська Слобідка (Софіївська Борщагівка)</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-4">
         <td>Tennis Room 4</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -601,7 +601,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.52677012617226,30.234291306785668">вулиця Матвія Донцова, 25В, Ірпінь</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-5">
         <td>Tennis Room 5</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -617,7 +617,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.39530974817925,30.386350862509147">вулиця Загорівська, 42/12</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-6">
         <td>Tennis Room 6</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -633,7 +633,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.41120486973003,30.404777677744043">вулиця Вахтанга Кікабідзе, 11</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tennis-room-7">
         <td>Tennis Room 7</td>
         <td>
             <a href="tel:+380636094506" class="phone">+380636094506</a> (телефон і Viber),
@@ -649,7 +649,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.396650079137494,30.38778121160319">вулиця Корольова, 2</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-teremky">
         <td>Teremky</td>
         <td>
             <a href="tel:+380963550000" class="phone">+380963550000</a>,
@@ -664,7 +664,7 @@
             <a href="https://www.google.com/maps/dir/?api=1&destination=50.369936273273005,30.46555228889968">проспект Академіка Глушкова, 9Д</a>
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-toni-tops">
         <td>Toni-Tops</td>
         <td>
             <a href="tel:+380974002012" class="phone">+380974002012</a>,
@@ -678,7 +678,7 @@
             (вхід через більярдний клуб "Кий")
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-top-spin-brovary">
         <td>Top Spin (Бровари)</td>
         <td>
             <a href="tel:+380661894321" class="phone">+380661894321</a>,
@@ -691,10 +691,10 @@
             (спорткомплекс "Світлотехнік")
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tt-republic">
         <td>TT Republic</td>
         <td>
-            <a href="tel:+380688503949" class="phone">+380688503949</a> (<a href="https://www.tiktok.com/@arkhipovivanofficial">Іван Архіпов</a>),
+            <a href="tel:+380688503949" class="phone">+380688503949</a> (<a href="https://www.tiktok.com/@arkhipovivanofficial" data-no-ld>Іван Архіпов</a>),
             <a href="tel:+380967230026" class="phone">+380967230026</a> (бронювання столів),
             <a href="https://t.me/tt_republic">Telegram</a>, <a href="https://www.instagram.com/tt_republic">Instagram</a>,
             <a href="https://trenuy.app/choppingstyle666">забронювати заняття</a>,
@@ -717,7 +717,7 @@
             другий поверх, зал роледрому "Turboxspot" у ТРЦ "Respublika Park"
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tviy-tennis">
         <td>Tviy Tennis</td>
         <td>
             <a href="tel:+380686662058" class="phone">+380686662058</a>,
@@ -735,7 +735,7 @@
             перший поверх паркінгу
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-barlig">
         <td>Барліг</td>
         <td>
             <a href="https://t.me/+bNGaFxd4u-U0YTdi">Telegram</a>,
@@ -744,8 +744,8 @@
             Клуб знаходиться у ЖК "Сирецькі сади".<br>
             Детальніша інформація та запис на персональні тренування — в особисті повідомлення або на мобільний:
             <ul class="compact">
-                <li>Олександр — <a href="tel:+380682520030" class="phone">+380682520030</a></li>
-                <li>Анатолій — <a href="tel:+380962477764" class="phone">+380962477764</a> або <a href="https://t.me/Tolygta/">Telegram</a></li>
+                <li>Олександр — <a href="tel:+380682520030" class="phone" data-no-ld>+380682520030</a></li>
+                <li>Анатолій — <a href="tel:+380962477764" class="phone" data-no-ld>+380962477764</a> або <a href="https://t.me/Tolygta/" data-no-ld>Telegram</a></li>
             </ul>
             Столів: 2
         </td>
@@ -754,7 +754,7 @@
             (вхід №3)
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-breiks">
         <td>Брейкс</td>
         <td>
             <a href="tel:+380991071211" class="phone">+380991071211</a>,
@@ -768,7 +768,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.51584760711306,30.503799740174525">проспект Івасюка, 39В</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-volia">
         <td>Воля</td>
         <td>
             <a href="tel:+380992540934" class="phone">+380992540934</a>,
@@ -808,7 +808,7 @@
             ТРЦ "Квадрат NEO", третій поверх (сходи ліворуч від кінотеатру)
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-holosiiv">
         <td>Голосіїв</td>
         <td>
             <a href="tel:+380674025165" class="phone">+380674025165</a>,
@@ -824,7 +824,7 @@
             Вхід або центральний, або через ворота повз Здановської, 3.
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-gourmet">
         <td>Гурман</td>
         <td>
             <a href="tel:+380443327878" class="phone">+380443327878</a>,
@@ -840,7 +840,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.466437,30.500813">вулиця Нижньоюрківська, 31</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-sports-school-21">
         <td>ДЮСШ №21</td>
         <td>
             <a href="tel:+380935592958" class="phone">+380935592958</a> (Микола Миколайович Рибка),
@@ -855,7 +855,7 @@
             вхід через торцеві білі двері.
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-sports-school-23">
         <td>ДЮСШ №23</td>
         <td>
             <a href="https://www.facebook.com/profile.php?id=100050218511052">Facebook</a>,
@@ -867,7 +867,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.506925980353145,30.61026891141031">проспект Червоної калини, 26А</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-sports-school-brovary">
         <td>ДЮСШ (Бровари)</td>
         <td>
             <a href="tel:+380679432725" class="phone">+380679432725</a>,
@@ -877,7 +877,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.51149969143031,30.788853800603853">вулиця Героїв України, 16 (ТД "Ліза"), м. Бровари</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-kolorit">
         <td>Колорит</td>
         <td>
             <a href="tel:+380660585883" class="phone">+380660585883</a>, <a href="tel:+380935153565" class="phone">+380935153565</a> (Андрій Щеринський, тренер),
@@ -891,7 +891,7 @@
             перший поверх ТЦ "Mega City".
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-leader-sports-school">
         <td>Лідер (ДЮСШ)</td>
         <td>
             <a href="tel:+380938469458" class="phone">+380938469458</a>,
@@ -905,12 +905,12 @@
             <ul class="compact">
                 <li>
                     Тренер Шаблиста Ольга Вадимівна (майстер спорту СРСР):
-                    <a href="tel:+380503511088" class="phone">+380503511088</a>,
-                    <a href="tel:+380638105244" class="phone">+380638105244</a>,
-                    <a href="tel:+380685230036" class="phone">+380685230036</a>.
+                    <a href="tel:+380503511088" class="phone" data-no-ld>+380503511088</a>,
+                    <a href="tel:+380638105244" class="phone" data-no-ld>+380638105244</a>,
+                    <a href="tel:+380685230036" class="phone" data-no-ld>+380685230036</a>.
                 </li>
-                <li>Тренер Кокуніна Яніна Юріївна (майстер спорту України): <a href="tel:+380938469458" class="phone">+380938469458</a></li>
-                <li>Тренер вищої категорії Кокуніна Тетяна Борисівна: <a href="tel:+380930913533" class="phone">+380930913533</a></li>
+                <li>Тренер Кокуніна Яніна Юріївна (майстер спорту України): <a href="tel:+380938469458" class="phone" data-no-ld>+380938469458</a></li>
+                <li>Тренер вищої категорії Кокуніна Тетяна Борисівна: <a href="tel:+380930913533" class="phone" data-no-ld>+380930913533</a></li>
             </ul>
             Після капітального ремонту у клубі приємно грати та тренуватися. Клуб має 4 кондиціонери, 2 роздягальні, професійні столи, чудове підлогове покриття.
             У клубі будуть раді професійним гравцям, спортсменам-початківцям і любителям.<br>
@@ -918,11 +918,11 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.436035736029446,30.378061324695437">вулиця Коласа, 15Б</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-leader-rc">
         <td>Лідер (КМП)</td>
         <td>
             <a href="tel:+380638209431" class="phone">+380638209431</a> (клуб),
-            <a href="tel:+380931338990" class="phone">+380931338990</a> (тренер),
+            <a href="tel:+380931338990" class="phone" data-no-ld>+380931338990</a> (тренер),
             <a href="https://www.facebook.com/kmplider">Facebook</a>,
             <a href="https://www.instagram.com/lider_tabletennis/">Instagram</a>,
             <a href="https://maps.app.goo.gl/ZwruQhz8TWQUVWrU9" class="google-maps-place">профіль</a>,
@@ -939,7 +939,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.5141342,30.4212524">проспект Гонгадзе, 32Г</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-kmshvsm-arena">
         <td>Манеж КМШВСМ</td>
         <td>
             <a href="tel:+380445506017" class="phone">+380445506017</a>,
@@ -952,14 +952,13 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.42736261334615,30.604516712719402">проспект Тичини, 18</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-master">
         <td>Мастер</td>
         <td>
             <a href="tel:+380672257255" class="phone">+380672257255</a>,
             <a href="https://ttmaster.com.ua/">вебсайт</a>,
             <a href="https://www.facebook.com/ppcmspace/">Facebook</a>,
             <a href="https://t.me/master01">Telegram</a>,
-            <a href="https://www.facebook.com/ppcmspace/posts/pfbid0cpqZVA4gJJtfQBr7f9mjUCwJ3MF2wWChBt4DCLSJYNYJFh9SkU7rj9dC768hqaiDl">ціни</a>,
             <a href="https://maps.app.goo.gl/EpqtLRyQUbHoV7Rh7" class="google-maps-place">профіль</a>,
             <a href="https://maps.app.goo.gl/vPDZT6o8EDMKY6zY9" class="view-place">вигляд</a>.<br>
             Клуб має професійні столи, спортивне покриття підлоги, роздягяльню, душ, кулер із водою, безплатні чай та каву з молоком,
@@ -968,7 +967,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.44513683608067,30.492958593981154">вулиця Жилянська, 146</a>, п'ятий поверх</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-revutskoho">
         <td>Настільний теніс на Ревуцького</td>
         <td>
             <a href="tel:+380972567902" class="phone">+380972567902</a>,
@@ -978,7 +977,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.421763811879785,30.642044690113906">вулиця Ревуцького, 5</a>, вхід навпроти ресторану "Gaga".</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-rudnytskoho">
         <td>Настільний теніс на Рудницького</td>
         <td>
             <a href="tel:+380938011668" class="phone">+380938011668</a>,
@@ -989,7 +988,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.389140674177526,30.46577986333285">вулиця Рудницького, 3А</a>, вхід через магазин питної води</td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-knuba">
         <td>Настільний теніс у КНУБА</td>
         <td>
             <a href="tel:+380637689211" class="phone">+380637689211</a> (Артур), <a href="assets/knuba/" class="view-place">вигляд</a>.<br>
@@ -1000,7 +999,7 @@
             <a href="https://www.google.com/maps/dir/?api=1&destination=50.42485553460407,30.469203678388844">вулиця Освіти, 5</a>
         </td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-pechersk">
         <td>Печерськ</td>
         <td>
             <a href="tel:+380683570688" class="phone">+380683570688</a> (Валентина Володимирівна),
@@ -1013,7 +1012,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.43678700330862,30.533391193253134">Печерський узвіз, 3</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-pokolinnia">
         <td>Покоління</td>
         <td>
             <a href="tel:+380679026818" class="phone">+380679026818</a>,
@@ -1027,12 +1026,12 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.4231716,30.3821818">бульвар Руденка, 14Ж</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-raketka">
         <td>Ракетка</td>
         <td>
             <a href="tel:+380661821519" class="phone">+380661821519</a>,
             <a href="tel:+380445531604" class="phone">+380445531604</a>,
-            <a href="tel:+380500296663" class="phone">+380500296663</a> (суддя турніру),
+            <a href="tel:+380500296663" class="phone" data-no-ld>+380500296663</a> (суддя турніру),
             <a href="https://www.facebook.com/AllTableTennis/">Facebook</a>,
             <a href="https://t.me/+xr8pSm_YDe85MzIy">Telegram</a>,
             <a href="https://www.instagram.com/ttraketkainventar">інвентар (магазин)</a>,
@@ -1045,7 +1044,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.43154632081553,30.609518285399982">проспект Тичини, 15</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-solomyanka">
         <td>Соломʼянка</td>
         <td>
             <a href="tel:+380661662875" class="phone">+380661662875</a> (Viber / Telegram);
@@ -1056,7 +1055,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.424630483285185,30.477287372468382">вулиця Солом'янська, 14</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-dbk-3">
         <td>Спорткомплекс ДБК-3</td>
         <td>
             <a href="tel:+380676781771" class="phone">+380676781771</a>,
@@ -1067,12 +1066,12 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.4162765,30.4296393">вулиця Олега Афанаса, 1</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-dbk-4">
         <td>Спорткомплекс ДБК-4</td>
         <td>
             <a href="tel:+380444309475" class="phone">+380444309475</a>,
             <a href="tel:+380666451705" class="phone">+380666451705</a>,
-            <a href="tel:+380678708705" class="phone">+380678708705</a> (Брік Андрій Васильович),
+            <a href="tel:+380678708705" class="phone" data-no-ld>+380678708705</a> (Брік Андрій Васильович),
             <a href="https://maps.app.goo.gl/L284DU1mHxfCjdx3A" class="google-maps-place">профіль</a>,
             <a href="https://goo.gl/maps/zAGWrjHx6V8Utms99" class="view-place">вигляд</a>.<br>
             Є душові та сауна.<br>
@@ -1080,7 +1079,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.51208072308953,30.470518707960885">вулиця Кульженків, 13</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-nau-sports-complex">
         <td>Спорткомплекс НАУ</td>
         <td>
             <a href="tel:+380673173617" class="phone">+380673173617</a>,
@@ -1092,7 +1091,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.43792026072835,30.43179944450171">проспект Гузара, 1</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-drahomanov-university-sports-complex">
         <td>Спорткомплекс УДУ</td>
         <td>
             <a href="https://www.facebook.com/profile.php?id=100057615302136">Facebook</a>,
@@ -1105,7 +1104,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.4482661,30.494869">вулиця Кониського, 3/9</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-start">
         <td>Старт</td>
         <td>
             <a href="tel:+380674430022" class="phone">+380674430022</a>,
@@ -1116,7 +1115,7 @@
         </td>
         <td><a href="https://www.google.com/maps/dir/?api=1&destination=50.45491119678443,30.482581249200653">вулиця Ростиславська, 2</a></td>
     </tr>
-    <tr>
+    <tr data-ld-id="place-tvoya-podacha">
         <td>Твоя подача</td>
         <td>
             <a href="tel:+380674478515" class="phone">+380674478515</a> (мобільний та Viber),
@@ -1130,7 +1129,7 @@
     </tbody>
 </table>
 
-<table id="t_courts">
+<table id="t_courts" data-nosnippet>
     <caption>Майданчики</caption>
     <thead>
     <tr>
@@ -2622,8 +2621,9 @@
     </li>
 </ul>
 
-<h3>Зворотний звʼязок</h3>
-Для пропозицій та уточнень:
+<h3>Про довідник</h3>
+<p>Довідник настільного тенісу в Києві: адреси та контакти 50+ клубів і секцій, карта безкоштовних вуличних майданчиків, розклад щотижневих турнірів та ігор на столи.</p>
+<p style="margin-bottom: 0;">Для пропозицій та уточнень:</p>
 <ul class="compact" style="margin-left: 1rem; padding: 0.5rem;">
     <li><a href="tel:+380961070307" class="phone">+380961070307</a> (мобільний та Viber)</li>
     <li><a href="https://t.me/sdemchenko">Telegram</a></li>
