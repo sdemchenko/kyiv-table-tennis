@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
             };
 
             const eventObj = {
-                '@type': 'SportsEvent',
+                '@type': 'EventSeries',
                 name: `${clubLabel} — ${details}`,
                 sport: 'Table Tennis',
                 url: dayUrl,
