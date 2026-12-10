@@ -12,7 +12,7 @@ $(document).ready(function () {
     configureSharePlaceSearch();
     configurePlaceCards();
     fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
-    setInterval(fetchSchedule, 10 * 60 * 1000);
+    configureScheduleRefreshOnReturn();
 });
 
 function getCompetitionScheduleHtml(placeName) {
@@ -96,6 +96,29 @@ function injectCompetitionSchedulesIntoPlaceCards() {
     });
 }
 
+// How long a rendered schedule is considered fresh when the user comes back to the tab.
+const SCHEDULE_STALE_AFTER_MS = 10 * 60 * 1000;
+let lastScheduleFetchAt = 0;
+let scheduleFetchInFlight = false;
+
+/**
+ * There is no background polling. Instead, the schedule is fetched again when the user returns to a tab
+ * (or a page restored from the back/forward cache) that has been showing it for more than 10 minutes.
+ * This also refreshes the highlighted current day.
+ */
+function configureScheduleRefreshOnReturn() {
+    function refreshIfStale() {
+        if (document.visibilityState !== 'visible' || scheduleFetchInFlight) return;
+        if (Date.now() - lastScheduleFetchAt < SCHEDULE_STALE_AFTER_MS) return;
+        fetchSchedule();
+    }
+
+    document.addEventListener('visibilitychange', refreshIfStale);
+    window.addEventListener('pageshow', event => {
+        if (event.persisted) refreshIfStale();
+    });
+}
+
 /**
  * (1) Fetch schedule.md,
  * (2) transform the fetched Markdown content to HTML,
@@ -105,6 +128,7 @@ function injectCompetitionSchedulesIntoPlaceCards() {
  * (6) fetch and show the schedule changelog (a few dozens of the most recent changes).
  */
 function fetchSchedule() {
+    scheduleFetchInFlight = true;
     return fetch($('#scheduleContainer').attr('data-src') + '?cacheBuster=' + getCacheKey())
         .then(response => {
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -133,6 +157,7 @@ function fetchSchedule() {
             updateTournamentsVisibility();
             updateOtherCompetitionsVisibility();
             injectCompetitionSchedulesIntoPlaceCards();
+            lastScheduleFetchAt = Date.now();
             $('#schedule_error').hide();
             try {
                 fetchChangelog();
@@ -146,6 +171,9 @@ function fetchSchedule() {
             $('#schedule_error_time').html(s);
             $('#schedule_error').show();
             console.log(err);
+        })
+        .finally(() => {
+            scheduleFetchInFlight = false;
         });
 }
 
