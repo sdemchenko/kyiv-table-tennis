@@ -13,7 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const items = [];
 
     clubsTable.querySelectorAll('details.place-card').forEach((row) => {
-        const name = row.querySelector(':scope > summary')?.textContent.trim();
+        const summary = row.querySelector(':scope > summary')?.cloneNode(true);
+        summary?.querySelectorAll('.place-distance').forEach((el) => el.remove());
+        const name = summary?.textContent.trim();
         const addressEl = row.querySelector('.place-address')?.cloneNode(true);
         const descriptionEl = row.querySelector('.place-description');
         if (!name || !addressEl || !descriptionEl) return;

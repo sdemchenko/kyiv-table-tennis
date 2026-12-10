@@ -11,6 +11,7 @@ $(document).ready(function () {
     configurePlaceNameLinksToOpenPlaceInfoOverlay();
     configureSharePlaceSearch();
     configurePlaceCards();
+    configureDistanceToCenter();
     fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
     configureScheduleRefreshOnReturn();
 });
@@ -386,7 +387,9 @@ function populatePlacesMap() {
 }
 
 function getPlaceCardName($card) {
-    return $card.children('summary').text().trim();
+    const $summary = $card.children('summary').clone();
+    $summary.find('.place-distance').remove();
+    return $summary.text().trim();
 }
 
 function getPlaceAddressText($card) {
@@ -470,6 +473,79 @@ function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
         }
     });
 
+}
+
+// -----------------------------------------------------------------------------
+// Distance to the center (Right Bank only)
+// -----------------------------------------------------------------------------
+
+// Maidan Nezalezhnosti.
+const CENTER = {lat: 50.4501, lng: 30.5234};
+
+// Upper bounds (km) of the straight-line distance for 5, 4, 3 and 2 filled bars; anything farther gets 1.
+const DISTANCE_BAND_LIMITS_KM = [2, 4, 7, 12];
+
+function getDistanceKm(lat, lng) {
+    const rad = deg => deg * Math.PI / 180;
+    const dLat = rad(lat - CENTER.lat), dLng = rad(lng - CENTER.lng);
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(CENTER.lat)) * Math.cos(rad(lat)) * Math.sin(dLng / 2) ** 2;
+    return 6371 * 2 * Math.asin(Math.sqrt(a));
+}
+
+function formatDistance(km) {
+    const uk = isUkrainian();
+    if (km < 1) return `${Math.round(km * 20) * 50} ${uk ? 'м' : 'm'}`;
+    const value = km.toFixed(1);
+    return uk ? `${value.replace('.', ',')} км` : `${value} km`;
+}
+
+/**
+ * Adds a small "closeness to the center" meter (more bars = closer) to the cards of Right Bank places.
+ * Cards stay where they are; the meters are hidden until the user turns the toggle on.
+ * The distance is a straight line, computed from the coordinates of the card's directions link.
+ */
+function configureDistanceToCenter() {
+    const label = isUkrainian() ? 'до центру' : 'to the center';
+
+    $('#clubs-right-bank details.place-card, #spots-right-bank details.place-card').each(function () {
+        const $card = $(this);
+        if ($card.hasClass('place-unplayable')) return;
+
+        // A place that does not publish its location can carry a precomputed data-distance-km instead.
+        let km = parseFloat($card.attr('data-distance-km'));
+        if (!Number.isFinite(km)) {
+            const href = $card.find('a[href*="destination="]').first().attr('href') || '';
+            const match = href.match(/destination=(-?\d+\.?\d*),(-?\d+\.?\d*)/);
+            if (!match) return;
+            km = getDistanceKm(parseFloat(match[1]), parseFloat(match[2]));
+        }
+        const bars = DISTANCE_BAND_LIMITS_KM.findIndex(limit => km <= limit);
+        const filled = bars < 0 ? 1 : 5 - bars;
+        const text = formatDistance(km);
+
+        const $meter = $('<span class="place-distance-meter" aria-hidden="true"></span>');
+        for (let i = 1; i <= 5; i++) {
+            $meter.append($('<i></i>').toggleClass('filled', i <= filled));
+        }
+        $('<span class="place-distance" role="img"></span>')
+            .attr('aria-label', `${text} ${label}`)
+            .append($('<span class="place-distance-km"></span>').text(text), $meter)
+            .prependTo($card.children('summary')); // before the name, so that it floats to the right of the first line
+    });
+
+    const $checkboxes = $('.places-distance-checkbox');
+    function apply(on) {
+        $checkboxes.prop('checked', on);
+        $('body').toggleClass('show-distance', on);
+    }
+    let initial = false;
+    try { initial = localStorage.getItem('state_showDistance') === 'on'; } catch (e) { /* storage unavailable */ }
+    apply(initial);
+    $checkboxes.on('change', function () {
+        const on = $(this).prop('checked');
+        apply(on);
+        try { localStorage.setItem('state_showDistance', on ? 'on' : 'off'); } catch (e) { /* storage unavailable */ }
+    });
 }
 
 // -----------------------------------------------------------------------------

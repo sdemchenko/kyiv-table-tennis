@@ -37,6 +37,8 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - JavaScript builds a `places` Map from the cards, and fills each `.place-schedule` at runtime from `schedule*.md`.
 - When schedule mentions a place in quotes (e.g., `"Orion"`), it becomes clickable and shows an overlay with a copy of the card body.
 - `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
+- The optional 'distance to the center' meter (Right Bank only) is computed from the card's directions link;
+  a place that hides its location carries `data-distance-km` instead.
 
 ### Schedule Format
 In `schedule.md`:

@@ -494,6 +494,55 @@ details.place-card.place-unplayable:not([open]) > summary {
     --hatch-strength: 8%;
 }
 
+/* Optional 'distance to the center' meter (more bars = closer), shown when body.show-distance is set. */
+.places-distance-toggle {
+    flex: 1 0 100%;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.place-distance {
+    display: none;
+    float: right;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 0.5rem;
+    font-weight: normal;
+}
+
+body.show-distance .place-distance {
+    display: inline-flex;
+}
+
+.place-distance-km {
+    font-size: 0.75rem;
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
+.place-distance-meter {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 0.9rem;
+}
+
+.place-distance-meter i {
+    width: 4px;
+    border-radius: 1px;
+    background-color: var(--table-border-color);
+}
+
+.place-distance-meter i.filled {
+    background-color: var(--a-fg-color);
+}
+
+.place-distance-meter i:nth-child(1) { height: 30%; }
+.place-distance-meter i:nth-child(2) { height: 45%; }
+.place-distance-meter i:nth-child(3) { height: 60%; }
+.place-distance-meter i:nth-child(4) { height: 80%; }
+.place-distance-meter i:nth-child(5) { height: 100%; }
+
 .place-card .detail-body {
     padding: 0.25rem 0.75rem 0.6rem 0.75rem;
 }
