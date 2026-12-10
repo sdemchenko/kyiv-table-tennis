@@ -342,6 +342,11 @@ details.place-card.place-flash > summary {
 }
 
 
+/* jQuery UI points list-style-image at a data: GIF (an old-IE hack), which our CSP img-src blocks. */
+.ui-menu .ui-menu-item {
+    list-style-image: none;
+}
+
 .ui-autocomplete {
     box-sizing: border-box;
     max-width: calc(100vw - 16px);
