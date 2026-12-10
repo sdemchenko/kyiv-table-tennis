@@ -434,9 +434,9 @@ window.PLACE_ALIASES = [
         aliases: ["Перова"]
     },
     {
-        id: "place-bulvar-rudenka-14d",
+        id: "place-bulvar-mykoly-rudenka-14d",
         type: spot,
-        title: {uk: "бульвар Руденка, 14Д", en: "Rudenka Boulevard, 14D"},
+        title: {uk: "бульвар Миколи Руденка, 14Д", en: "Mykoly Rudenka Boulevard, 14D"},
         aliases: []
     },
     {
