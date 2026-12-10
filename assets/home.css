@@ -467,6 +467,25 @@ details.place-card[open] > summary {
     border-bottom-right-radius: 0;
 }
 
+/* A spot whose tables cannot be played on without repairs: deliberately dull, so that people skip it. */
+details.place-card.place-unplayable > summary {
+    color: color-mix(in srgb, var(--page-fg-color) 50%, transparent);
+}
+
+/* Faint 'under construction' hatching, only while collapsed (an open card must stay readable). */
+details.place-card.place-unplayable:not([open]) > summary {
+    --hatch-strength: 4%;
+    background-image: repeating-linear-gradient(
+        135deg,
+        transparent 0 8px,
+        color-mix(in srgb, var(--page-fg-color) var(--hatch-strength), transparent) 8px 16px
+    );
+}
+
+[data-theme="dark"] details.place-card.place-unplayable:not([open]) > summary {
+    --hatch-strength: 8%;
+}
+
 .place-card .detail-body {
     padding: 0.25rem 0.75rem 0.6rem 0.75rem;
 }
