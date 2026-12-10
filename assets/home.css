@@ -428,14 +428,34 @@ details.place-card {
 }
 
 details.place-card > summary {
-    padding: 0.6rem 0.75rem;
-    font-weight: bold;
+    padding: 0.5rem 0.75rem;
     cursor: pointer;
     border-radius: 0.5rem;
     -webkit-tap-highlight-color: transparent;
 }
 
+/* A subtle chevron instead of the heavy +/- icon, which is too loud in long lists. */
+details.place-card > summary::before,
+details.place-card[open] > summary::before {
+    content: "\f054";
+    display: inline-block;
+    width: 1.1rem;
+    margin-right: 0;
+    font-size: 0.7rem;
+    opacity: 0.45;
+    transition: transform 0.15s;
+}
+
+details.place-card[open] > summary::before {
+    transform: rotate(90deg);
+}
+
+details.place-card > summary:hover::before {
+    opacity: 0.8;
+}
+
 details.place-card[open] > summary {
+    font-weight: 600;
     background-color: var(--th-bg-color);
     border-bottom: 1px solid var(--table-border-color);
     border-bottom-left-radius: 0;
