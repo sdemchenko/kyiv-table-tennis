@@ -572,12 +572,9 @@ function showSharePlaceStatus(message, placeId) {
 
 /**
  * Opens the card of the place, scrolls to it, and briefly flashes its summary.
- * Also understands the ids that the English page used to generate at runtime (<tt>data-legacy-id</tt>).
  */
 function revealPlace(placeId) {
-    const card = document.getElementById(placeId)
-        || Array.from(document.querySelectorAll('details.place-card[data-legacy-id]'))
-            .find(c => c.dataset.legacyId.split(/\s+/).includes(placeId));
+    const card = document.getElementById(placeId);
     if (!card || !card.matches('details.place-card')) return false;
 
     card.open = true;

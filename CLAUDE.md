@@ -33,7 +33,7 @@ Every place (club or spot) is a `<details class="place-card" id="place-...">` in
 grouped by area: Right Bank, Left Bank, and (spots only) Dnipro Islands. The area is simply the section a card sits in.
 The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.place-description`, and an empty `.place-schedule`.
 - To add a place, copy a card into the right area (alphabetical order) on both pages, and register the id in `assets/places.js`.
-- Ids are frozen and identical on both pages; the English page also keeps its former ids in `data-legacy-id`.
+- Ids are identical on both pages and are shared with `assets/places.js`.
 - JavaScript builds a `places` Map from the cards, and fills each `.place-schedule` at runtime from `schedule*.md`.
 - When schedule mentions a place in quotes (e.g., `"Orion"`), it becomes clickable and shows an overlay with a copy of the card body.
 - `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
@@ -54,4 +54,3 @@ See `AGENTS.md` for agent skills configuration (issue tracker, triage labels, do
 ## Applied Learning
 When something fails repeatedly, when human has to re-explain, or when a workaround is found for a platform/tool limitation,
 add a one-line bullet here. Keep each bullet under 15 words. No explanations. Only add things that will save time in future sessions.
-- Place card ids are canonical across pages; old English ids live in `data-legacy-id`.
