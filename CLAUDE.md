@@ -1,6 +1,6 @@
 ## Project Overview
 Static website for Kyiv table tennis community (https://tabletennis.kyiv.ua/).
-Contains information about table tennis clubs, courts, and competitions.
+Contains information about table tennis clubs, spots, and competitions (see `GLOSSARY.md`).
 Bilingual: Ukrainian (`index.html`, `schedule.md`) and English (`index_en.html`, `schedule_en.md`).
 
 ## Development
@@ -24,13 +24,19 @@ Pushes to `main` automatically deploy to Cloudflare Pages.
 3. Schedule displays in `#scheduleContainer` with dynamic club name linking
 
 ### Key JavaScript Modules (in `assets/`)
-- **home.js** - Main logic: schedule fetching, club/court info overlays
+- **home.js** - Main logic: schedule fetching, place cards, place info overlays
 - **changelog.js** - Handling the schedule changelog
 - **light-or-dark-mode.js** - Theme switching based on system preference
 
 ### Places System
-Club and court data lives in HTML tables (`#t_clubs`, `#t_courts`). JavaScript builds a `places` Map from these tables.
-When schedule mentions a club in quotes (e.g., `"Orion"`), it becomes clickable and shows an info overlay.
+Every place (club or spot) is a `<details class="place-card" id="place-...">` in `#t_clubs` (clubs) or `#t_courts` (spots),
+grouped by area: Right Bank, Left Bank, and (spots only) Dnipro Islands. The area is simply the section a card sits in.
+The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.place-description`, and an empty `.place-schedule`.
+- To add a place, copy a card into the right area (alphabetical order) on both pages, and register the id in `assets/places.js`.
+- Ids are frozen and identical on both pages; the English page also keeps its former ids in `data-legacy-id`.
+- JavaScript builds a `places` Map from the cards, and fills each `.place-schedule` at runtime from `schedule*.md`.
+- When schedule mentions a place in quotes (e.g., `"Orion"`), it becomes clickable and shows an overlay with a copy of the card body.
+- `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
 
 ### Schedule Format
 In `schedule.md`:
@@ -48,3 +54,4 @@ See `AGENTS.md` for agent skills configuration (issue tracker, triage labels, do
 ## Applied Learning
 When something fails repeatedly, when human has to re-explain, or when a workaround is found for a platform/tool limitation,
 add a one-line bullet here. Keep each bullet under 15 words. No explanations. Only add things that will save time in future sessions.
+- Place card ids are canonical across pages; old English ids live in `data-legacy-id`.

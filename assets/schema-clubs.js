@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const clubsTable = document.getElementById('t_clubs');
+    const clubsTable = document.getElementById('t_clubs'); // the section holding the club cards
     if (!clubsTable) return;
 
     const isEn = getCurrentLanguage() === 'en';
@@ -12,16 +12,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const baseUrl = `${window.location.origin}${window.location.pathname}`;
     const items = [];
 
-    clubsTable.querySelectorAll('tr').forEach((row) => {
-        const cells = row.querySelectorAll('td');
-        if (cells.length < 3) return; // Skip header row
+    clubsTable.querySelectorAll('details.place-card').forEach((row) => {
+        const name = row.querySelector(':scope > summary')?.textContent.trim();
+        const addressEl = row.querySelector('.place-address')?.cloneNode(true);
+        const descriptionEl = row.querySelector('.place-description');
+        if (!name || !addressEl || !descriptionEl) return;
 
-        const name = cells[0].textContent.trim();
-        const addressRaw = cells[2].textContent.trim().replace(/\s+/g, ' ');
-        if (!name) return;
+        addressEl.querySelectorAll('.place-label').forEach((el) => el.remove());
+        const addressRaw = addressEl.textContent.trim().replace(/\s+/g, ' ');
 
-        // Clone cell and remove coach/non-club elements marked with data-no-ld
-        const cleanCell = cells[1].cloneNode(true);
+        // Clone the description and remove coach/non-club elements marked with data-no-ld
+        const cleanCell = descriptionEl.cloneNode(true);
         cleanCell.querySelectorAll('[data-no-ld], .view-place').forEach((el) => el.remove());
 
         const entityId = `${baseUrl}#${(row.id)}`;

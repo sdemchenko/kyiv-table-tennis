@@ -178,7 +178,7 @@ summary::before {
     -webkit-font-smoothing: antialiased;
     margin-right: 0.2rem;
 }
-details[open] summary::before {
+details[open] > summary::before {
     content: "\f056";
     font: var(--fa-font-solid);
     -webkit-font-smoothing: antialiased;
@@ -319,11 +319,11 @@ div.maps details {
     white-space: nowrap;
 }
 
-tr.shared-place-highlight > td {
-    animation: shared-place-highlight 2.8s ease-out;
+details.place-card.place-flash > summary {
+    animation: place-flash 2.8s ease-out;
 }
 
-@keyframes shared-place-highlight {
+@keyframes place-flash {
     0% {
         background-color: transparent;
     }
@@ -391,54 +391,76 @@ tr.shared-place-highlight > td {
     overflow-wrap: anywhere;
 }
 
-table {
-    background-color: var(--table-bg-color);
-    border-collapse: collapse;
-    word-break: break-word;
-    border: 1px solid var(--table-border-color);
-}
-
-tr {
-    border-bottom: 1px solid var(--table-border-color);
-}
-
-th {
-    background-color: var(--th-bg-color);
-}
-
-th, td {
-    padding: 10px;
-    border-width: 0;
-}
-
 @media (max-width: 600px) {
     h1 { font-size: 1.3rem; }
-    th, td { padding: 6px; }
 }
 
-caption {
-    font-size: 1.4rem;
-    font-weight: bold;
+/* Places: sections of clubs and spots, made of collapsible cards */
+.places-section-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
     margin-top: 2rem;
-    text-align: left;
-    padding-bottom: 1rem;
 }
 
-/* START rounding borders of tables 'Clubs' and 'Courts'. */
-table#t_clubs { border-collapse: separate; border-spacing: 0; border-radius: 0.5rem; }
-table#t_clubs th:first-of-type { border-top-left-radius: 0.5rem; }
-table#t_clubs th:last-of-type { border-top-right-radius: 0.5rem; }
-table#t_clubs th, td { border-bottom: 1px solid var(--table-border-color); }
-table#t_clubs tr:last-of-type td { border-bottom: 0; }
+.places-section-header h2 {
+    margin: 0;
+}
 
-table#t_courts { border-collapse: separate; border-spacing: 0; border-radius: 0.5rem; }
-table#t_courts th:first-of-type { border-top-left-radius: 0.5rem; }
-table#t_courts th:last-of-type { border-top-right-radius: 0.5rem; }
-table#t_courts th, td { border-bottom: 1px solid var(--table-border-color); }
-table#t_courts tr:last-of-type td { border-bottom: 0; }
-/* END rounding borders of tables 'Clubs' and 'Courts'. */
+.places-section-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
 
-table#t_courts td:last-of-type { text-align:center; }
+.places-area h3 {
+    margin: 1.2rem 0 0.6rem 0;
+}
+
+details.place-card {
+    background-color: var(--table-bg-color);
+    border: 1px solid var(--table-border-color);
+    border-radius: 0.5rem;
+    margin-bottom: 0.4rem;
+    scroll-margin-top: 1rem;
+    word-break: break-word;
+}
+
+details.place-card > summary {
+    padding: 0.6rem 0.75rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    -webkit-tap-highlight-color: transparent;
+}
+
+details.place-card[open] > summary {
+    background-color: var(--th-bg-color);
+    border-bottom: 1px solid var(--table-border-color);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.place-card .detail-body {
+    padding: 0.25rem 0.75rem 0.6rem 0.75rem;
+}
+
+.place-label {
+    opacity: 0.7;
+}
+
+.place-card .place-schedule {
+    margin-top: 0.5rem;
+}
+
+.place-card .place-schedule .competitions-content {
+    padding-left: 0;
+}
+
+.place-card .place-schedule .competitions-cell-title {
+    font-weight: normal;
+}
 
 .warn {
     font-size: small;
@@ -598,6 +620,7 @@ div#copyright {
 
 div#placeInfoOverlay {
     display:none;
+    background-color: var(--table-bg-color);
     position:absolute;
     z-index:10001;
     border: 1px solid var(--dialog-border-color);
@@ -617,11 +640,13 @@ div#placeInfoOverlay {
     z-index: 10000;
 }
 
-.place-info-overlay-title-cell {
+.place-info-overlay-title {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+    padding: 10px;
+    font-weight: bold;
     background-color: var(--dialog-titlebar-bg);
     border-bottom: 1px solid var(--dialog-border-color);
 }
@@ -646,28 +671,18 @@ div#placeInfoOverlay {
     background: transparent;
 }
 
-#placeInfoOverlay table {
-    width: 100%;
-    border-collapse: collapse;
-    border: none;
-    margin: 0;
+.place-info-overlay-body {
+    padding: 0 10px 10px 10px;
+    word-break: break-word;
 }
 
-#placeInfoOverlay td,
-#placeInfoOverlay th {
-    background-color: var(--table-bg-color);
-    opacity: 1;
-}
-
-#placeInfoOverlay tr:nth-child(1) td { font-weight: bold; }
-
-.place-info-overlay-competitions-cell {
-    padding: 0;
+.place-info-overlay-body .place-schedule {
+    margin: 10px -10px -10px -10px;
     border-top: 1px dashed var(--table-border-color);
 }
 
-.table-competition-schedule {
-    margin-top: 0.2rem;
+.place-info-overlay-body .competitions-summary {
+    padding: 0.5rem 0.5rem;
 }
 
 .competitions-summary {
@@ -678,10 +693,6 @@ div#placeInfoOverlay {
     user-select: none;
     -webkit-tap-highlight-color: transparent;
     list-style: none;
-}
-
-.place-info-overlay-competitions-summary {
-    padding: 0.5rem 0.5rem;
 }
 
 .competitions-summary::-webkit-details-marker {
@@ -709,10 +720,6 @@ div#placeInfoOverlay {
     padding: 3px 6px 6px 6px;
 }
 
-.table-competition-schedule .competitions-content {
-    padding-left: 0;
-}
-
 .place-info-overlay-competition {
     margin-top: 0.25rem;
     margin-left: 0.5rem;
@@ -722,10 +729,6 @@ div#placeInfoOverlay {
 
 .competitions-cell-title {
     font-weight: bold;
-}
-
-.table-competition-schedule .competitions-cell-title {
-    font-weight: normal;
 }
 
 .place-info-overlay-competition ul {

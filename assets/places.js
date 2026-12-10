@@ -1,9 +1,9 @@
-const court = "court";
 const club = "club";
+const spot = "spot";
 window.PLACE_ALIASES = [
     {
         id: "place-21-craft",
-        type: court,
+        type: spot,
         title: {uk: "21 Craft", en: "21 Craft"},
         aliases: ["21 крафт"]
     },
@@ -27,7 +27,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-beresteiskyi-134",
-        type: court,
+        type: spot,
         title: {uk: "Берестейський проспект, 134", en: "Beresteiskyi Avenue, 134"},
         aliases: [],
         address: {uk: "Берестейський проспект, 134", en: "Beresteiskyi Avenue, 134"}
@@ -98,39 +98,39 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-holosiiv",
-        type: court,
+        type: spot,
         title: {uk: "Голосіїв", en: "Holosiïv"},
         aliases: ["Holosiiv"],
     },
     {
         id: "place-holosiivsky-park",
-        type: court,
+        type: spot,
         title: {uk: "Голосіївський парк", en: "Holosiïvsky Park"},
         aliases: ["Голосеевский парк", "Рильського", "Holosiivsky Park"],
         address: {uk: "Голосіївський парк", en: "Holosiïvsky Park"}
     },
     {
         id: "place-hvylovyi",
-        type: court,
+        type: spot,
         title: {uk: "Хвильовий", en: "Khvylʹovyy"},
         aliases: ["HVLV", "Hvylovyi", "Khvylʹovyy"],
         address: {uk: "Верхній Вал 18", en: "Verkhnii Val 18"}
     },
     {
         id: "place-hydropark-venice-beach",
-        type: court,
+        type: spot,
         title: {uk: "Гідропарк - біля пляжу \"Венеція\"", en: "Hydropark - near Venice Beach"},
         aliases: ["Гидропарк"]
     },
     {
         id: "place-hydropark-veterans",
-        type: court,
+        type: spot,
         title: {uk: "Гідропарк - за кортами великого тенісу", en: "Hydropark - behind lawn tennis courts"},
         aliases: ["ветеранський", "veterans", "Гидропарк"]
     },
     {
         id: "place-kink",
-        type: court,
+        type: spot,
         title: {uk: "Kink Bar", en: "Kink Bar"},
         aliases: ["Кінк Бар", "Кинк Бар"]
     },
@@ -160,7 +160,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-kyiv-mohyla-academy",
-        type: court,
+        type: spot,
         title: {uk: "Києво-Могилянська академія", en: "Kyiv-Mohyla Academy"},
         aliases: ["Киево-Могилянская академия"]
     },
@@ -198,7 +198,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-parkovo-syretska-12a",
-        type: court,
+        type: spot,
         title: {uk: "вулиця Парково-Сирецька, 12А", en: "Parkovo-Syretska Street, 12A"},
         aliases: [],
         address: {uk: "вулиця Парково-Сирецька, 12А", en: "Parkovo-Syretska Street, 12А"}
@@ -422,7 +422,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-vdng-urban-park",
-        type: court,
+        type: spot,
         title: {uk: "Урбан-парк ВДНГ", en: "VDNG Urban-Park"},
         aliases: ["ВДНХ", "VDNH"],
         address: {uk: "ВДНГ", en: "VDNG"}
@@ -432,5 +432,443 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Воля", en: "Volia"},
         aliases: ["Перова"]
+    },
+    {
+        id: "place-bulvar-rudenka-14d",
+        type: spot,
+        title: {uk: "бульвар Руденка, 14Д", en: "Rudenka Boulevard, 14D"},
+        aliases: []
+    },
+    {
+        id: "place-bulvar-verkhovnoyi-rady-19b",
+        type: spot,
+        title: {uk: "бульвар Верховної Ради, 19Б", en: "Verkhovnoi Rady Boulevard, 19B"},
+        aliases: []
+    },
+    {
+        id: "place-dniprovska-naberezhna-2",
+        type: spot,
+        title: {uk: "Дніпровська набережна, 2", en: "Dniprovska Embankment, 2"},
+        aliases: []
+    },
+    {
+        id: "place-halaktyka-zhk",
+        type: spot,
+        title: {uk: "Галактика, ЖК", en: "Galaktyka, Residential Complex"},
+        aliases: []
+    },
+    {
+        id: "place-kafe-kashtan",
+        type: spot,
+        title: {uk: "Кафе \"Каштан\"", en: "\"Kashtan\" coffeehouse"},
+        aliases: []
+    },
+    {
+        id: "place-kurenivskyy-park",
+        type: spot,
+        title: {uk: "Куренівський парк", en: "Kurenivsky Park"},
+        aliases: []
+    },
+    {
+        id: "place-kvitnevyy-provulok-1b",
+        type: spot,
+        title: {uk: "Квітневий провулок, 1Б", en: "Kvitnevyy Lane, 1B"},
+        aliases: []
+    },
+    {
+        id: "place-ministerskyy-klub",
+        type: spot,
+        title: {uk: "Міністерський клуб", en: "Ministersky Club"},
+        aliases: []
+    },
+    {
+        id: "place-ozero-radunka",
+        type: spot,
+        title: {uk: "Озеро Радунка", en: "Radunka Lake"},
+        aliases: []
+    },
+    {
+        id: "place-park-kioto",
+        type: spot,
+        title: {uk: "Парк Кіото", en: "Kyoto Park"},
+        aliases: []
+    },
+    {
+        id: "place-park-natalka",
+        type: spot,
+        title: {uk: "Парк Наталка", en: "Natalka Park"},
+        aliases: []
+    },
+    {
+        id: "place-park-paradzhanova",
+        type: spot,
+        title: {uk: "Парк Параджанова", en: "Paradzhanova Park"},
+        aliases: []
+    },
+    {
+        id: "place-park-partyzanskoyi-slavy",
+        type: spot,
+        title: {uk: "Парк Партизанської Слави", en: "Partisan Glory Park"},
+        aliases: []
+    },
+    {
+        id: "place-park-peremoha-brovary",
+        type: spot,
+        title: {uk: "Парк Перемога (Бровари)", en: "Peremoha Park (Brovary)"},
+        aliases: []
+    },
+    {
+        id: "place-park-peremoha-kyyiv",
+        type: spot,
+        title: {uk: "Парк Перемога (Київ)", en: "Peremoha Park (Kyiv)"},
+        aliases: []
+    },
+    {
+        id: "place-park-sovky",
+        type: spot,
+        title: {uk: "Парк Совки", en: "Sovky Park"},
+        aliases: []
+    },
+    {
+        id: "place-park-veselka",
+        type: spot,
+        title: {uk: "Парк Веселка", en: "Veselka Park"},
+        aliases: []
+    },
+    {
+        id: "place-politekhnichnyy-provulok-3",
+        type: spot,
+        title: {uk: "Політехнічний провулок, 3", en: "Politekhnichnyi Lane, 3"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-chervonoyi-kalyny-14-13",
+        type: spot,
+        title: {uk: "проспект Червоної Калини, 14/13", en: "Chervonoi Kalyny Avenue, 14/13"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-chervonoyi-kalyny-1a-bilya-parkovky",
+        type: spot,
+        title: {uk: "проспект Червоної Калини, 1А — біля парковки", en: "Chervonoi Kalyny Avenue, 1A — next to the parking lot"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-chervonoyi-kalyny-1a-u-dvori",
+        type: spot,
+        title: {uk: "проспект Червоної Калини, 1А — у дворі", en: "Chervonoi Kalyny Avenue, 1A — in the courtyard"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-chervonoyi-kalyny-21b",
+        type: spot,
+        title: {uk: "проспект Червоної Калини, 21Б", en: "Chervonoi Kalyny Avenue, 21B"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-pravdy-17a",
+        type: spot,
+        title: {uk: "проспект Правди, 17А", en: "Pravdy Avenue, 17A"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-shukhevycha-14",
+        type: spot,
+        title: {uk: "проспект Шухевича, 14", en: "Shukhevycha Avenue, 14"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-shukhevycha-30",
+        type: spot,
+        title: {uk: "проспект Шухевича, 30", en: "Shukhevycha Avenue, 30"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-shukhevycha-4",
+        type: spot,
+        title: {uk: "проспект Шухевича, 4", en: "Shukhevycha Avenue, 4"},
+        aliases: []
+    },
+    {
+        id: "place-prospekt-svobody-2",
+        type: spot,
+        title: {uk: "проспект Свободи, 2", en: "Svobody Avenue, 2"},
+        aliases: []
+    },
+    {
+        id: "place-rusanivska-kosa",
+        type: spot,
+        title: {uk: "Русанівська коса", en: "Rusanivska sandspit"},
+        aliases: []
+    },
+    {
+        id: "place-rusanivska-naberezhna-18-1",
+        type: spot,
+        title: {uk: "Русанівська набережна 18/1", en: "Rusanivska Embankment, 18/1"},
+        aliases: []
+    },
+    {
+        id: "place-shkola-182",
+        type: spot,
+        title: {uk: "Школа №182", en: "School #182"},
+        aliases: []
+    },
+    {
+        id: "place-shkola-264",
+        type: spot,
+        title: {uk: "Школа №264", en: "School #264"},
+        aliases: []
+    },
+    {
+        id: "place-skver-heroyiv-sevastopolya",
+        type: spot,
+        title: {uk: "Сквер Героїв Севастополя", en: "Skver Heroyiv Sevastopolya"},
+        aliases: []
+    },
+    {
+        id: "place-solomyanskyy-landshaftnyy-park",
+        type: spot,
+        title: {uk: "Соломʼянський ландшафтний парк", en: "Solomianskyi Landscape Park"},
+        aliases: []
+    },
+    {
+        id: "place-sport-joy",
+        type: spot,
+        title: {uk: "Sport & Joy", en: "Sport & Joy"},
+        aliases: []
+    },
+    {
+        id: "place-sportmaydanchyk-nau",
+        type: spot,
+        title: {uk: "Спортмайданчик НАУ", en: "NAU Gym"},
+        aliases: []
+    },
+    {
+        id: "place-voskresenskyy-prospekt-3",
+        type: spot,
+        title: {uk: "Воскресенський проспект, 3", en: "Voskresensky Avenue, 3"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-balzaka-6",
+        type: spot,
+        title: {uk: "вулиця Бальзака, 6", en: "Balzac Street, 6"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-balzaka-61a",
+        type: spot,
+        title: {uk: "вулиця Бальзака, 61А", en: "Balzac Street, 61A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-balzaka-63",
+        type: spot,
+        title: {uk: "вулиця Бальзака, 63", en: "Balzac Street, 63"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-balzaka-92a",
+        type: spot,
+        title: {uk: "вулиця Бальзака, 92А", en: "Balzac Street, 92A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-dashkevycha-2v",
+        type: spot,
+        title: {uk: "вулиця Дашкевича, 2В", en: "Dashkevycha Street, 2V"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-dobrokhotova-7",
+        type: spot,
+        title: {uk: "вулиця Доброхотова, 7", en: "Dobrokhotova Street, 7"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-entuziastiv-33",
+        type: spot,
+        title: {uk: "вулиця Ентузіастів, 33", en: "Entuziastiv Street, 33"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-harmatna-38b",
+        type: spot,
+        title: {uk: "вулиця Гарматна, 38Б", en: "Harmatna Street, 38B"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-honchara-55b",
+        type: spot,
+        title: {uk: "вулиця Гончара, 55Б", en: "Honchara Street, 55-B"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-hradynska-10",
+        type: spot,
+        title: {uk: "вулиця Градинська, 10", en: "Hradynska Street, 10"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-kashtanova-8a",
+        type: spot,
+        title: {uk: "вулиця Каштанова, 8А", en: "Kashtanova Street, 8A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-kolasa-5",
+        type: spot,
+        title: {uk: "вулиця Коласа, 5", en: "Kolasa Street, 5"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-kulisha-1",
+        type: spot,
+        title: {uk: "вулиця Куліша, 1", en: "Kulisha Street, 1"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-kulisha-17",
+        type: spot,
+        title: {uk: "вулиця Куліша, 17", en: "Kulisha Street, 17"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-kulisha-5b",
+        type: spot,
+        title: {uk: "вулиця Куліша, 5Б", en: "Kulisha Street, 5B"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-liskivska-30",
+        type: spot,
+        title: {uk: "вулиця Лісківська, 30", en: "Liskivska Street, 30"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-liskivska-5",
+        type: spot,
+        title: {uk: "вулиця Лісківська, 5", en: "Liskivska Street, 5"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-lyfarya-1a",
+        type: spot,
+        title: {uk: "вулиця Лифаря, 1А", en: "Lyfaria Street, 1A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-mykilsko-slobidska-4b",
+        type: spot,
+        title: {uk: "вулиця Микільсько-Слобідська, 4Б", en: "Mykilsko-Slobidska Street, 4B"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-mykilsko-slobidska-63",
+        type: spot,
+        title: {uk: "вулиця Микільсько-Слобідська, 63", en: "Mykilsko-Slobidska Street, 63"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-mykilsko-slobidska-6a",
+        type: spot,
+        title: {uk: "вулиця Микільсько-Слобідська, 6А", en: "Mykilsko-Slobidska Street, 6A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-myloslavska-41-15",
+        type: spot,
+        title: {uk: "вулиця Милославська, 41/15", en: "Myloslavska Street, 41/15"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-obolonska-12",
+        type: spot,
+        title: {uk: "вулиця Оболонська, 12", en: "Obolonska Street, 12"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-ovanesa-tumanyana-8",
+        type: spot,
+        title: {uk: "вулиця Ованеса Туманяна, 8", en: "Ovanesa Tumanyana Street, 8"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-rayduzhna-3",
+        type: spot,
+        title: {uk: "вулиця Райдужна, 3", en: "Raiduzhna Street, 3"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-ronalda-reyhana-42",
+        type: spot,
+        title: {uk: "вулиця Рональда Рейгана, 42", en: "Ronald Reagan Street, 42"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-sakhravska-kryukivshchyna",
+        type: spot,
+        title: {uk: "вулиця Сахравська, Крюківщина", en: "Sakhravska Street, Kriukivshchyna"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-sverstyuka-10a",
+        type: spot,
+        title: {uk: "вулиця Сверстюка, 10А", en: "Sverstuka Street, 10A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-tuluzy-6a",
+        type: spot,
+        title: {uk: "вулиця Тулузи, 6А", en: "Tuluzy Street, 6A"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-urlivska-23",
+        type: spot,
+        title: {uk: "вулиця Урлівська, 23", en: "Urlivska Street, 23"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-voskresenska-14d",
+        type: spot,
+        title: {uk: "вулиця Воскресенська, 14Д", en: "Voskresenska Street, 14D"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-voskresenska-16b",
+        type: spot,
+        title: {uk: "вулиця Воскресенська, 16Б", en: "Voskresenska Street, 16B"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-yanusha-korchaka-23",
+        type: spot,
+        title: {uk: "вулиця Януша Корчака, 23", en: "Yanusha Korchaka Street, 23"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-yanusha-korchaka-25",
+        type: spot,
+        title: {uk: "вулиця Януша Корчака, 25", en: "Yanusha Korchaka Street, 25"},
+        aliases: []
+    },
+    {
+        id: "place-vulytsya-zakrevskoho-49a",
+        type: spot,
+        title: {uk: "вулиця Закревського, 49А", en: "Zakrevsky Street, 49A"},
+        aliases: []
+    },
+    {
+        id: "place-x-park",
+        type: spot,
+        title: {uk: "X-Парк", en: "X-Park"},
+        aliases: []
+    },
+    {
+        id: "place-zakrevsky-trts",
+        type: spot,
+        title: {uk: "ZakrevSky (ТРЦ)", en: "ZakrevSky Mall"},
+        aliases: []
     }
 ];

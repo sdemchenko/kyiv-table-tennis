@@ -1,4 +1,4 @@
-// place name → <tr> with info about a club or court
+// place name (and its aliases) → the <details class="place-card"> of a club or spot
 const places = new Map();
 
 // Search/autocomplete records for shareable place links.
@@ -10,6 +10,7 @@ $(document).ready(function () {
     populatePlacesMap();
     configurePlaceNameLinksToOpenPlaceInfoOverlay();
     configureSharePlaceSearch();
+    configurePlaceCards();
     fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
     setInterval(fetchSchedule, 10 * 60 * 1000);
 });
@@ -75,21 +76,23 @@ function getCompetitionScheduleHtml(placeName) {
     return '';
 }
 
-function injectCompetitionSchedulesIntoTables() {
-    $('#t_clubs tbody tr, #t_courts tbody tr').each(function () {
-        const $row = $(this);
-        const placeName = $row.find('td').first().text().trim();
+/**
+ * Fills the empty <tt>.place-schedule</tt> slot of every place card with that place's competitions.
+ * The schedule changes several times a day, so this runs on every schedule fetch and is never baked into the HTML.
+ */
+function injectCompetitionSchedulesIntoPlaceCards() {
+    $('details.place-card').each(function () {
+        const $card = $(this);
+        const placeName = getPlaceCardName($card);
         if (!placeName) return;
 
+        const $slot = $card.find('.place-schedule').first();
         const scheduleHtml = getCompetitionScheduleHtml(placeName);
-        if (scheduleHtml) {
-            const $descriptionCell = $row.find('td').eq(1);
-            // Check if it's already there (to avoid duplicates if inject is called multiple times)
-            if ($descriptionCell.find('.table-competition-schedule').length > 0) return;
-            // Append as a new block at the end of the description cell
-            const $container = $('<div class="table-competition-schedule"></div>').append(scheduleHtml);
-            $descriptionCell.append($container);
-        }
+
+        // Skip identical content, so that a periodic refresh does not collapse a schedule the user has just opened.
+        if ($slot.data('scheduleHtml') === scheduleHtml) return;
+        $slot.data('scheduleHtml', scheduleHtml);
+        $slot.html(scheduleHtml).prop('hidden', !scheduleHtml);
     });
 }
 
@@ -129,7 +132,7 @@ function fetchSchedule() {
             highlightToday();
             updateTournamentsVisibility();
             updateOtherCompetitionsVisibility();
-            injectCompetitionSchedulesIntoTables();
+            injectCompetitionSchedulesIntoPlaceCards();
             $('#schedule_error').hide();
             try {
                 fetchChangelog();
@@ -302,38 +305,36 @@ function populatePlacesMap() {
         });
     });
 
-    $('#t_clubs tbody tr, #t_courts tbody tr').each(function () {
-        const $row = $(this);
-        const $cells = $row.find('td');
-        const $nameCell = $cells.first();
-        const name = $nameCell.text().trim();
+    $('details.place-card').each(function () {
+        const $card = $(this);
+        const name = getPlaceCardName($card);
         if (!name) return;
 
-        const type = $row.closest('table').attr('id') === 't_clubs' ? 'club' : 'court';
-        const matchedAlias = placeBySearchText.get(normalizeSearchText(name));
-        const id = matchedAlias?.id || makePlaceId(name);
-
-        if (!$row.attr('id')) {
-            $row.attr('id', id);
+        const id = this.id;
+        if (!id) {
+            console.warn(`Place card "${name}" has no id`);
+            return;
         }
 
-        places.set(name, $row.clone());
+        const type = $card.closest('#t_clubs').length ? 'club' : 'spot';
+        const matchedAlias = placeBySearchText.get(normalizeSearchText(id)) || placeBySearchText.get(normalizeSearchText(name));
+
+        places.set(name, $card);
 
         if (matchedAlias) {
             getPlaceSearchTexts(matchedAlias).forEach(alias => {
-                if (alias) places.set(alias, $row.clone());
+                if (alias) places.set(alias, $card);
             });
         }
 
         const currentLang = getCurrentLanguage();
         const title = matchedAlias?.title?.[currentLang] || matchedAlias?.title?.uk || matchedAlias?.title?.en || name;
-        //const address = matchedAlias?.address?.[currentLang] || matchedAlias?.address?.uk || matchedAlias?.address?.en || $cells.last().text().trim();
         const displayDetail = type === 'club'
-            ? $cells.eq(2).text().trim()
-            : $cells.eq(1).text().trim();
+            ? getPlaceAddressText($card)
+            : $card.find('.place-description').first().text().replace(/\s+/g, ' ').trim();
 
         shareablePlaces.push({
-            id: $row.attr('id'),
+            id,
             type,
             title,
             nameVariants: [
@@ -345,16 +346,25 @@ function populatePlacesMap() {
                 ...(matchedAlias?.keywords || [])
             ].filter(Boolean),
             displayDetail,
-            row: $row,
             searchText: [
                 name,
-                $row.text(),
+                $card.text(),
                 matchedAlias ? getPlaceSearchTexts(matchedAlias).join(' ') : ''
             ].join(' ')
         });
     });
 
     warnAboutMissingPlaceAliases(placeRegistry);
+}
+
+function getPlaceCardName($card) {
+    return $card.children('summary').text().trim();
+}
+
+function getPlaceAddressText($card) {
+    const $address = $card.find('.place-address').first().clone();
+    $address.find('.place-label').remove();
+    return $address.text().replace(/\s+/g, ' ').trim();
 }
 
 function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
@@ -370,65 +380,28 @@ function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
     $(document).on('click', 'a[data-place]', function (e) {
         e.preventDefault();
         const placeName = $(this).data('place');
-        const $row = places.get(placeName);
-        if ($row) {
-            // Populate overlay with the row
-            const $clonedRow = $row.clone();
-
+        const $card = places.get(placeName);
+        if ($card) {
             // Create backdrop if it doesn't exist
             if ($('#placeInfoOverlayBackdrop').length === 0) {
                 $('<div id="placeInfoOverlayBackdrop"></div>').appendTo('body');
             }
             $('#placeInfoOverlayBackdrop').fadeIn(animationDuration);
 
-            // Transform the row into a single column multi-row table
-            const overlayTable = placeInfoOverlay.html(`<table><tbody></tbody></table>`).find('tbody');
-            let isFirstOverlayCell = true;
+            // The overlay shows a live copy of the card body, so it includes the schedule injected into the card.
+            const $body = $card.children('.detail-body').clone().addClass('place-info-overlay-body');
 
-            $clonedRow.find('td').each(function () {
-
-                // Disable links in overlays to other overlays
-                $(this).find('a[data-place]').each(function () {
-                    $(this).replaceWith($('<span data-place="">').append($(this).text()));
-                });
-
-                if ($(this).text().trim() === '') {
-                    return;
-                }
-
-                if (isFirstOverlayCell) {
-                    $(this)
-                        .addClass('place-info-overlay-title-cell')
-                        .append(`<button type="button" class="place-info-overlay-close" aria-label="Close">×</button>`);
-                    isFirstOverlayCell = false;
-                }
-
-                const $newRow = $('<tr></tr>');
-                $newRow.append($(this)); // move the cell into the new row
-                overlayTable.append($newRow);
+            // Disable links in overlays to other overlays
+            $body.find('a[data-place]').each(function () {
+                $(this).replaceWith($('<span data-place="">').append($(this).text()));
             });
+            $body.find('.competitions-details').removeAttr('open');
 
-            // Add events info (tournaments, ladders, etc.) grouped by day
-            const scheduleHtml = getCompetitionScheduleHtml(placeName);
+            const $title = $('<div class="place-info-overlay-title"></div>')
+                .append($('<span></span>').text(getPlaceCardName($card)))
+                .append('<button type="button" class="place-info-overlay-close" aria-label="Close">×</button>');
 
-            if (scheduleHtml) {
-                const $eventsRow = $(`
-                    <tr>
-                        <td class="place-info-overlay-competitions-cell">
-                            ${scheduleHtml}
-                        </td>
-                    </tr>
-                `);
-                // Adapt classes for overlay specifically if needed, but here we just append it.
-                // We previously used specific classes like place-info-overlay-competitions-details.
-                // Let's make getCompetitionScheduleHtml generic and use shared styles.
-                $eventsRow.find('.competitions-details').addClass('place-info-overlay-competitions-details');
-                $eventsRow.find('.competitions-summary').addClass('place-info-overlay-competitions-summary');
-                $eventsRow.find('.competitions-cell-title').addClass('place-info-overlay-competitions-cell-title');
-                $eventsRow.find('.competitions-content').addClass('place-info-overlay-competitions-content');
-
-                overlayTable.append($eventsRow);
-            }
+            placeInfoOverlay.empty().append($title, $body);
 
             // Position overlay below the clicked link and aligned with the schedule container
             const scheduleContainer = $('#scheduleContainer');
@@ -438,7 +411,7 @@ function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
                 'max-width': scheduleContainer.outerWidth() + 'px'
             }).fadeIn(animationDuration);
         } else {
-            console.warn(`No row found for place name "${placeName}"`);
+            console.warn(`No place card found for place name "${placeName}"`);
         }
     });
 
@@ -518,7 +491,7 @@ function configureSharePlaceSearch() {
         }
     }).autocomplete('instance')._renderItem = function (ul, item) {
         const place = item.place;
-        const typeLabel = place.type === 'club' ? labels.club : labels.court;
+        const typeLabel = place.type === 'club' ? labels.club : labels.spot;
         const meta = [typeLabel, place.displayDetail].filter(Boolean).join(' — ');
 
         return $('<li>')
@@ -536,9 +509,6 @@ function configureSharePlaceSearch() {
         if (url) copySharePlaceUrl(url, placeId);
     });
 
-    if (location.hash.startsWith('#place-')) {
-        highlightSharedPlace(location.hash.slice(1));
-    }
 }
 
 function selectSharePlace(place) {
@@ -548,11 +518,8 @@ function selectSharePlace(place) {
     $('#sharePlaceLink').val(url);
     $('#sharePlaceSelected').prop('hidden', false);
 
-    copySharePlaceUrl(url, place.id).then(copied => {
-        if (copied) {
-    highlightSharedPlace(place.id);
-        }
-    });
+    copySharePlaceUrl(url, place.id);
+    revealPlace(place.id);
 }
 
 function makeSharePlaceUrl(placeId) {
@@ -603,22 +570,51 @@ function showSharePlaceStatus(message, placeId) {
     }
 }
 
-function highlightSharedPlace(placeId) {
-    const row = document.getElementById(placeId);
-    if (!row) return;
+/**
+ * Opens the card of the place, scrolls to it, and briefly flashes its summary.
+ * Also understands the ids that the English page used to generate at runtime (<tt>data-legacy-id</tt>).
+ */
+function revealPlace(placeId) {
+    const card = document.getElementById(placeId)
+        || Array.from(document.querySelectorAll('details.place-card[data-legacy-id]'))
+            .find(c => c.dataset.legacyId.split(/\s+/).includes(placeId));
+    if (!card || !card.matches('details.place-card')) return false;
 
-    row.scrollIntoView({
-        block: 'center'
-    });
+    card.open = true;
+    card.scrollIntoView({block: 'start'});
 
     if (document.activeElement && document.activeElement !== document.body) {
         document.activeElement.blur();
     }
 
-    $(row)
-        .removeClass('shared-place-highlight')
-        .width(); // Force reflow to restart animation.
-    $(row).addClass('shared-place-highlight');
+    card.classList.remove('place-flash');
+    void card.offsetWidth; // Force reflow to restart the animation.
+    card.classList.add('place-flash');
+    return true;
+}
+
+function revealPlaceFromLocationHash() {
+    if (!location.hash.startsWith('#place-')) return;
+    try {
+        revealPlace(decodeURIComponent(location.hash.slice(1)));
+    } catch (e) {
+        console.warn('Cannot open the place from the URL hash', e);
+    }
+}
+
+/**
+ * Wires the 'Expand all' / 'Collapse all' buttons of the places sections, and the #place-... deep links.
+ */
+function configurePlaceCards() {
+    $(document).on('click', '.places-expand-all', function () {
+        $(this).closest('.places-section').find('details.place-card').prop('open', true);
+    });
+    $(document).on('click', '.places-collapse-all', function () {
+        $(this).closest('.places-section').find('details.place-card').prop('open', false);
+    });
+
+    revealPlaceFromLocationHash();
+    $(window).on('hashchange', revealPlaceFromLocationHash);
 }
 
 function showSharedPlaceCopyBadge() {
@@ -742,14 +738,14 @@ function getSharePlaceLabels() {
     return isUkrainian()
         ? {
             club: 'клуб',
-            court: 'майданчик',
+            spot: 'майданчик',
             copied: 'Посилання скопійовано.',
             copiedBadge: '✓ Посилання скопійовано',
             copyManually: 'Не вдалося скопіювати автоматично. Скопіюйте посилання з поля нижче.'
         }
         : {
             club: 'club',
-            court: 'court',
+            spot: 'spot',
             copied: 'Link copied.',
             copiedBadge: '✓ Link copied',
             copyManually: 'Could not copy automatically. Please copy the link from the field below.'
