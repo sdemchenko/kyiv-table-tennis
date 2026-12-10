@@ -439,6 +439,14 @@ details.place-card > summary {
     -webkit-tap-highlight-color: transparent;
 }
 
+/* A collapsed card is a single row: a long name is cut with an ellipsis (an opened card shows it in full). */
+details.place-card:not([open]) > summary {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
 /* A subtle chevron instead of the heavy +/- icon, which is too loud in long lists. */
 details.place-card > summary::before,
 details.place-card[open] > summary::before {
