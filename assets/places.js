@@ -572,21 +572,21 @@ window.PLACE_ALIASES = [
         aliases: []
     },
     {
-        id: "place-prospekt-shukhevycha-14",
+        id: "place-prospekt-romana-shukhevycha-14",
         type: spot,
-        title: {uk: "проспект Шухевича, 14", en: "Shukhevycha Avenue, 14"},
+        title: {uk: "проспект Романа Шухевича, 14", en: "Romana Shukhevycha Avenue, 14"},
         aliases: []
     },
     {
-        id: "place-prospekt-shukhevycha-30",
+        id: "place-prospekt-romana-shukhevycha-30",
         type: spot,
-        title: {uk: "проспект Шухевича, 30", en: "Shukhevycha Avenue, 30"},
+        title: {uk: "проспект Романа Шухевича, 30", en: "Romana Shukhevycha Avenue, 30"},
         aliases: []
     },
     {
-        id: "place-prospekt-shukhevycha-4",
+        id: "place-prospekt-romana-shukhevycha-4",
         type: spot,
-        title: {uk: "проспект Шухевича, 4", en: "Shukhevycha Avenue, 4"},
+        title: {uk: "проспект Романа Шухевича, 4", en: "Romana Shukhevycha Avenue, 4"},
         aliases: []
     },
     {
@@ -650,33 +650,33 @@ window.PLACE_ALIASES = [
         aliases: []
     },
     {
-        id: "place-vulytsya-balzaka-6",
+        id: "place-vulytsya-onore-de-balzaka-6",
         type: spot,
-        title: {uk: "вулиця Бальзака, 6", en: "Balzac Street, 6"},
+        title: {uk: "вулиця Оноре де Бальзака, 6", en: "Honoré de Balzac Street, 6"},
         aliases: []
     },
     {
-        id: "place-vulytsya-balzaka-61a",
+        id: "place-vulytsya-onore-de-balzaka-61a",
         type: spot,
-        title: {uk: "вулиця Бальзака, 61А", en: "Balzac Street, 61A"},
+        title: {uk: "вулиця Оноре де Бальзака, 61А", en: "Honoré de Balzac Street, 61A"},
         aliases: []
     },
     {
-        id: "place-vulytsya-balzaka-63",
+        id: "place-vulytsya-onore-de-balzaka-63",
         type: spot,
-        title: {uk: "вулиця Бальзака, 63", en: "Balzac Street, 63"},
+        title: {uk: "вулиця Оноре де Бальзака, 63", en: "Honoré de Balzac Street, 63"},
         aliases: []
     },
     {
-        id: "place-vulytsya-balzaka-92a",
+        id: "place-vulytsya-onore-de-balzaka-92a",
         type: spot,
-        title: {uk: "вулиця Бальзака, 92А", en: "Balzac Street, 92A"},
+        title: {uk: "вулиця Оноре де Бальзака, 92А", en: "Honoré de Balzac Street, 92A"},
         aliases: []
     },
     {
-        id: "place-vulytsya-dashkevycha-2v",
+        id: "place-vulytsya-ostafiya-dashkevycha-2v",
         type: spot,
-        title: {uk: "вулиця Дашкевича, 2В", en: "Dashkevycha Street, 2V"},
+        title: {uk: "вулиця Остафія Дашкевича, 2В", en: "Ostafiia Dashkevycha Street, 2V"},
         aliases: []
     },
     {
@@ -698,9 +698,9 @@ window.PLACE_ALIASES = [
         aliases: []
     },
     {
-        id: "place-vulytsya-honchara-55b",
+        id: "place-vulytsya-olesya-honchara-55b",
         type: spot,
-        title: {uk: "вулиця Гончара, 55Б", en: "Honchara Street, 55-B"},
+        title: {uk: "вулиця Олеся Гончара, 55Б", en: "Olesia Honchara Street, 55-B"},
         aliases: []
     },
     {
@@ -716,27 +716,27 @@ window.PLACE_ALIASES = [
         aliases: []
     },
     {
-        id: "place-vulytsya-kolasa-5",
+        id: "place-vulytsya-yakuba-kolasa-5",
         type: spot,
-        title: {uk: "вулиця Коласа, 5", en: "Kolasa Street, 5"},
+        title: {uk: "вулиця Якуба Коласа, 5", en: "Yakuba Kolasa Street, 5"},
         aliases: []
     },
     {
-        id: "place-vulytsya-kulisha-1",
+        id: "place-vulytsya-panteleymona-kulisha-1",
         type: spot,
-        title: {uk: "вулиця Куліша, 1", en: "Kulisha Street, 1"},
+        title: {uk: "вулиця Пантелеймона Куліша, 1", en: "Panteleimona Kulisha Street, 1"},
         aliases: []
     },
     {
-        id: "place-vulytsya-kulisha-17",
+        id: "place-vulytsya-panteleymona-kulisha-17",
         type: spot,
-        title: {uk: "вулиця Куліша, 17", en: "Kulisha Street, 17"},
+        title: {uk: "вулиця Пантелеймона Куліша, 17", en: "Panteleimona Kulisha Street, 17"},
         aliases: []
     },
     {
-        id: "place-vulytsya-kulisha-5b",
+        id: "place-vulytsya-panteleymona-kulisha-5b",
         type: spot,
-        title: {uk: "вулиця Куліша, 5Б", en: "Kulisha Street, 5B"},
+        title: {uk: "вулиця Пантелеймона Куліша, 5Б", en: "Panteleimona Kulisha Street, 5B"},
         aliases: []
     },
     {
@@ -752,9 +752,9 @@ window.PLACE_ALIASES = [
         aliases: []
     },
     {
-        id: "place-vulytsya-lyfarya-1a",
+        id: "place-vulytsya-serzha-lyfarya-1a",
         type: spot,
-        title: {uk: "вулиця Лифаря, 1А", en: "Lyfaria Street, 1A"},
+        title: {uk: "вулиця Сержа Лифаря, 1А", en: "Serzha Lyfaria Street, 1A"},
         aliases: []
     },
     {
@@ -854,9 +854,9 @@ window.PLACE_ALIASES = [
         aliases: []
     },
     {
-        id: "place-vulytsya-zakrevskoho-49a",
+        id: "place-vulytsya-mykoly-zakrevskoho-49a",
         type: spot,
-        title: {uk: "вулиця Закревського, 49А", en: "Zakrevsky Street, 49A"},
+        title: {uk: "вулиця Миколи Закревського, 49А", en: "Mykoly Zakrevsky Street, 49A"},
         aliases: []
     },
     {
