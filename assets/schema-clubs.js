@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const cleanCell = cells[1].cloneNode(true);
         cleanCell.querySelectorAll('[data-no-ld], .view-place').forEach((el) => el.remove());
 
-        const entityId = `${baseUrl}#${(row.dataset.ldId)}`;
+        const entityId = `${baseUrl}#${(row.id)}`;
 
         // Extract only club +380... phone numbers
         const phones = cleanCell.textContent.match(/\+380\d{9}/g) || [];
@@ -52,13 +52,9 @@ document.addEventListener('DOMContentLoaded', () => {
         let locality = isEn ? 'Kyiv' : 'Київ';
         if (/ірпінь|irpin/i.test(addressRaw)) locality = isEn ? 'Irpin' : 'Ірпінь';
         else if (/бровари|brovary/i.test(addressRaw)) locality = isEn ? 'Brovary' : 'Бровари';
-        else if (/софіївська борщагівка|sofiivska borshchahivka/i.test(addressRaw)) {
-            locality = isEn ? 'Sofiivska Borshchahivka' : 'Софіївська Борщагівка';
-        } else if (/крюківщина|kriukivshchyna/i.test(addressRaw)) {
-            locality = isEn ? 'Kriukivshchyna' : 'Крюківщина';
-        } else if (/гатне|юрівка|hatne|yurivka/i.test(addressRaw)) {
-            locality = isEn ? 'Yurivka' : 'Юрівка';
-        }
+        else if (/юрівка|yurivka/i.test(addressRaw)) locality = isEn ? 'Yurivka' : 'Юрівка';
+        else if (/крюківщина|kriukivshchyna/i.test(addressRaw)) locality = isEn ? 'Kriukivshchyna' : 'Крюківщина';
+        else if (/софіївська борщагівка|sofiivska borshchahivka/i.test(addressRaw)) locality = isEn ? 'Sofiivska Borshchahivka' : 'Софіївська Борщагівка';
 
         const locationObj = {
             '@type': 'SportsActivityLocation',
