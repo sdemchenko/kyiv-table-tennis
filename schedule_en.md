@@ -54,7 +54,9 @@
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-15 Ranked Tournament.
+* 18:00 - 22:30, December 10. "Volia". Ladder.
 * 18:30. "Volia". 0-45 Ranked Tournament.
+  * December 10: ❌
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 19:00. "Orion". 0-50 Ranked Tournament.
