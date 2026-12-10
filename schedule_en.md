@@ -99,6 +99,7 @@
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
+* 14:00, 12 грудня. "Teremky". 0-100 Ranked Tournament [Kyiv Hopes](https://t.me/teremky_tennis_community/6/198), boys and girls born in 2015, 2017. Pre-registration required.
 * 15:00. "DBK-4 Sports Complex". Ladder.
 * 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
