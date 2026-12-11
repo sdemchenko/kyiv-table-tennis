@@ -622,7 +622,8 @@ window.PLACE_ALIASES = [
         id: "place-rusanivska-kosa",
         type: spot,
         title: {uk: "Русанівська коса", en: "Rusanivska sandspit"},
-        aliases: []
+        aliases: [],
+        metroStation: "Livoberezhna"
     },
     {
         id: "place-rusanivska-naberezhna-18-1",
@@ -673,7 +674,8 @@ window.PLACE_ALIASES = [
         id: "place-voskresenskyy-prospekt-3",
         type: spot,
         title: {uk: "Воскресенський проспект, 3", en: "Voskresensky Avenue, 3"},
-        aliases: []
+        aliases: [],
+        metroStation: "Livoberezhna"
     },
     {
         id: "place-vulytsya-onore-de-balzaka-6",
@@ -685,13 +687,15 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-onore-de-balzaka-61a",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 61А", en: "Honoré de Balzac Street, 61A"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-vulytsya-onore-de-balzaka-63",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 63", en: "Honoré de Balzac Street, 63"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-vulytsya-onore-de-balzaka-92a",
@@ -733,7 +737,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-hradynska-10",
         type: spot,
         title: {uk: "вулиця Градинська, 10", en: "Hradynska Street, 10"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-vulytsya-kashtanova-8a",
@@ -769,19 +774,22 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-liskivska-30",
         type: spot,
         title: {uk: "вулиця Лісківська, 30", en: "Liskivska Street, 30"},
-        aliases: []
+        aliases: [],
+        metroStation: "Lisova"
     },
     {
         id: "place-vulytsya-liskivska-5",
         type: spot,
         title: {uk: "вулиця Лісківська, 5", en: "Liskivska Street, 5"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-vulytsya-serzha-lyfarya-1a",
         type: spot,
         title: {uk: "вулиця Сержа Лифаря, 1А", en: "Serzha Lyfaria Street, 1A"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-vulytsya-mykilsko-slobidska-4b",
@@ -805,7 +813,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-myloslavska-41-15",
         type: spot,
         title: {uk: "вулиця Милославська, 41/15", en: "Myloslavska Street, 41/15"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-vulytsya-obolonska-12",
@@ -823,7 +832,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-rayduzhna-3",
         type: spot,
         title: {uk: "вулиця Райдужна, 3", en: "Raiduzhna Street, 3"},
-        aliases: []
+        aliases: [],
+        metroStation: "Livoberezhna"
     },
     {
         id: "place-vulytsya-ronalda-reyhana-42",
@@ -883,7 +893,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-mykoly-zakrevskoho-49a",
         type: spot,
         title: {uk: "вулиця Миколи Закревського, 49А", en: "Mykoly Zakrevsky Street, 49A"},
-        aliases: []
+        aliases: [],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-x-park",
