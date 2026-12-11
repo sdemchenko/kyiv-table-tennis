@@ -5,7 +5,8 @@ window.PLACE_ALIASES = [
         id: "place-21-craft",
         type: spot,
         title: {uk: "21 Craft", en: "21 Craft"},
-        aliases: ["21 крафт"]
+        aliases: ["21 крафт"],
+        metroStation: "Lukianivska"
     },
     {
         id: "place-5-element",
