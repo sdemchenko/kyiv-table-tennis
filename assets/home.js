@@ -566,16 +566,21 @@ function configureDistanceToCenter() {
             .prependTo($card.children('summary')); // before the name, so that it floats to the right of the first line
     });
 
-    const $checkboxes = $('.places-distance-checkbox');
-    function apply(on) {
-        $checkboxes.prop('checked', on);
-        $('body').toggleClass('show-distance', on);
-    }
-    apply(getStoredFlag('state_showDistance') === 'on');
-    $checkboxes.on('change', function () {
-        const on = $(this).prop('checked');
-        apply(on);
-        setStoredFlag('state_showDistance', on ? 'on' : 'off');
+    // Each Area has its own checkbox and its own stored state: a control under a heading applies to that Area only.
+    $('.places-distance-checkbox').each(function () {
+        const $checkbox = $(this);
+        const $area = $checkbox.closest('.places-area');
+        const key = 'state_showDistance' + ($area.closest('#t_clubs').length ? 'Clubs' : 'Spots');
+        const apply = on => {
+            $checkbox.prop('checked', on);
+            $area.toggleClass('show-distance', on);
+        };
+        apply(getStoredFlag(key) === 'on');
+        $checkbox.on('change', function () {
+            const on = $checkbox.prop('checked');
+            apply(on);
+            setStoredFlag(key, on ? 'on' : 'off');
+        });
     });
 }
 

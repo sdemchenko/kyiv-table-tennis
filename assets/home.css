@@ -494,9 +494,10 @@ details.place-card.place-unplayable:not([open]) > summary {
     --hatch-strength: 8%;
 }
 
-/* Optional 'distance to the center' meter (more bars = closer), shown when body.show-distance is set. */
+/* Optional 'distance to the center' meter (more bars = closer), shown when its Area has .show-distance. */
 .places-distance-toggle {
-    flex: 1 0 100%;
+    display: block;
+    margin-bottom: 0.6rem;
     font-size: 0.9rem;
     cursor: pointer;
 }
@@ -510,7 +511,7 @@ details.place-card.place-unplayable:not([open]) > summary {
     font-weight: normal;
 }
 
-body.show-distance .place-distance {
+.places-area.show-distance .place-distance {
     display: inline-flex;
 }
 
