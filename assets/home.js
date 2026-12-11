@@ -12,6 +12,7 @@ $(document).ready(function () {
     configureSharePlaceSearch();
     configurePlaceCards();
     configureDistanceToCenter();
+    configureNearestMetroInfo();
     fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
     configureScheduleRefreshOnReturn();
 });
@@ -485,11 +486,22 @@ const CENTER = {lat: 50.4501, lng: 30.5234};
 // Upper bounds (km) of the straight-line distance for 5, 4, 3 and 2 filled bars; anything farther gets 1.
 const DISTANCE_BAND_LIMITS_KM = [2, 4, 7, 12];
 
-function getDistanceKm(lat, lng) {
+function getDistanceBetweenKm(lat1, lng1, lat2, lng2) {
     const rad = deg => deg * Math.PI / 180;
-    const dLat = rad(lat - CENTER.lat), dLng = rad(lng - CENTER.lng);
-    const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(CENTER.lat)) * Math.cos(rad(lat)) * Math.sin(dLng / 2) ** 2;
+    const dLat = rad(lat2 - lat1), dLng = rad(lng2 - lng1);
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(dLng / 2) ** 2;
     return 6371 * 2 * Math.asin(Math.sqrt(a));
+}
+
+function getDistanceKm(lat, lng) {
+    return getDistanceBetweenKm(CENTER.lat, CENTER.lng, lat, lng);
+}
+
+/** The coordinates in the card's first directions link, or null if it has none. */
+function getCardCoordinates($card) {
+    const href = $card.find('a[href*="destination="]').first().attr('href') || '';
+    const match = href.match(/destination=(-?\d+\.?\d*),(-?\d+\.?\d*)/);
+    return match ? {lat: parseFloat(match[1]), lng: parseFloat(match[2])} : null;
 }
 
 function formatDistance(km) {
@@ -514,10 +526,9 @@ function configureDistanceToCenter() {
         // A place that does not publish its location can carry a precomputed data-distance-km instead.
         let km = parseFloat($card.attr('data-distance-km'));
         if (!Number.isFinite(km)) {
-            const href = $card.find('a[href*="destination="]').first().attr('href') || '';
-            const match = href.match(/destination=(-?\d+\.?\d*),(-?\d+\.?\d*)/);
-            if (!match) return;
-            km = getDistanceKm(parseFloat(match[1]), parseFloat(match[2]));
+            const coordinates = getCardCoordinates($card);
+            if (!coordinates) return;
+            km = getDistanceKm(coordinates.lat, coordinates.lng);
         }
         const bars = DISTANCE_BAND_LIMITS_KM.findIndex(limit => km <= limit);
         const filled = bars < 0 ? 1 : 5 - bars;
@@ -545,6 +556,45 @@ function configureDistanceToCenter() {
         const on = $(this).prop('checked');
         apply(on);
         try { localStorage.setItem('state_showDistance', on ? 'on' : 'off'); } catch (e) { /* storage unavailable */ }
+    });
+}
+
+/**
+ * Adds a "Metro: <nearest station>, ~<distance>" line to the body of every card that has coordinates.
+ * The distance is a straight line, so it is shown as approximate. Stations come from assets/metro.js.
+ */
+function configureNearestMetroInfo() {
+    const stations = Array.isArray(window.METRO_STATIONS) ? window.METRO_STATIONS : [];
+    if (!stations.length) return;
+
+    const lang = getCurrentLanguage();
+    const label = isUkrainian() ? 'Метро:' : 'Metro:';
+
+    $('details.place-card').each(function () {
+        const $card = $(this);
+        const coordinates = getCardCoordinates($card);
+        if (!coordinates) return;
+
+        let nearest = null, nearestKm = Infinity;
+        for (const station of stations) {
+            const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng);
+            if (km < nearestKm) {
+                nearest = station;
+                nearestKm = km;
+            }
+        }
+
+        const $line = $('<p class="place-metro"></p>')
+            .append($('<span class="place-label"></span>').text(label))
+            .append(document.createTextNode(` ${nearest[lang]}, ~${formatDistance(nearestKm)}`));
+
+        const $body = $card.children('.detail-body');
+        const $address = $body.children('.place-address');
+        if ($address.length) {
+            $address.after($line);
+        } else {
+            $body.prepend($line);
+        }
     });
 }
 

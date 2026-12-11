@@ -39,6 +39,8 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
 - The optional 'distance to the center' meter (Right Bank only) is computed from the card's directions link;
   a place that hides its location carries `data-distance-km` instead.
+- Each opened card also gets a "Metro: nearest station, ~distance" line, from the open stations listed in `assets/metro.js`
+  (Wikidata; add a station there when one opens).
 
 ### Schedule Format
 In `schedule.md`:
