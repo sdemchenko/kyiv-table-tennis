@@ -484,7 +484,9 @@ function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
 const CENTER = {lat: 50.4501, lng: 30.5234};
 
 // Upper bounds (km) of the straight-line distance for 5, 4, 3 and 2 filled bars; anything farther gets 1.
-const DISTANCE_BAND_LIMITS_KM = [2, 4, 7, 12];
+const DISTANCE_BAND_LIMITS_KM = [3, 6, 9, 14];
+const METRO_ROUTE_OVERHEAD = 1.2;
+const DISTANCE_TO_CENTER_OVERHEAD = 1.2;
 
 function getDistanceBetweenKm(lat1, lng1, lat2, lng2) {
     const rad = deg => deg * Math.PI / 180;
@@ -516,6 +518,11 @@ function formatDistance(km) {
  * Cards stay where they are; the meters are hidden until the user turns the toggle on.
  * The distance is a straight line, computed from the coordinates of the card's directions link.
  */
+function getPlaceRegistryEntry(id) {
+    const registry = Array.isArray(window.PLACE_ALIASES) ? window.PLACE_ALIASES : [];
+    return registry.find(entry => entry.id === id);
+}
+
 function configureDistanceToCenter() {
     const label = isUkrainian() ? 'до центру' : 'to the center';
 
@@ -523,13 +530,15 @@ function configureDistanceToCenter() {
         const $card = $(this);
         if ($card.hasClass('place-unplayable')) return;
 
-        // A place that does not publish its location can carry a precomputed data-distance-km instead.
-        let km = parseFloat($card.attr('data-distance-km'));
+        // A place that does not publish its location can carry a precomputed distanceKm in places.js instead.
+        let km = getPlaceRegistryEntry($card.attr('id'))?.distanceKm;
         if (!Number.isFinite(km)) {
             const coordinates = getCardCoordinates($card);
             if (!coordinates) return;
             km = getDistanceKm(coordinates.lat, coordinates.lng);
         }
+        // Nobody travels in a straight line; stored distances are straight lines too.
+        km *= DISTANCE_TO_CENTER_OVERHEAD;
         const bars = DISTANCE_BAND_LIMITS_KM.findIndex(limit => km <= limit);
         const filled = bars < 0 ? 1 : 5 - bars;
         const text = formatDistance(km);
@@ -583,6 +592,17 @@ function configureNearestMetroInfo() {
                 nearestKm = km;
             }
         }
+
+        // places.js can override the station (metroStation, its English name) where the nearest one is not
+        // the one people use, and the distance (metroKm) with a real walking or riding distance.
+        const entry = getPlaceRegistryEntry($card.attr('id'));
+        const preferred = entry?.metroStation && stations.find(station => station.en === entry.metroStation);
+        if (preferred) {
+            nearest = preferred;
+            nearestKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, preferred.lat, preferred.lng);
+        }
+        // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
+        nearestKm = entry?.metroKm > 0 ? entry.metroKm : nearestKm * METRO_ROUTE_OVERHEAD;
 
         const $line = $('<p class="place-metro"></p>')
             .append($('<span class="place-label"></span>').text(label))

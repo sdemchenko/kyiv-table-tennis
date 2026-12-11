@@ -297,7 +297,8 @@ window.PLACE_ALIASES = [
         id: "place-setka-cup",
         type: club,
         title: {uk: "Setka Cup", en: "Setka Cup"},
-        aliases: ["Сітка Кап", "Сетка Кап"]
+        aliases: ["Сітка Кап", "Сетка Кап"],
+        distanceKm: 5.6
     },
     {
         id: "place-solomyanka",
@@ -309,7 +310,8 @@ window.PLACE_ALIASES = [
         id: "place-spin-up",
         type: club,
         title: {uk: "Spin Up", en: "Spin Up"},
-        aliases: ["Спін Ап", "СпінАп", "SpinUp"]
+        aliases: ["Спін Ап", "СпінАп", "SpinUp"],
+        distanceKm: 5.1
     },
     {
         id: "place-sports-school-21",
@@ -351,37 +353,42 @@ window.PLACE_ALIASES = [
         id: "place-tennis-room-2",
         type: club,
         title: {uk: "Tennis Room 2", en: "Tennis Room 2"},
-        aliases: ["Теніс Рум 1"]
+        aliases: ["Теніс Рум 2"]
     },
     {
         id: "place-tennis-room-3",
         type: club,
         title: {uk: "Tennis Room 3", en: "Tennis Room 3"},
-        aliases: ["Теніс Рум 1"]
+        aliases: ["Теніс Рум 3"]
     },
     {
         id: "place-tennis-room-4",
         type: club,
         title: {uk: "Tennis Room 4", en: "Tennis Room 4"},
-        aliases: ["Теніс Рум 1"]
+        aliases: ["Теніс Рум 4"]
     },
     {
         id: "place-tennis-room-5",
         type: club,
         title: {uk: "Tennis Room 5", en: "Tennis Room 5"},
-        aliases: ["Теніс Рум 1"]
+        aliases: ["Теніс Рум 5"],
+        metroKm: 1.4
     },
     {
         id: "place-tennis-room-6",
         type: club,
         title: {uk: "Tennis Room 6", en: "Tennis Room 6"},
-        aliases: ["Теніс Рум 1"]
+        aliases: ["Теніс Рум 6"],
+        metroStation: "Ipodrom",
+        metroKm: 6.8
     },
     {
         id: "place-tennis-room-7",
         type: club,
         title: {uk: "Tennis Room 7", en: "Tennis Room 7"},
-        aliases: ["Теніс Рум 1"]
+        aliases: ["Теніс Рум 7"],
+        metroStation: "Ipodrom",
+        metroKm: 8
     },
     {
         id: "place-teremky",
@@ -411,7 +418,9 @@ window.PLACE_ALIASES = [
         id: "place-tviy-tennis",
         type: club,
         title: {uk: "Tviy Tennis", en: "Tviy Tennis"},
-        aliases: ["Твій Теніс", "Варшавський квартал"]
+        aliases: ["Твій Теніс", "Варшавський квартал"],
+        metroStation: "Minska",
+        metroKm: 6
     },
     {
         id: "place-tvoya-podacha",
@@ -527,7 +536,8 @@ window.PLACE_ALIASES = [
         id: "place-park-sovky",
         type: spot,
         title: {uk: "Парк Совки", en: "Sovky Park"},
-        aliases: []
+        aliases: [],
+        metroKm: 3
     },
     {
         id: "place-park-veselka",

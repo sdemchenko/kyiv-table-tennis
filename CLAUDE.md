@@ -37,10 +37,12 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - JavaScript builds a `places` Map from the cards, and fills each `.place-schedule` at runtime from `schedule*.md`.
 - When schedule mentions a place in quotes (e.g., `"Orion"`), it becomes clickable and shows an overlay with a copy of the card body.
 - `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
-- The optional 'distance to the center' meter (Right Bank only) is computed from the card's directions link;
-  a place that hides its location carries `data-distance-km` instead.
+- The optional 'distance to the center' meter (Right Bank only) is computed from the card's directions link (straight line plus 20% overhead);
+  a place that hides its location carries `distanceKm` in its `assets/places.js` entry instead.
 - Each opened card also gets a "Metro: nearest station, ~distance" line, from the open stations listed in `assets/metro.js`
-  (Wikidata; add a station there when one opens).
+  (Wikidata; add a station there when one opens). The distance is the straight line plus 20% overhead.
+  A place with no direct way from the station can carry the real walking distance as `metroKm` in its `assets/places.js` entry;
+  `metroStation` (English name) replaces the nearest station where people realistically use another.
 
 ### Schedule Format
 In `schedule.md`:
