@@ -43,6 +43,8 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
   (Wikidata; add a station there when one opens). The distance is the straight line plus 20% overhead.
   A place with no direct way from the station can carry the real walking distance as `metroKm` in its `assets/places.js` entry;
   `metroStation` (English name) replaces the nearest station where people realistically use another.
+- `index.html` also holds a hidden, unmaintained `<table id="t_clubs">` for the 40+ mobile app (1.5 and older).
+  It must stay below the clubs section, because `getElementById('t_clubs')` has to return the section. Delete it after 2027-01-31.
 
 ### Schedule Format
 In `schedule.md`:
