@@ -198,23 +198,36 @@ function configureBackToTopButton() {
     showOrHideBackToTop();
 }
 
+// localStorage can be unavailable or throw (private windows, blocked site data): the flags then simply do not persist.
+function getStoredFlag(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+}
+
+function setStoredFlag(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) { /* storage unavailable */ }
+}
+
+function removeStoredFlag(key) {
+    try { localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
+}
+
 function configureCheckboxesFilteringCompetitions() {
-    if (localStorage.getItem('state_showTournaments') === 'off' && localStorage.getItem('state_showOtherCompetitions') === 'off') {
+    if (getStoredFlag('state_showTournaments') === 'off' && getStoredFlag('state_showOtherCompetitions') === 'off') {
         // A totally empty schedule on page load would have confused the user
-        localStorage.removeItem('state_showTournaments');
-        localStorage.removeItem('state_showOtherCompetitions');
+        removeStoredFlag('state_showTournaments');
+        removeStoredFlag('state_showOtherCompetitions');
     }
     let $showTournaments = $('#showTournaments');
-    $showTournaments.prop('checked', localStorage.getItem('state_showTournaments') !== 'off');
+    $showTournaments.prop('checked', getStoredFlag('state_showTournaments') !== 'off');
     $showTournaments.click(updateTournamentsVisibility);
     let $showOtherCompetitions = $('#showOtherCompetitions');
-    $showOtherCompetitions.prop('checked', localStorage.getItem('state_showOtherCompetitions') !== 'off');
+    $showOtherCompetitions.prop('checked', getStoredFlag('state_showOtherCompetitions') !== 'off');
     $showOtherCompetitions.click(updateOtherCompetitionsVisibility);
 }
 
 function updateTournamentsVisibility() {
     const visible = $('#showTournaments').prop('checked');
-    localStorage.setItem('state_showTournaments', visible ? 'on' : 'off');
+    setStoredFlag('state_showTournaments', visible ? 'on' : 'off');
     $('#scheduleContainer > ul > li')
         .filter((_, el) => isTournament($(el)))
         .toggle(visible);
@@ -222,7 +235,7 @@ function updateTournamentsVisibility() {
 
 function updateOtherCompetitionsVisibility() {
     const visible = $('#showOtherCompetitions').prop('checked');
-    localStorage.setItem('state_showOtherCompetitions', visible ? 'on' : 'off');
+    setStoredFlag('state_showOtherCompetitions', visible ? 'on' : 'off');
     $('#scheduleContainer > ul > li')
         .filter((_, el) => !isTournament($(el)))
         .toggle(visible);
@@ -558,13 +571,11 @@ function configureDistanceToCenter() {
         $checkboxes.prop('checked', on);
         $('body').toggleClass('show-distance', on);
     }
-    let initial = false;
-    try { initial = localStorage.getItem('state_showDistance') === 'on'; } catch (e) { /* storage unavailable */ }
-    apply(initial);
+    apply(getStoredFlag('state_showDistance') === 'on');
     $checkboxes.on('change', function () {
         const on = $(this).prop('checked');
         apply(on);
-        try { localStorage.setItem('state_showDistance', on ? 'on' : 'off'); } catch (e) { /* storage unavailable */ }
+        setStoredFlag('state_showDistance', on ? 'on' : 'off');
     });
 }
 
