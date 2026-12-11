@@ -16,12 +16,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const summary = row.querySelector(':scope > summary')?.cloneNode(true);
         summary?.querySelectorAll('.place-distance').forEach((el) => el.remove());
         const name = summary?.textContent.trim();
-        const addressEl = row.querySelector('.place-address')?.cloneNode(true);
+        const addressEl = row.querySelector('.place-address')?.cloneNode(true); // absent for places without an address
         const descriptionEl = row.querySelector('.place-description');
-        if (!name || !addressEl || !descriptionEl) return;
+        if (!name || !descriptionEl) return;
 
-        addressEl.querySelectorAll('.place-label').forEach((el) => el.remove());
-        const addressRaw = addressEl.textContent.trim().replace(/\s+/g, ' ');
+        addressEl?.querySelectorAll('.place-label').forEach((el) => el.remove());
+        const addressRaw = addressEl ? addressEl.textContent.trim().replace(/\s+/g, ' ') : '';
 
         // Clone the description and remove coach/non-club elements marked with data-no-ld
         const cleanCell = descriptionEl.cloneNode(true);
