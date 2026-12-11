@@ -521,7 +521,9 @@ window.PLACE_ALIASES = [
         id: "place-park-paradzhanova",
         type: spot,
         title: {uk: "Парк Параджанова", en: "Paradzhanova Park"},
-        aliases: []
+        aliases: [],
+        metroStation: "Vokzalna",
+        metroKm: 2.2
     },
     {
         id: "place-park-partyzanskoyi-slavy",
@@ -588,7 +590,8 @@ window.PLACE_ALIASES = [
         id: "place-prospekt-pravdy-17a",
         type: spot,
         title: {uk: "проспект Правди, 17А", en: "Pravdy Avenue, 17A"},
-        aliases: []
+        aliases: [],
+        metroStation: "Minska"
     },
     {
         id: "place-prospekt-romana-shukhevycha-14",
@@ -612,7 +615,8 @@ window.PLACE_ALIASES = [
         id: "place-prospekt-svobody-2",
         type: spot,
         title: {uk: "проспект Свободи, 2", en: "Svobody Avenue, 2"},
-        aliases: []
+        aliases: [],
+        metroStation: "Minska"
     },
     {
         id: "place-rusanivska-kosa",
@@ -642,7 +646,8 @@ window.PLACE_ALIASES = [
         id: "place-skver-heroyiv-sevastopolya",
         type: spot,
         title: {uk: "Сквер Героїв Севастополя", en: "Skver Heroyiv Sevastopolya"},
-        aliases: []
+        aliases: [],
+        metroStation: "Beresteiska"
     },
     {
         id: "place-solomyanskyy-landshaftnyy-park",
@@ -654,13 +659,15 @@ window.PLACE_ALIASES = [
         id: "place-sport-joy",
         type: spot,
         title: {uk: "Sport & Joy", en: "Sport & Joy"},
-        aliases: []
+        aliases: [],
+        metroStation: "Livoberezhna"
     },
     {
         id: "place-sportmaydanchyk-nau",
         type: spot,
         title: {uk: "Спортмайданчик НАУ", en: "NAU Gym"},
-        aliases: []
+        aliases: [],
+        metroStation: "Politekhnichnyi Instytut"
     },
     {
         id: "place-voskresenskyy-prospekt-3",
