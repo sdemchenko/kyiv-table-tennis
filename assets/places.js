@@ -194,7 +194,8 @@ window.PLACE_ALIASES = [
         id: "place-orion",
         type: club,
         title: {uk: "Orion", en: "Orion"},
-        aliases: ["Orion Sport", "Оріон Спорт"]
+        aliases: ["Orion Sport", "Оріон Спорт"],
+        metroStation: "Chernihivska"
     },
     {
         id: "place-parkovo-syretska-12a",
@@ -219,7 +220,8 @@ window.PLACE_ALIASES = [
         id: "place-pingspace",
         type: club,
         title: {uk: "PingSpace", en: "PingSpace"},
-        aliases: ["Грейт"]
+        aliases: ["Грейт"],
+        metroStation: "Osokorky"
     },
     {
         id: "place-podacha-9",
@@ -317,13 +319,17 @@ window.PLACE_ALIASES = [
         id: "place-sports-school-21",
         type: club,
         title: {uk: "ДЮСШ №21", en: "Sports School #21"},
-        aliases: ["ДЮСШ 21", "Sports School 21", "ДВРЗ", "Спортшкола 21"]
+        aliases: ["ДЮСШ 21", "Sports School 21", "ДВРЗ", "Спортшкола 21"],
+        metroStation: "Chernihivska",
+        metroKm: 5.7
     },
     {
         id: "place-sports-school-23",
         type: club,
         title: {uk: "ДЮСШ №23", en: "Sports School #23"},
-        aliases: ["ДЮСШ 23", "Sports School 23", "Маяковського", "Спортшкола 23"]
+        aliases: ["ДЮСШ 23", "Sports School 23", "Маяковського", "Спортшкола 23"],
+        metroStation: "Chernihivska",
+        metroKm: 6.2
     },
     {
         id: "place-sports-school-brovary",
@@ -440,7 +446,9 @@ window.PLACE_ALIASES = [
         id: "place-volia",
         type: club,
         title: {uk: "Воля", en: "Volia"},
-        aliases: ["Перова"]
+        aliases: ["Перова"],
+        metroStation: "Livoberezhna",
+        metroKm: 7
     },
     {
         id: "place-bulvar-mykoly-rudenka-14d",
