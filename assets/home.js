@@ -493,17 +493,15 @@ function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
 // Distance and direction from a reference point (Right Bank: Maidan; Left Bank: Livoberezhna metro)
 // -----------------------------------------------------------------------------
 
-// Each Area measures from its own reference point. bandLimitsKm are the upper bounds (km) of the distance
-// for 5, 4, 3 and 2 filled bars; anything farther gets 1. The names are in the genitive (uk) and after "from" (en).
+// Each Area measures from its own reference point.
+// The names are in the genitive (uk) and after "from" (en).
 const DISTANCE_REFERENCES = {
     'right-bank': {
         point: {lat: 50.4501, lng: 30.5234}, // Maidan Nezalezhnosti
-        bandLimitsKm: [3, 6, 9, 14],
         name: {uk: 'Майдану Незалежності', en: 'Maidan Nezalezhnosti'}
     },
     'left-bank': {
         point: {lat: 50.45167, lng: 30.59833}, // Livoberezhna metro station (see assets/metro.js)
-        bandLimitsKm: [2, 4, 7, 11],
         name: {uk: 'метро «Лівобережна»', en: 'Livoberezhna metro station'}
     }
 };
@@ -548,9 +546,9 @@ function formatDistance(km) {
 }
 
 /**
- * Adds a small "closeness" meter (more bars = closer) and a direction arrow to the cards of Right Bank and
+ * Adds a small distance and a direction arrow to the cards of Right Bank and
  * Left Bank places, measured from that Area's reference point.
- * Cards stay where they are; the meters are hidden until the user turns the toggle on.
+ * Cards stay where they are; the distances are hidden until the user turns the toggle on.
  * The distance is a straight line, computed from the coordinates of the card's directions link.
  */
 function getPlaceRegistryEntry(id) {
@@ -577,22 +575,16 @@ function configureDistanceToCenter() {
         }
         // Nobody travels in a straight line; stored distances are straight lines too.
         km *= DISTANCE_OVERHEAD;
-        const bars = reference.bandLimitsKm.findIndex(limit => km <= limit);
-        const filled = bars < 0 ? 1 : 5 - bars;
         const text = formatDistance(km);
         const lang = getCurrentLanguage();
         const direction = bearing === null ? '' : COMPASS_NAMES[lang][Math.round(bearing / 45) % 8];
 
-        const $meter = $('<span class="place-distance-meter" aria-hidden="true"></span>');
-        for (let i = 1; i <= 5; i++) {
-            $meter.append($('<i></i>').toggleClass('filled', i <= filled));
-        }
         $('<span class="place-distance" role="img"></span>')
             .attr('aria-label', `${text} ${isUkrainian() ? 'від' : 'from'} ${name}` + (direction ? `, ${direction}` : ''))
             .attr('title', direction ? `${direction} ${isUkrainian() ? 'від' : 'of'} ${name}` : null)
             .append($('<span class="place-distance-km"></span>').text(text),
-                bearing === null ? null : $(DIRECTION_ARROW_SVG).css('transform', `rotate(${Math.round(bearing)}deg)`),
-                $meter)
+                $(DIRECTION_ARROW_SVG).toggleClass('unknown', bearing === null)
+                    .css('transform', `rotate(${Math.round(bearing ?? 0)}deg)`))
             .prependTo($card.children('summary')); // before the name, so that it floats to the right of the first line
     });
 

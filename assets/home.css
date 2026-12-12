@@ -494,7 +494,7 @@ details.place-card.place-unplayable > summary {
     --hatch-strength: 8%;
 }
 
-/* Optional 'distance to the center' meter (more bars = closer), shown when its Area has .show-distance. */
+/* Optional distance and direction from the Area's reference point, shown when its Area has .show-distance. */
 .places-distance-toggle {
     display: block;
     margin-bottom: 0.6rem;
@@ -516,33 +516,12 @@ details.place-card.place-unplayable > summary {
 }
 
 .place-distance-km {
+    min-width: 3.4em; /* a column: the arrows line up down the list */
+    text-align: right;
     font-size: 0.75rem;
     opacity: 0.7;
     white-space: nowrap;
 }
-
-.place-distance-meter {
-    display: inline-flex;
-    align-items: flex-end;
-    gap: 2px;
-    height: 0.9rem;
-}
-
-.place-distance-meter i {
-    width: 4px;
-    border-radius: 1px;
-    background-color: var(--table-border-color);
-}
-
-.place-distance-meter i.filled {
-    background-color: var(--a-fg-color);
-}
-
-.place-distance-meter i:nth-child(1) { height: 30%; }
-.place-distance-meter i:nth-child(2) { height: 45%; }
-.place-distance-meter i:nth-child(3) { height: 60%; }
-.place-distance-meter i:nth-child(4) { height: 80%; }
-.place-distance-meter i:nth-child(5) { height: 100%; }
 
 .place-card .detail-body {
     padding: 0.25rem 0.75rem 0.6rem 0.75rem;
@@ -893,3 +872,5 @@ div#placeInfoOverlay {
     fill: currentColor;
     opacity: 0.7;
 }
+
+.place-direction.unknown { visibility: hidden; } /* keeps the km column aligned for a place without a direction */

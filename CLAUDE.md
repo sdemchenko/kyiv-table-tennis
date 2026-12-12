@@ -37,9 +37,9 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - JavaScript builds a `places` Map from the cards, and fills each `.place-schedule` at runtime from `schedule*.md`.
 - When schedule mentions a place in quotes (e.g., `"Orion"`), it becomes clickable and shows an overlay with a copy of the card body.
 - `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
-- The optional distance meter with a direction arrow (a checkbox under each Right Bank and Left Bank heading, independent per section)
+- The optional distance with a direction arrow (a checkbox under each Right Bank and Left Bank heading, independent per section)
   measures from a reference point per Area: Maidan Nezalezhnosti (Right Bank) or Livoberezhna metro (Left Bank);
-  see `DISTANCE_REFERENCES` in `assets/home.js` (point, bar limits, name). The distance is computed from the card's directions link
+  see `DISTANCE_REFERENCES` in `assets/home.js` (point, name). The distance is computed from the card's directions link
   (straight line plus 20% overhead); a place that hides its location carries `distanceKm` (measured from its Area's point) in its `assets/places.js` entry instead.
 - Each opened card also gets a "Metro: nearest station, ~distance" line, from the open stations listed in `assets/metro.js`
   (Wikidata; add a station there when one opens, with its `lines`: 1, 2, 3 = the colored dots). The distance is the straight line plus 20% overhead.
