@@ -480,8 +480,8 @@ details.place-card.place-unplayable > summary {
     color: color-mix(in srgb, var(--page-fg-color) 50%, transparent);
 }
 
-/* Faint 'under construction' hatching, only while collapsed (an open card must stay readable). */
-details.place-card.place-unplayable:not([open]) > summary {
+/* Faint 'under construction' hatching on the summary, collapsed or open (the body below stays plain, so it is readable). */
+details.place-card.place-unplayable > summary {
     --hatch-strength: 4%;
     background-image: repeating-linear-gradient(
         135deg,
@@ -490,7 +490,7 @@ details.place-card.place-unplayable:not([open]) > summary {
     );
 }
 
-[data-theme="dark"] details.place-card.place-unplayable:not([open]) > summary {
+[data-theme="dark"] details.place-card.place-unplayable > summary {
     --hatch-strength: 8%;
 }
 
