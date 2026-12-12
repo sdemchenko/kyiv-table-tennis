@@ -872,3 +872,16 @@ div#placeInfoOverlay {
     text-align: center;
     font-weight: bold;
 }
+.metro-dot {
+    display: inline-block;
+    width: 0.65em;
+    height: 0.65em;
+    margin-right: 0.3em;
+    border-radius: 50%;
+    vertical-align: baseline;
+}
+
+.metro-dot + .metro-dot { margin-left: -0.1em; }
+.metro-m1 { background-color: #d9302c; }
+.metro-m2 { background-color: #1e6fd0; }
+.metro-m3 { background-color: #2e9e44; }

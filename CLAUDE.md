@@ -40,7 +40,7 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - The optional 'distance to the center' meter (Right Bank only; a checkbox under each Right Bank heading, independent per section) is computed from the card's directions link (straight line plus 20% overhead);
   a place that hides its location carries `distanceKm` in its `assets/places.js` entry instead.
 - Each opened card also gets a "Metro: nearest station, ~distance" line, from the open stations listed in `assets/metro.js`
-  (Wikidata; add a station there when one opens). The distance is the straight line plus 20% overhead.
+  (Wikidata; add a station there when one opens, with its `lines`: 1, 2, 3 = the colored dots). The distance is the straight line plus 20% overhead.
   A place with no direct way from the station can carry the real walking distance as `metroKm` in its `assets/places.js` entry;
   `metroStation` (English name) replaces the nearest station where people realistically use another;
   `metroAlso` (English names) adds hand-picked extra stations, usually on another line (hills make distance alone a poor guide).

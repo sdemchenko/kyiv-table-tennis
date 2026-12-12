@@ -588,6 +588,14 @@ function configureDistanceToCenter() {
  * Adds a "Metro: <nearest station>, ~<distance>" line to the body of every card that has coordinates.
  * The distance is a straight line, so it is shown as approximate. Stations come from assets/metro.js.
  */
+/** Appends "[line dots] Station, ~distance"; the dot colors are the metro line colors (M1, M2, M3). */
+function appendMetroStation($line, station, km, lang) {
+    for (const line of station.lines || []) {
+        $line.append($('<span class="metro-dot"></span>').addClass('metro-m' + line).attr('title', 'M' + line));
+    }
+    $line.append(document.createTextNode(`${station[lang]}, ~${formatDistance(km)}`));
+}
+
 function configureNearestMetroInfo() {
     const stations = Array.isArray(window.METRO_STATIONS) ? window.METRO_STATIONS : [];
     if (!stations.length) return;
@@ -621,8 +629,8 @@ function configureNearestMetroInfo() {
         nearestKm = entry?.metroKm > 0 ? entry.metroKm : nearestKm * METRO_ROUTE_OVERHEAD;
 
         const $line = $('<p class="place-metro"></p>')
-            .append($('<span class="place-label"></span>').text(label))
-            .append(document.createTextNode(` ${nearest[lang]}, ~${formatDistance(nearestKm)}`));
+            .append($('<span class="place-label"></span>').text(label + ' '));
+        appendMetroStation($line, nearest, nearestKm, lang);
 
         // metroAlso lists further stations (English names, usually on another line) that are a realistic option too.
         // They are chosen by hand, because hills make a distance alone a poor guide.
@@ -630,7 +638,8 @@ function configureNearestMetroInfo() {
             const also = stations.find(station => station.en === name);
             if (!also) continue;
             const alsoKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD;
-            $line.append(document.createTextNode(`; ${also[lang]}, ~${formatDistance(alsoKm)}`));
+            $line.append(document.createTextNode('; '));
+            appendMetroStation($line, also, alsoKm, lang);
         }
 
         const $body = $card.children('.detail-body');
