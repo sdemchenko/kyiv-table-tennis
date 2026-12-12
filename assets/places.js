@@ -6,7 +6,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "21 Craft", en: "21 Craft"},
         aliases: ["21 крафт"],
-        metroStation: "Lukianivska"
+        metro: [{station: "Lukianivska"}]
     },
     {
         id: "place-5-element",
@@ -158,7 +158,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "KUTT", en: "KUTT"},
         aliases: ["КУТТ", "Кут"],
-        metroAlso: ["Zoloti Vorota"]
+        metro: [{station: "Kontraktova Ploshcha"}, {station: "Zoloti Vorota"}]
     },
     {
         id: "place-kyiv-mohyla-academy",
@@ -197,7 +197,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Orion", en: "Orion"},
         aliases: ["Orion Sport", "Оріон Спорт"],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-parkovo-syretska-12a",
@@ -223,14 +223,14 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "PingSpace", en: "PingSpace"},
         aliases: ["Грейт"],
-        metroStation: "Osokorky"
+        metro: [{station: "Osokorky"}]
     },
     {
         id: "place-podacha-9",
         type: club,
         title: {uk: "Podacha#9", en: "Podacha#9"},
         aliases: ["Подача 9"],
-        metroAlso: ["Palats Ukraina"]
+        metro: [{station: "Pecherska"}, {station: "Palats Ukraina"}]
     },
     {
         id: "place-podolskiy",
@@ -304,8 +304,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Setka Cup", en: "Setka Cup"},
         aliases: ["Сітка Кап", "Сетка Кап"],
         distanceKm: 5.6,
-        metroStation: "Shuliavska",
-        metroKm: 0.6
+        metro: [{station: "Shuliavska", km: 0.6}]
     },
     {
         id: "place-solomyanka",
@@ -319,25 +318,21 @@ window.PLACE_ALIASES = [
         title: {uk: "Spin Up", en: "Spin Up"},
         aliases: ["Спін Ап", "СпінАп", "SpinUp"],
         distanceKm: 5.1,
-        metroStation: "Shuliavska",
-        metroKm: 0.8,
-        metroAlso: [{station: "Vasylkivska", km: 1.8}]
+        metro: [{station: "Shuliavska", km: 0.8}, {station: "Vasylkivska", km: 1.8}]
     },
     {
         id: "place-sports-school-21",
         type: club,
         title: {uk: "ДЮСШ №21", en: "Sports School #21"},
         aliases: ["ДЮСШ 21", "Sports School 21", "ДВРЗ", "Спортшкола 21"],
-        metroStation: "Chernihivska",
-        metroKm: 5.7
+        metro: [{station: "Chernihivska", km: 5.7}]
     },
     {
         id: "place-sports-school-23",
         type: club,
         title: {uk: "ДЮСШ №23", en: "Sports School #23"},
         aliases: ["ДЮСШ 23", "Sports School 23", "Маяковського", "Спортшкола 23"],
-        metroStation: "Chernihivska",
-        metroKm: 6.2
+        metro: [{station: "Chernihivska", km: 6.2}]
     },
     {
         id: "place-sports-school-brovary",
@@ -386,25 +381,21 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Tennis Room 5", en: "Tennis Room 5"},
         aliases: ["Теніс Рум 5"],
-        metroKm: 1.4
+        metro: [{station: "Lukianivska", km: 1.7}]
     },
     {
         id: "place-tennis-room-6",
         type: club,
         title: {uk: "Tennis Room 6", en: "Tennis Room 6"},
         aliases: ["Теніс Рум 6"],
-        metroStation: "Ipodrom",
-        metroKm: 6.8,
-        metroAlso: ["Beresteiska"]
+        metro: [{station: "Ipodrom", km: 6.8}, {station: "Beresteiska"}]
     },
     {
         id: "place-tennis-room-7",
         type: club,
         title: {uk: "Tennis Room 7", en: "Tennis Room 7"},
         aliases: ["Теніс Рум 7"],
-        metroStation: "Ipodrom",
-        metroKm: 8,
-        metroAlso: ["Akademmistechko"]
+        metro: [{station: "Ipodrom", km: 8}, {station: "Akademmistechko"}]
     },
     {
         id: "place-teremky",
@@ -435,8 +426,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Tviy Tennis", en: "Tviy Tennis"},
         aliases: ["Твій Теніс", "Варшавський квартал"],
-        metroStation: "Minska",
-        metroKm: 6
+        metro: [{station: "Minska", km: 6}]
     },
     {
         id: "place-tvoya-podacha",
@@ -457,8 +447,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Воля", en: "Volia"},
         aliases: ["Перова"],
-        metroStation: "Livoberezhna",
-        metroKm: 7
+        metro: [{station: "Livoberezhna", km: 7}]
     },
     {
         id: "place-bulvar-mykoly-rudenka-14d",
@@ -531,8 +520,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Парк Параджанова", en: "Paradzhanova Park"},
         aliases: [],
-        metroStation: "Vokzalna",
-        metroKm: 2.2
+        metro: [{station: "Vokzalna", km: 2.2}]
     },
     {
         id: "place-park-partyzanskoyi-slavy",
@@ -557,14 +545,14 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Парк Совки", en: "Sovky Park"},
         aliases: [],
-        metroKm: 3
+        metro: [{station: "Sviatoshyn", km: 3}]
     },
     {
         id: "place-park-veselka",
         type: spot,
         title: {uk: "Парк Веселка", en: "Veselka Park"},
         aliases: [],
-        metroAlso: ["Syrets"]
+        metro: [{station: "Nyvky"}, {station: "Syrets"}]
     },
     {
         id: "place-politekhnichnyy-provulok-3",
@@ -601,7 +589,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "проспект Правди, 17А", en: "Pravdy Avenue, 17A"},
         aliases: [],
-        metroStation: "Minska"
+        metro: [{station: "Minska"}]
     },
     {
         id: "place-prospekt-romana-shukhevycha-14",
@@ -626,14 +614,14 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "проспект Свободи, 2", en: "Svobody Avenue, 2"},
         aliases: [],
-        metroStation: "Minska"
+        metro: [{station: "Minska"}]
     },
     {
         id: "place-rusanivska-kosa",
         type: spot,
         title: {uk: "Русанівська коса", en: "Rusanivska sandspit"},
         aliases: [],
-        metroStation: "Livoberezhna"
+        metro: [{station: "Livoberezhna"}]
     },
     {
         id: "place-rusanivska-naberezhna-18-1",
@@ -658,7 +646,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Сквер Героїв Севастополя", en: "Skver Heroyiv Sevastopolya"},
         aliases: [],
-        metroStation: "Beresteiska"
+        metro: [{station: "Beresteiska"}]
     },
     {
         id: "place-solomyanskyy-landshaftnyy-park",
@@ -671,21 +659,21 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Sport & Joy", en: "Sport & Joy"},
         aliases: [],
-        metroStation: "Livoberezhna"
+        metro: [{station: "Livoberezhna"}]
     },
     {
         id: "place-sportmaydanchyk-nau",
         type: spot,
         title: {uk: "Спортмайданчик НАУ", en: "NAU Gym"},
         aliases: [],
-        metroStation: "Politekhnichnyi Instytut"
+        metro: [{station: "Politekhnichnyi Instytut"}]
     },
     {
         id: "place-voskresenskyy-prospekt-3",
         type: spot,
         title: {uk: "Воскресенський проспект, 3", en: "Voskresensky Avenue, 3"},
         aliases: [],
-        metroStation: "Livoberezhna"
+        metro: [{station: "Livoberezhna"}]
     },
     {
         id: "place-vulytsya-onore-de-balzaka-6",
@@ -698,14 +686,14 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 61А", en: "Honoré de Balzac Street, 61A"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-vulytsya-onore-de-balzaka-63",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 63", en: "Honoré de Balzac Street, 63"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-vulytsya-onore-de-balzaka-92a",
@@ -748,7 +736,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Градинська, 10", en: "Hradynska Street, 10"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-vulytsya-kashtanova-8a",
@@ -785,21 +773,21 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Лісківська, 30", en: "Liskivska Street, 30"},
         aliases: [],
-        metroStation: "Lisova"
+        metro: [{station: "Lisova"}]
     },
     {
         id: "place-vulytsya-liskivska-5",
         type: spot,
         title: {uk: "вулиця Лісківська, 5", en: "Liskivska Street, 5"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-vulytsya-serzha-lyfarya-1a",
         type: spot,
         title: {uk: "вулиця Сержа Лифаря, 1А", en: "Serzha Lyfaria Street, 1A"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-vulytsya-mykilsko-slobidska-4b",
@@ -824,7 +812,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Милославська, 41/15", en: "Myloslavska Street, 41/15"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-vulytsya-obolonska-12",
@@ -843,7 +831,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Райдужна, 3", en: "Raiduzhna Street, 3"},
         aliases: [],
-        metroStation: "Livoberezhna"
+        metro: [{station: "Livoberezhna"}]
     },
     {
         id: "place-vulytsya-ronalda-reyhana-42",
@@ -904,7 +892,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Миколи Закревського, 49А", en: "Mykoly Zakrevsky Street, 49A"},
         aliases: [],
-        metroStation: "Chernihivska"
+        metro: [{station: "Chernihivska"}]
     },
     {
         id: "place-x-park",

@@ -629,46 +629,36 @@ function configureNearestMetroInfo() {
     $('details.place-card').each(function () {
         const $card = $(this);
         const coordinates = getCardCoordinates($card);
-        const entry = getPlaceRegistryEntry($card.attr('id'));
-        // places.js can override the station (metroStation, its English name) where the nearest one is not
-        // the one people use, and the distance (metroKm) with a real walking or riding distance.
-        const preferred = entry?.metroStation && stations.find(station => station.en === entry.metroStation);
-        // A place that hides its location has no coordinates: it needs metroStation, and shows no distance without metroKm.
-        if (!coordinates && !preferred) return;
-
-        let nearest = preferred || null, nearestKm = null;
-        if (coordinates) {
-            nearestKm = Infinity;
-            for (const station of preferred ? [preferred] : stations) {
+        // places.js can list the stations people realistically use (metro: [{station, km?}], first = main, by English name)
+        // where the nearest one is not it, with the real walking or riding distance as km. They are chosen by hand,
+        // because hills make a distance alone a poor guide. Without km, the distance is computed (with overhead) if the
+        // place has coordinates, and left out otherwise; a place that hides its location needs the list to get a line.
+        let listed = (getPlaceRegistryEntry($card.attr('id'))?.metro || [])
+            .map(item => ({station: stations.find(station => station.en === item.station), km: item.km > 0 ? item.km : null}))
+            .filter(item => item.station);
+        if (!listed.length) {
+            if (!coordinates) return;
+            let nearest = null, nearestKm = Infinity;
+            for (const station of stations) {
                 const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng);
                 if (km < nearestKm) {
                     nearest = station;
                     nearestKm = km;
                 }
             }
-            // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
-            nearestKm *= METRO_ROUTE_OVERHEAD;
+            listed = [{station: nearest, km: null}];
         }
-        if (entry?.metroKm > 0) nearestKm = entry.metroKm;
 
         const $line = $('<p class="place-metro"></p>')
             .append($('<span class="place-label"></span>').text(label + ' '));
-        appendMetroStation($line, nearest, nearestKm, lang);
-
-        // metroAlso lists further stations (English names, usually on another line) that are a realistic option too.
-        // They are chosen by hand, because hills make a distance alone a poor guide.
-        // An item is an English station name, or {station, km} to give the real distance as well.
-        for (const item of entry?.metroAlso || []) {
-            const name = typeof item === 'string' ? item : item.station;
-            const also = stations.find(station => station.en === name);
-            if (!also) continue;
-            let alsoKm = item.km > 0 ? item.km : null;
-            if (alsoKm === null && coordinates) {
-                alsoKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD;
+        listed.forEach(({station, km}, index) => {
+            // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
+            if (km === null && coordinates) {
+                km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng) * METRO_ROUTE_OVERHEAD;
             }
-            $line.append(document.createTextNode('; '));
-            appendMetroStation($line, also, alsoKm, lang);
-        }
+            if (index) $line.append(document.createTextNode('; '));
+            appendMetroStation($line, station, km, lang);
+        });
 
         const $body = $card.children('.detail-body');
         const $address = $body.children('.place-address');

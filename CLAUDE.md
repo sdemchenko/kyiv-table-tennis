@@ -43,9 +43,11 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
   (straight line plus 20% overhead); a place that hides its location carries `distanceKm` (measured from its Area's point) in its `assets/places.js` entry instead.
 - Each opened card also gets a "Metro: nearest station, ~distance" line, from the open stations listed in `assets/metro.js`
   (Wikidata; add a station there when one opens, with its `lines`: 1, 2, 3 = the colored dots). The distance is the straight line plus 20% overhead.
-  A place with no direct way from the station can carry the real walking distance as `metroKm` in its `assets/places.js` entry;
-  `metroStation` (English name) replaces the nearest station where people realistically use another (a place with no coordinates needs it, and shows no distance without `metroKm`);
-  `metroAlso` (English names, or `{station, km}` with a real distance) adds hand-picked extra stations, usually on another line (hills make distance alone a poor guide).
+  A place can list the stations people realistically use as `metro: [{station, km}, ...]` in its `assets/places.js` entry:
+  `station` is the English name (required), `km` is the real walking distance (optional, used as given; without it the distance is computed,
+  or left out for a place with no coordinates). The first item is the main station and replaces the automatic nearest one;
+  the rest are hand-picked extras, usually on another line (hills make distance alone a poor guide).
+  A place that hides its location (no coordinates) gets a Metro line only if it has `metro`.
 - `index.html` also holds a hidden, unmaintained `<table id="t_clubs">` for the 40+ mobile app (1.5 and older).
   It must stay below the clubs section, because `getElementById('t_clubs')` has to return the section. Delete it after 2027-01-31.
 
