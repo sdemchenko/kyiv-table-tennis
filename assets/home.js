@@ -542,8 +542,8 @@ function getCardCoordinates($card) {
 
 function formatDistance(km) {
     const uk = isUkrainian();
-    if (km < 1) return `${Math.round(km * 20) * 50} ${uk ? 'м' : 'm'}`;
-    const value = km.toFixed(1);
+    // Always kilometers, so that the values are easy to scan; never below 0.1.
+    const value = Math.max(km, 0.1).toFixed(1);
     return uk ? `${value.replace('.', ',')} км` : `${value} km`;
 }
 
