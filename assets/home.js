@@ -13,6 +13,7 @@ $(document).ready(function () {
     configurePlaceCards();
     configureDistanceToCenter();
     configureNearestMetroInfo();
+    configureNeighbourhoodInfo();
     fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
     configureScheduleRefreshOnReturn();
 });
@@ -603,6 +604,30 @@ function configureDistanceToCenter() {
             apply(on);
             setStoredFlag(key, on ? 'on' : 'off');
         });
+    });
+}
+
+/**
+ * Adds a "Neighbourhood: ..." line (from places.js, optional per place) right after the address, above the metro line.
+ */
+function configureNeighbourhoodInfo() {
+    const lang = getCurrentLanguage();
+    const label = isUkrainian() ? 'Місцевість:' : 'Neighbourhood:';
+
+    $('details.place-card').each(function () {
+        const $card = $(this);
+        const name = getPlaceRegistryEntry($card.attr('id'))?.neighbourhood?.[lang];
+        if (!name) return;
+
+        const $line = $('<p class="place-neighbourhood"></p>')
+            .append($('<span class="place-label"></span>').text(label), document.createTextNode(' ' + name));
+        const $body = $card.children('.detail-body');
+        const $address = $body.children('.place-address');
+        if ($address.length) {
+            $address.after($line);
+        } else {
+            $body.prepend($line);
+        }
     });
 }
 

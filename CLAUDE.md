@@ -41,6 +41,9 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
   measures from a reference point per Area: Maidan Nezalezhnosti (Right Bank) or Livoberezhna metro (Left Bank);
   see `DISTANCE_REFERENCES` in `assets/home.js` (point, name). The distance is computed from the card's directions link
   (straight line plus 20% overhead); a place that hides its location carries `distanceKm` (measured from its Area's point) in its `assets/places.js` entry instead.
+- A place can carry an optional `neighbourhood: {uk, en}` in its `assets/places.js` entry: a "Neighbourhood" line right after the address.
+  Use a well-known name; where the place is a short walk from a station, name the station (`метро «...»`) instead of an obscure area.
+  Avoid names that recall the Soviet or Russian past. A virtual place has none.
 - Each opened card also gets a "Metro: nearest station, ~distance" line, from the open stations listed in `assets/metro.js`
   (Wikidata; add a station there when one opens, with its `lines`: 1, 2, 3 = the colored dots). The distance is the straight line plus 20% overhead.
   A place can list the stations people realistically use as `metro: [{station, km}, ...]` in its `assets/places.js` entry:
