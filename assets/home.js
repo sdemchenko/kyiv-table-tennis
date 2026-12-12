@@ -559,7 +559,6 @@ function getPlaceRegistryEntry(id) {
 function configureDistanceToCenter() {
     $('#clubs-right-bank, #spots-right-bank, #clubs-left-bank, #spots-left-bank').find('details.place-card').each(function () {
         const $card = $(this);
-        if ($card.hasClass('place-unplayable')) return;
         const reference = DISTANCE_REFERENCES[$card.closest('.places-area').attr('id').replace(/^(clubs|spots)-/, '')];
         const name = reference.name[getCurrentLanguage()];
 
