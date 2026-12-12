@@ -332,7 +332,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "ДЮСШ №23", en: "Sports School #23"},
         aliases: ["ДЮСШ 23", "Sports School 23", "Маяковського", "Спортшкола 23"],
-        metro: [{station: "Chernihivska", km: 6.2}]
+        metro: [{station: "Chernihivska", km: 6.2}, {station: "Pochaina", km: 9.1}]
     },
     {
         id: "place-sports-school-brovary",
