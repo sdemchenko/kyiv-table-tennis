@@ -157,7 +157,8 @@ window.PLACE_ALIASES = [
         id: "place-kutt",
         type: club,
         title: {uk: "KUTT", en: "KUTT"},
-        aliases: ["КУТТ", "Кут"]
+        aliases: ["КУТТ", "Кут"],
+        metroAlso: ["Zoloti Vorota"]
     },
     {
         id: "place-kyiv-mohyla-academy",
@@ -228,7 +229,8 @@ window.PLACE_ALIASES = [
         id: "place-podacha-9",
         type: club,
         title: {uk: "Podacha#9", en: "Podacha#9"},
-        aliases: ["Подача 9"]
+        aliases: ["Подача 9"],
+        metroAlso: ["Palats Ukraina"]
     },
     {
         id: "place-podolskiy",
@@ -387,7 +389,8 @@ window.PLACE_ALIASES = [
         title: {uk: "Tennis Room 6", en: "Tennis Room 6"},
         aliases: ["Теніс Рум 6"],
         metroStation: "Ipodrom",
-        metroKm: 6.8
+        metroKm: 6.8,
+        metroAlso: ["Beresteiska"]
     },
     {
         id: "place-tennis-room-7",
@@ -395,7 +398,8 @@ window.PLACE_ALIASES = [
         title: {uk: "Tennis Room 7", en: "Tennis Room 7"},
         aliases: ["Теніс Рум 7"],
         metroStation: "Ipodrom",
-        metroKm: 8
+        metroKm: 8,
+        metroAlso: ["Akademmistechko"]
     },
     {
         id: "place-teremky",
@@ -554,7 +558,8 @@ window.PLACE_ALIASES = [
         id: "place-park-veselka",
         type: spot,
         title: {uk: "Парк Веселка", en: "Veselka Park"},
-        aliases: []
+        aliases: [],
+        metroAlso: ["Syrets"]
     },
     {
         id: "place-politekhnichnyy-provulok-3",

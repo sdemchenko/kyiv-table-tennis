@@ -624,6 +624,15 @@ function configureNearestMetroInfo() {
             .append($('<span class="place-label"></span>').text(label))
             .append(document.createTextNode(` ${nearest[lang]}, ~${formatDistance(nearestKm)}`));
 
+        // metroAlso lists further stations (English names, usually on another line) that are a realistic option too.
+        // They are chosen by hand, because hills make a distance alone a poor guide.
+        for (const name of entry?.metroAlso || []) {
+            const also = stations.find(station => station.en === name);
+            if (!also) continue;
+            const alsoKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD;
+            $line.append(document.createTextNode(`; ${also[lang]}, ~${formatDistance(alsoKm)}`));
+        }
+
         const $body = $card.children('.detail-body');
         const $address = $body.children('.place-address');
         if ($address.length) {
