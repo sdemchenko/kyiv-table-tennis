@@ -393,8 +393,11 @@ function populatePlacesMap() {
             searchText: [
                 name,
                 $card.text(),
-                matchedAlias ? getPlaceSearchTexts(matchedAlias).join(' ') : ''
-            ].join(' ')
+                matchedAlias ? getPlaceSearchTexts(matchedAlias).join(' ') : '',
+                // The neighbourhood line is added to the card later, and may be the only place that names the town.
+                matchedAlias?.neighbourhood?.uk,
+                matchedAlias?.neighbourhood?.en
+            ].filter(Boolean).join(' ')
         });
     });
 
