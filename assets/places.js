@@ -197,7 +197,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Orion", en: "Orion"},
         aliases: ["Orion Sport", "Оріон Спорт"],
-        metro: [{station: "Chernihivska"}]
+        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}]
     },
     {
         id: "place-parkovo-syretska-12a",
