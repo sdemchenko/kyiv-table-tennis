@@ -109,7 +109,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Himars", en: "Himars"},
         aliases: ["Хаймарс", "Хімарс", "Химарс", "Давід", "Давид", "David", "Більшовик", "Большевик"],
-        neighbourhood: {uk: "Лукʼянівка", en: "Lukianivka"}
+        neighbourhood: {uk: "Шулявка", en: "Shuliavka"}
     },
     {
         id: "place-holosiiv",
@@ -319,7 +319,8 @@ window.PLACE_ALIASES = [
         id: "place-rsp",
         type: club,
         title: {uk: "RSP", en: "RSP"},
-        aliases: ["РСП", "Кіото", "Kioto", "Kyoto", "Киото"]
+        aliases: ["РСП", "Кіото", "Kioto", "Kyoto", "Киото"],
+        neighbourhood: {uk: "Лісовий масив", en: "Lisovyi Masyv"}
     },
     {
         id: "place-rudnytskoho",
@@ -339,7 +340,8 @@ window.PLACE_ALIASES = [
         id: "place-sc-gatne",
         type: club,
         title: {uk: "SC Gatne", en: "SC Gatne"},
-        aliases: ["Гатне", "Hatne", "Sport Club Gatne", "Sports Club Gatne", "Спортклуб Gatne", "Спорт клуб Gatne"]
+        aliases: ["Гатне", "Hatne", "Sport Club Gatne", "Sports Club Gatne", "Спортклуб Gatne", "Спорт клуб Gatne"],
+        neighbourhood: {uk: "Гатне (біля м. Теремки)", en: "Hatne (near Teremky metro station)"}
     },
     {
         id: "place-setka-cup",
@@ -347,7 +349,8 @@ window.PLACE_ALIASES = [
         title: {uk: "Setka Cup", en: "Setka Cup"},
         aliases: ["Сітка Кап", "Сетка Кап"],
         distanceKm: 5.6,
-        metro: [{station: "Shuliavska", km: 0.6}]
+        metro: [{station: "Shuliavska", km: 0.6}],
+        neighbourhood: {uk: "Шулявка", en: "Shuliavka"}
     },
     {
         id: "place-solomyanka",
