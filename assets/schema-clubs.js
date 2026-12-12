@@ -52,12 +52,15 @@ document.addEventListener('DOMContentLoaded', () => {
             } catch (_) {}
         });
 
+        // The address no longer repeats the town or village; places.js names it in the neighbourhood.
+        const neighbourhood = (window.PLACE_ALIASES || []).find((entry) => entry.id === row.id)?.neighbourhood?.[isEn ? 'en' : 'uk'] || '';
+        const localityHint = `${addressRaw} ${neighbourhood}`;
         let locality = isEn ? 'Kyiv' : 'Київ';
-        if (/ірпінь|irpin/i.test(addressRaw)) locality = isEn ? 'Irpin' : 'Ірпінь';
-        else if (/бровари|brovary/i.test(addressRaw)) locality = isEn ? 'Brovary' : 'Бровари';
-        else if (/юрівка|yurivka/i.test(addressRaw)) locality = isEn ? 'Yurivka' : 'Юрівка';
-        else if (/крюківщина|kriukivshchyna/i.test(addressRaw)) locality = isEn ? 'Kriukivshchyna' : 'Крюківщина';
-        else if (/софіївська борщагівка|sofiivska borshchahivka/i.test(addressRaw)) locality = isEn ? 'Sofiivska Borshchahivka' : 'Софіївська Борщагівка';
+        if (/ірпінь|irpin/i.test(localityHint)) locality = isEn ? 'Irpin' : 'Ірпінь';
+        else if (/бровари|brovary/i.test(localityHint)) locality = isEn ? 'Brovary' : 'Бровари';
+        else if (/юрівка|yurivka/i.test(localityHint)) locality = isEn ? 'Yurivka' : 'Юрівка';
+        else if (/крюківщина|kriukivshchyna/i.test(localityHint)) locality = isEn ? 'Kriukivshchyna' : 'Крюківщина';
+        else if (/софіївська борщагівка|sofiivska borshchahivka/i.test(localityHint)) locality = isEn ? 'Sofiivska Borshchahivka' : 'Софіївська Борщагівка';
 
         const locationObj = {
             '@type': 'SportsActivityLocation',
