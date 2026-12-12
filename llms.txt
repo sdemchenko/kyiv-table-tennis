@@ -1,15 +1,29 @@
 # Kyiv Table Tennis Guide
 
-> Community resource for table tennis players in Kyiv, Ukraine. Lists clubs, outdoor courts, and weekly competition schedules.
+> Community resource for table tennis players in Kyiv, Ukraine. Lists clubs and halls, outdoor and casual spots, and weekly competition schedules.
 
 Website: https://tabletennis.kyiv.ua/
 Languages: Ukrainian (index.html), English (index_en.html)
+
+## Page Structure
+
+Everything is on one page per language. Sections (anchors): news, maps, clubs and halls (`#t_clubs`), spots (`#t_courts`),
+federation calendars, the weekly schedule (`#schedule`, one heading per weekday), competition types, training, and useful links.
+
+Terminology:
+- Club: an indoor place suitable for players who are not total novices (clubs, halls, sports schools).
+- Spot: any other place with tables, outdoor or casual indoor (parks, courtyards, cafes). Almost all are free.
+- Area: Right Bank, Left Bank, or (spots only) Dnipro Islands. Suburbs belong to the bank they are reached from.
+
+Clubs and spots are collapsible cards grouped by Area. Each has a stable anchor such as `#place-orion`.
+A card shows the address, a description, the nearest metro station with an approximate distance, and that place's weekly events.
+Outdoor spots that cannot be played on without repairs are visually muted.
 
 ## Content Stability
 
 Stable (changes rarely):
 - Club listings: names, addresses, phone numbers, amenities, table counts
-- Outdoor court locations
+- Spot locations
 - Weekly recurring schedule: regular club hours, ladder games, practice groups
 - Tournament types and their typical time slots
 
@@ -23,7 +37,8 @@ Changes weekly or monthly:
 
 schedule.md and schedule_en.md are the sources rendered and inserted into the website on page load.
 The schedule files are updated many times a week. The "Recent schedule changes" section shows the latest commits to the repo.
-The main page automatically reloads schedule-related changes every 10 minutes.
+The page re-reads the schedule when a tab that has been in the background for a while becomes visible again.
+The schedule is rendered by JavaScript, so a crawler that does not run JavaScript will not see it; the files above are the plain-text sources.
 
 The schedule is organized by day of the week (Monday-Sunday). Each entry follows this format:
 - Time. "Club Name". Event type. [Optional notes]
@@ -36,19 +51,25 @@ Event types:
 
 Rating ranges (e.g., 0-25, 0-100) indicate which players can participate based on their UTTF (Ukrainian Table Tennis Federation) rating.
 
+## Training
+
+Most clubs and schools offer individual or group training; the page lists which clubs run regular group training for amateurs
+and which schools prepare professional athletes from childhood. It does not list training timetables: ask the clubs.
+
 ## Major Clubs
 
 Orion - Largest club, 16 tables, multiple daily events, video streaming
 Himars - 8 tables, air conditioning, backup power, bomb shelter, regular tournaments
-Gourmet - 9 tables, air conditioning, backup power, regular tournaments
-Raketka - 8 tables, air conditioning, backup power, regular tournaments
+Gourmet - 9-10 tables, air conditioning, backup power, regular tournaments
+Raketka - 6-8 tables, air conditioning, backup power, regular tournaments
 Breiks - 9 tables, air conditioning, backup power, regular tournaments
 Quiks - 6 tables, multiple ranked tournaments weekly
 Volia - 7 tables, regular tournaments and ladder games
 
-## Outdoor Courts
+## Spots
 
-The site lists public outdoor table tennis courts across Kyiv with locations and photos. Most are in parks: Hydropark, Holosiivskyi Park, Sovky Park, VDNG Urban-Park, etc.
+The site lists 80+ table tennis spots across Kyiv with locations and photos. Most are in parks and courtyards:
+Hydropark, Holosiivskyi Park, Sovky Park, VDNG Urban-Park, etc.
 
 ## Useful External Links
 
