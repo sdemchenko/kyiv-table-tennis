@@ -616,7 +616,7 @@ function appendMetroStation($line, station, km, lang) {
     for (const line of station.lines || []) {
         $line.append($('<span class="metro-dot"></span>').addClass('metro-m' + line).attr('title', 'M' + line));
     }
-    $line.append(document.createTextNode(`${station[lang]}, ~${formatDistance(km)}`));
+    $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
 }
 
 function configureNearestMetroInfo() {
@@ -629,27 +629,27 @@ function configureNearestMetroInfo() {
     $('details.place-card').each(function () {
         const $card = $(this);
         const coordinates = getCardCoordinates($card);
-        if (!coordinates) return;
-
-        let nearest = null, nearestKm = Infinity;
-        for (const station of stations) {
-            const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng);
-            if (km < nearestKm) {
-                nearest = station;
-                nearestKm = km;
-            }
-        }
-
+        const entry = getPlaceRegistryEntry($card.attr('id'));
         // places.js can override the station (metroStation, its English name) where the nearest one is not
         // the one people use, and the distance (metroKm) with a real walking or riding distance.
-        const entry = getPlaceRegistryEntry($card.attr('id'));
         const preferred = entry?.metroStation && stations.find(station => station.en === entry.metroStation);
-        if (preferred) {
-            nearest = preferred;
-            nearestKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, preferred.lat, preferred.lng);
+        // A place that hides its location has no coordinates: it needs metroStation, and shows no distance without metroKm.
+        if (!coordinates && !preferred) return;
+
+        let nearest = preferred || null, nearestKm = null;
+        if (coordinates) {
+            nearestKm = Infinity;
+            for (const station of preferred ? [preferred] : stations) {
+                const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng);
+                if (km < nearestKm) {
+                    nearest = station;
+                    nearestKm = km;
+                }
+            }
+            // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
+            nearestKm *= METRO_ROUTE_OVERHEAD;
         }
-        // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
-        nearestKm = entry?.metroKm > 0 ? entry.metroKm : nearestKm * METRO_ROUTE_OVERHEAD;
+        if (entry?.metroKm > 0) nearestKm = entry.metroKm;
 
         const $line = $('<p class="place-metro"></p>')
             .append($('<span class="place-label"></span>').text(label + ' '));
@@ -660,7 +660,8 @@ function configureNearestMetroInfo() {
         for (const name of entry?.metroAlso || []) {
             const also = stations.find(station => station.en === name);
             if (!also) continue;
-            const alsoKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD;
+            const alsoKm = coordinates
+                ? getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD : null;
             $line.append(document.createTextNode('; '));
             appendMetroStation($line, also, alsoKm, lang);
         }

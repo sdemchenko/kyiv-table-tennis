@@ -303,7 +303,9 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Setka Cup", en: "Setka Cup"},
         aliases: ["Сітка Кап", "Сетка Кап"],
-        distanceKm: 5.6
+        distanceKm: 5.6,
+        metroStation: "Shuliavska",
+        metroKm: 0.6
     },
     {
         id: "place-solomyanka",
