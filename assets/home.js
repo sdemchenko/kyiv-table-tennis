@@ -657,11 +657,15 @@ function configureNearestMetroInfo() {
 
         // metroAlso lists further stations (English names, usually on another line) that are a realistic option too.
         // They are chosen by hand, because hills make a distance alone a poor guide.
-        for (const name of entry?.metroAlso || []) {
+        // An item is an English station name, or {station, km} to give the real distance as well.
+        for (const item of entry?.metroAlso || []) {
+            const name = typeof item === 'string' ? item : item.station;
             const also = stations.find(station => station.en === name);
             if (!also) continue;
-            const alsoKm = coordinates
-                ? getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD : null;
+            let alsoKm = item.km > 0 ? item.km : null;
+            if (alsoKm === null && coordinates) {
+                alsoKm = getDistanceBetweenKm(coordinates.lat, coordinates.lng, also.lat, also.lng) * METRO_ROUTE_OVERHEAD;
+            }
             $line.append(document.createTextNode('; '));
             appendMetroStation($line, also, alsoKm, lang);
         }

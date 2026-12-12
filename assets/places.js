@@ -318,7 +318,10 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Spin Up", en: "Spin Up"},
         aliases: ["Спін Ап", "СпінАп", "SpinUp"],
-        distanceKm: 5.1
+        distanceKm: 5.1,
+        metroStation: "Shuliavska",
+        metroKm: 0.8,
+        metroAlso: [{station: "Vasylkivska", km: 1.8}]
     },
     {
         id: "place-sports-school-21",
