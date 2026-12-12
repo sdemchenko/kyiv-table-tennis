@@ -54,6 +54,9 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - `index.html` also holds a hidden, unmaintained `<table id="t_clubs">` for the 40+ mobile app (1.5 and older).
   It must stay below the clubs section, because `getElementById('t_clubs')` has to return the section. Delete it after 2027-01-31.
 
+The `#training` section lists which clubs run group or professional training, and each of those clubs repeats it in its own card description.
+When a club gains or loses a training type, update both the list and the card (both languages).
+
 ### Schedule Format
 In `schedule.md`:
 - Club names must be in quotes to enable linking: `"ClubName"`
