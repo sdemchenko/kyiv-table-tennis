@@ -512,6 +512,22 @@ function getDistanceKm(lat, lng) {
     return getDistanceBetweenKm(CENTER.lat, CENTER.lng, lat, lng);
 }
 
+// An arrow pointing up (north); it is rotated to the bearing.
+const DIRECTION_ARROW_SVG = '<svg class="place-direction" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0.5 L7.6 3.1 L6.9 3.8 L5.6 2.5 V10 H4.4 V2.5 L3.1 3.8 L2.4 3.1 Z"/></svg>';
+const COMPASS_NAMES = {
+    uk: ['на північ', 'на північний схід', 'на схід', 'на південний схід', 'на південь', 'на південний захід', 'на захід', 'на північний захід'],
+    en: ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west']
+};
+
+/** The compass bearing in degrees (0 = north, 90 = east) from the center to the place. */
+function getBearingFromCenter(lat, lng) {
+    const rad = deg => deg * Math.PI / 180;
+    const dLng = rad(lng - CENTER.lng);
+    const y = Math.sin(dLng) * Math.cos(rad(lat));
+    const x = Math.cos(rad(CENTER.lat)) * Math.sin(rad(lat)) - Math.sin(rad(CENTER.lat)) * Math.cos(rad(lat)) * Math.cos(dLng);
+    return (Math.atan2(y, x) * 180 / Math.PI + 360) % 360;
+}
+
 /** The coordinates in the card's first directions link, or null if it has none. */
 function getCardCoordinates($card) {
     const href = $card.find('a[href*="destination="]').first().attr('href') || '';
@@ -537,32 +553,40 @@ function getPlaceRegistryEntry(id) {
 }
 
 function configureDistanceToCenter() {
-    const label = isUkrainian() ? 'до центру' : 'to the center';
+    const label = isUkrainian() ? 'від центру' : 'from the center';
 
     $('#clubs-right-bank details.place-card, #spots-right-bank details.place-card').each(function () {
         const $card = $(this);
         if ($card.hasClass('place-unplayable')) return;
 
         // A place that does not publish its location can carry a precomputed distanceKm in places.js instead.
+        // Such a place has no direction either.
         let km = getPlaceRegistryEntry($card.attr('id'))?.distanceKm;
+        let bearing = null;
         if (!Number.isFinite(km)) {
             const coordinates = getCardCoordinates($card);
             if (!coordinates) return;
             km = getDistanceKm(coordinates.lat, coordinates.lng);
+            bearing = getBearingFromCenter(coordinates.lat, coordinates.lng);
         }
         // Nobody travels in a straight line; stored distances are straight lines too.
         km *= DISTANCE_TO_CENTER_OVERHEAD;
         const bars = DISTANCE_BAND_LIMITS_KM.findIndex(limit => km <= limit);
         const filled = bars < 0 ? 1 : 5 - bars;
         const text = formatDistance(km);
+        const lang = getCurrentLanguage();
+        const direction = bearing === null ? '' : COMPASS_NAMES[lang][Math.round(bearing / 45) % 8];
 
         const $meter = $('<span class="place-distance-meter" aria-hidden="true"></span>');
         for (let i = 1; i <= 5; i++) {
             $meter.append($('<i></i>').toggleClass('filled', i <= filled));
         }
         $('<span class="place-distance" role="img"></span>')
-            .attr('aria-label', `${text} ${label}`)
-            .append($('<span class="place-distance-km"></span>').text(text), $meter)
+            .attr('aria-label', `${text} ${label}` + (direction ? `, ${direction}` : ''))
+            .attr('title', direction ? (isUkrainian() ? `${direction} від центру` : `${direction} of the center`) : null)
+            .append($('<span class="place-distance-km"></span>').text(text),
+                bearing === null ? null : $(DIRECTION_ARROW_SVG).css('transform', `rotate(${Math.round(bearing)}deg)`),
+                $meter)
             .prependTo($card.children('summary')); // before the name, so that it floats to the right of the first line
     });
 
