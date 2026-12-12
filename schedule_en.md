@@ -117,7 +117,7 @@
 * 10:00. "Gourmet". 0-40 Ranked Tournament.
 * 10:00, December 20. "Orion". Grand Children's Christmas Tournament. [Details](https://t.me/ttorion/5025).
 * 10:00. "Raketka". Ranked Tournament.
-  * December 13: ❌
+  * December 13: 0-10 and 0-30 Ranked Tournaments will start at the same time.
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:30. "Orion". 0-30 Ranked Tournament.
