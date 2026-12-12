@@ -44,7 +44,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Барліг", en: "Barlig"},
         aliases: ["Берлога"],
         address: {uk: "вулиця Івана Виговського, 10Ж", en: "Ivana Vyhovskoho Street, 10Ж"},
-        neighbourhood: {uk: "Квітництво", en: "Kvitnytstvo"}
+        neighbourhood: {uk: "Виноградар (початок)", en: "Vynohradar (beginning)"}
     },
     {
         id: "place-breiks",
@@ -65,7 +65,8 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Спорткомплекс ДБК-3", en: "DBK-3 Sports Complex"},
         aliases: [],
-        address: {uk: "вулиця Олега Афанаса, 1", en: "1 Oleha Afanasa Street"}
+        address: {uk: "вулиця Олега Афанаса, 1", en: "1 Oleha Afanasa Street"},
+        neighbourhood: {uk: "Відрадний", en: "Vidradnyi"}
     },
     {
         id: "place-dbk-4",
@@ -81,7 +82,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Спорткомплекс УДУ", en: "Drahomanov University Sports Complex"},
         aliases: ["Dragomanov", "Тургенєвська", "Тургеневская", "НПУ", "національний педагогічний університет Драгоманова",
             "український державний університет імені Михайла Драгоманова"],
-        neighbourhood: {uk: "Євбаз", en: "Yevbaz"}
+        neighbourhood: {uk: "Центр (Цирк)", en: "Center (Circus)"}
     },
     {
         id: "place-gourmet",
@@ -102,7 +103,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Gymmaxx", en: "Gymmaxx"},
         aliases: ["Джиммакс", "Джим макс"],
-        neighbourhood: {uk: "Звіринець", en: "Zvirynets"}
+        neighbourhood: {uk: "Новопечерські Липки", en: "Novopecherski Lypky"}
     },
     {
         id: "place-himars",
@@ -113,7 +114,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-holosiiv",
-        type: spot,
+        type: club,
         title: {uk: "Голосіїв", en: "Holosiïv"},
         aliases: ["Holosiiv"],
         neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
@@ -174,7 +175,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Колорит", en: "Kolorit"},
         aliases: [],
-        neighbourhood: {uk: "Стара Дарниця", en: "Old Darnytsia"}
+        neighbourhood: {uk: "Дарницька площа", en: "Darnytska Ploshcha"}
     },
     {
         id: "place-kutt",
@@ -182,7 +183,7 @@ window.PLACE_ALIASES = [
         title: {uk: "KUTT", en: "KUTT"},
         aliases: ["КУТТ", "Кут"],
         metro: [{station: "Kontraktova Ploshcha"}, {station: "Zoloti Vorota"}],
-        neighbourhood: {uk: "Кудрявець", en: "Kudriavets"}
+        neighbourhood: {uk: "Львівська площа", en: "Lvivska Ploshcha"}
     },
     {
         id: "place-kyiv-mohyla-academy",
@@ -292,7 +293,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Quiks", en: "Quiks"},
         aliases: ["Квікс", "Куікс", "Квикс", "Куикс"],
-        neighbourhood: {uk: "Совки", en: "Sovky"}
+        neighbourhood: {uk: "Соломʼянка", en: "Solomianka"}
     },
     {
         id: "place-raketka",
@@ -313,7 +314,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Настільний теніс на Ревуцького", en: "Table Tennis at Revutskoho"},
         aliases: ["Гага", "Ґаґа", "Gaga"],
-        neighbourhood: {uk: "Дарниця", en: "Darnytsia"}
+        neighbourhood: {uk: "Харківський масив", en: "Kharkivskyi Masyv"}
     },
     {
         id: "place-rsp",
@@ -331,7 +332,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-samosad",
-        type: club,
+        type: spot,
         title: {uk: "Парк Самосад", en: "Samosad Park"},
         aliases: ["Спаська 13", "Спасская 13", "Spaska 13"],
         neighbourhood: {uk: "Поділ", en: "Podil"}
@@ -399,7 +400,7 @@ window.PLACE_ALIASES = [
     },
     {
         id: "place-telbin",
-        type: club,
+        type: spot,
         title: {uk: "Озеро Тельбін", en: "Tel'bin Lake"},
         aliases: ["Озеро Тельбин", "Telbin"],
         neighbourhood: {uk: "Березняки", en: "Berezniaky"}
@@ -497,8 +498,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Твоя подача", en: "Tvoya Podacha"},
         aliases: ["ВДНХ", "VDNH"],
-        address: {uk: "32 павільйон ВДНГ", en: "Pavilion 32 of VDNG"},
-        neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
+        address: {uk: "32 павільйон ВДНГ", en: "Pavilion 32 of VDNG"}
     },
     {
         id: "place-vdng-urban-park",
