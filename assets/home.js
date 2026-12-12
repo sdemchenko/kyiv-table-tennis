@@ -490,26 +490,31 @@ function configurePlaceNameLinksToOpenPlaceInfoOverlay() {
 }
 
 // -----------------------------------------------------------------------------
-// Distance to the center (Right Bank only)
+// Distance and direction from a reference point (Right Bank: Maidan; Left Bank: Livoberezhna metro)
 // -----------------------------------------------------------------------------
 
-// Maidan Nezalezhnosti.
-const CENTER = {lat: 50.4501, lng: 30.5234};
-
-// Upper bounds (km) of the straight-line distance for 5, 4, 3 and 2 filled bars; anything farther gets 1.
-const DISTANCE_BAND_LIMITS_KM = [3, 6, 9, 14];
+// Each Area measures from its own reference point. bandLimitsKm are the upper bounds (km) of the distance
+// for 5, 4, 3 and 2 filled bars; anything farther gets 1. The names are in the genitive (uk) and after "from" (en).
+const DISTANCE_REFERENCES = {
+    'right-bank': {
+        point: {lat: 50.4501, lng: 30.5234}, // Maidan Nezalezhnosti
+        bandLimitsKm: [3, 6, 9, 14],
+        name: {uk: 'Майдану Незалежності', en: 'Maidan Nezalezhnosti'}
+    },
+    'left-bank': {
+        point: {lat: 50.45167, lng: 30.59833}, // Livoberezhna metro station (see assets/metro.js)
+        bandLimitsKm: [2, 4, 7, 11],
+        name: {uk: 'метро «Лівобережна»', en: 'Livoberezhna metro station'}
+    }
+};
 const METRO_ROUTE_OVERHEAD = 1.2;
-const DISTANCE_TO_CENTER_OVERHEAD = 1.2;
+const DISTANCE_OVERHEAD = 1.2;
 
 function getDistanceBetweenKm(lat1, lng1, lat2, lng2) {
     const rad = deg => deg * Math.PI / 180;
     const dLat = rad(lat2 - lat1), dLng = rad(lng2 - lng1);
     const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(dLng / 2) ** 2;
     return 6371 * 2 * Math.asin(Math.sqrt(a));
-}
-
-function getDistanceKm(lat, lng) {
-    return getDistanceBetweenKm(CENTER.lat, CENTER.lng, lat, lng);
 }
 
 // An arrow pointing up (north); it is rotated to the bearing.
@@ -519,12 +524,12 @@ const COMPASS_NAMES = {
     en: ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west']
 };
 
-/** The compass bearing in degrees (0 = north, 90 = east) from the center to the place. */
-function getBearingFromCenter(lat, lng) {
+/** The compass bearing in degrees (0 = north, 90 = east) from the reference point to the place. */
+function getBearingFrom(origin, lat, lng) {
     const rad = deg => deg * Math.PI / 180;
-    const dLng = rad(lng - CENTER.lng);
+    const dLng = rad(lng - origin.lng);
     const y = Math.sin(dLng) * Math.cos(rad(lat));
-    const x = Math.cos(rad(CENTER.lat)) * Math.sin(rad(lat)) - Math.sin(rad(CENTER.lat)) * Math.cos(rad(lat)) * Math.cos(dLng);
+    const x = Math.cos(rad(origin.lat)) * Math.sin(rad(lat)) - Math.sin(rad(origin.lat)) * Math.cos(rad(lat)) * Math.cos(dLng);
     return (Math.atan2(y, x) * 180 / Math.PI + 360) % 360;
 }
 
@@ -543,7 +548,8 @@ function formatDistance(km) {
 }
 
 /**
- * Adds a small "closeness to the center" meter (more bars = closer) to the cards of Right Bank places.
+ * Adds a small "closeness" meter (more bars = closer) and a direction arrow to the cards of Right Bank and
+ * Left Bank places, measured from that Area's reference point.
  * Cards stay where they are; the meters are hidden until the user turns the toggle on.
  * The distance is a straight line, computed from the coordinates of the card's directions link.
  */
@@ -553,11 +559,11 @@ function getPlaceRegistryEntry(id) {
 }
 
 function configureDistanceToCenter() {
-    const label = isUkrainian() ? 'від центру' : 'from the center';
-
-    $('#clubs-right-bank details.place-card, #spots-right-bank details.place-card').each(function () {
+    $('#clubs-right-bank, #spots-right-bank, #clubs-left-bank, #spots-left-bank').find('details.place-card').each(function () {
         const $card = $(this);
         if ($card.hasClass('place-unplayable')) return;
+        const reference = DISTANCE_REFERENCES[$card.closest('.places-area').attr('id').replace(/^(clubs|spots)-/, '')];
+        const name = reference.name[getCurrentLanguage()];
 
         // A place that does not publish its location can carry a precomputed distanceKm in places.js instead.
         // Such a place has no direction either.
@@ -566,12 +572,12 @@ function configureDistanceToCenter() {
         if (!Number.isFinite(km)) {
             const coordinates = getCardCoordinates($card);
             if (!coordinates) return;
-            km = getDistanceKm(coordinates.lat, coordinates.lng);
-            bearing = getBearingFromCenter(coordinates.lat, coordinates.lng);
+            km = getDistanceBetweenKm(reference.point.lat, reference.point.lng, coordinates.lat, coordinates.lng);
+            bearing = getBearingFrom(reference.point, coordinates.lat, coordinates.lng);
         }
         // Nobody travels in a straight line; stored distances are straight lines too.
-        km *= DISTANCE_TO_CENTER_OVERHEAD;
-        const bars = DISTANCE_BAND_LIMITS_KM.findIndex(limit => km <= limit);
+        km *= DISTANCE_OVERHEAD;
+        const bars = reference.bandLimitsKm.findIndex(limit => km <= limit);
         const filled = bars < 0 ? 1 : 5 - bars;
         const text = formatDistance(km);
         const lang = getCurrentLanguage();
@@ -582,8 +588,8 @@ function configureDistanceToCenter() {
             $meter.append($('<i></i>').toggleClass('filled', i <= filled));
         }
         $('<span class="place-distance" role="img"></span>')
-            .attr('aria-label', `${text} ${label}` + (direction ? `, ${direction}` : ''))
-            .attr('title', direction ? (isUkrainian() ? `${direction} від центру` : `${direction} of the center`) : null)
+            .attr('aria-label', `${text} ${isUkrainian() ? 'від' : 'from'} ${name}` + (direction ? `, ${direction}` : ''))
+            .attr('title', direction ? `${direction} ${isUkrainian() ? 'від' : 'of'} ${name}` : null)
             .append($('<span class="place-distance-km"></span>').text(text),
                 bearing === null ? null : $(DIRECTION_ARROW_SVG).css('transform', `rotate(${Math.round(bearing)}deg)`),
                 $meter)
@@ -594,7 +600,8 @@ function configureDistanceToCenter() {
     $('.places-distance-checkbox').each(function () {
         const $checkbox = $(this);
         const $area = $checkbox.closest('.places-area');
-        const key = 'state_showDistance' + ($area.closest('#t_clubs').length ? 'Clubs' : 'Spots');
+        const key = 'state_showDistance' + ($area.closest('#t_clubs').length ? 'Clubs' : 'Spots')
+            + ($area.attr('id').endsWith('left-bank') ? 'Left' : '');
         const apply = on => {
             $checkbox.prop('checked', on);
             $area.toggleClass('show-distance', on);
