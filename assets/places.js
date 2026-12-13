@@ -73,7 +73,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Спорткомплекс ДБК-4", en: "DBK-4 Sports Complex"},
         aliases: [],
-        address: {uk: "вулиця Кульженків, 13", en: "13 Kulzhenkiv Street"},
+        address: {uk: "вулиця Сімʼї Кульженків, 13", en: "13 Simi Kulzhenkiv Street"},
         neighbourhood: {uk: "Мінський масив", en: "Minskyi Masyv"}
     },
     {
@@ -803,8 +803,8 @@ window.PLACE_ALIASES = [
     {
         id: "place-vulytsya-dobrokhotova-7",
         type: spot,
-        title: {uk: "вулиця Доброхотова, 7", en: "Dobrokhotova Street, 7"},
-        aliases: [],
+        title: {uk: "вулиця Академіка Доброхотова, 7", en: "Akademika Dobrokhotova Street, 7"},
+        aliases: ["вулиця Доброхотова, 7", "Доброхотова 7", "Dobrokhotova Street, 7"],
         neighbourhood: {uk: "Академмістечко", en: "Akademmistechko"}
     },
     {
