@@ -78,6 +78,17 @@ document.addEventListener('DOMContentLoaded', () => {
             };
         }
 
+        // Coordinates come from the card's directions link (absent for places that hide their location).
+        const directionsHref = row.querySelector('a[href*="destination="]')?.getAttribute('href') || '';
+        const coords = directionsHref.match(/destination=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/);
+        if (coords) {
+            locationObj.geo = {
+                '@type': 'GeoCoordinates',
+                latitude: Number(coords[1]),
+                longitude: Number(coords[2])
+            };
+        }
+
         if (uniquePhones.length === 1) locationObj.telephone = uniquePhones[0];
         else if (uniquePhones.length > 1) locationObj.telephone = uniquePhones;
 
