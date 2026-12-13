@@ -469,7 +469,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Toni-Tops", en: "Toni-Tops"},
         aliases: ["Тоні-Топс", "ТоніТопс"],
-        neighbourhood: {uk: "Крюківщина", en: "Kriukivshchyna"}
+        neighbourhood: {uk: "Крюківщина (біля Вишневого)", en: "Kriukivshchyna (near Vyshneve)"}
     },
     {
         id: "place-top-spin-brovary",
@@ -521,7 +521,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "бульвар Миколи Руденка, 14Д", en: "Mykoly Rudenka Boulevard, 14D"},
         aliases: [],
-        neighbourhood: {uk: "Микільська Борщагівка", en: "Mykilska Borshchahivka"}
+        neighbourhood: {uk: "Борщагівка (швидкісний трамвай)", en: "Borshchahivka (high-speed tram)"}
     },
     {
         id: "place-bulvar-verkhovnoyi-rady-19b",
@@ -676,7 +676,7 @@ window.PLACE_ALIASES = [
         title: {uk: "проспект Правди, 17А", en: "Pravdy Avenue, 17A"},
         aliases: [],
         metro: [{station: "Minska"}],
-        neighbourhood: {uk: "Пріорка", en: "Priorka"}
+        neighbourhood: {uk: "Виноградар (початок)", en: "Vynohradar (beginning)"}
     },
     {
         id: "place-prospekt-romana-shukhevycha-14",
