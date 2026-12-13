@@ -7,7 +7,7 @@ window.PLACE_ALIASES = [
         title: {uk: "21 Craft", en: "21 Craft"},
         aliases: ["21 крафт"],
         metro: [{station: "Lukianivska"}],
-        neighbourhood: {uk: "Євбаз", en: "Yevbaz"}
+        neighbourhood: {uk: "Цирк", en: "Circus"}
     },
     {
         id: "place-5-element",
