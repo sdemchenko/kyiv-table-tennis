@@ -54,16 +54,13 @@
 * 18:00. "Gourmet". 0-30 Ranked Tournament.
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-15 Ranked Tournament.
-* 18:00 - 22:30, December 10. "Volia". Ladder.
 * 18:30. "Volia". 0-45 Ranked Tournament.
-  * December 10: ❌
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 19:00. "Orion". 0-50 Ranked Tournament.
 * 19:00. "Orion". 0-15 Unranked Tournament.
 * 19:15 - 23:00. "Raketka". Match Play (Mon & Thu).
 * 20:15. "Club 17". Tournament.
-  * December 10: 0-60 Ranked Tournament
   * December 17: 0-60 Unranked Tournament
   * December 24: 0-60 Ranked Tournament
 
@@ -89,7 +86,6 @@
 * 10:00. "Gourmet". 0-25 Ranked Tournament.
 * 10:00. "Grand-Prix". 0-20 Ranked Tournament. Pre-registration required.
 * 10:00. "Leader (RC)". Children's Tournament (ages 17 and under). Three skill levels (advanced is a 0-100 Ranked Tournament; the other two are unranked). Fee — ₴250. Gifts for all participants.
-  * December 12: ❌
 * 10:00 - 12:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 10:00. "Top Spin (Brovary)". 0-40 Ranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
@@ -99,7 +95,6 @@
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
-* 14:00, December 12. "Teremky". 0-100 Ranked Tournament [Kyiv Hopes](https://t.me/teremky_tennis_community/6/198), boys and girls born in 2015, 2017. Pre-registration required.
 * 15:00. "DBK-4 Sports Complex". Ladder.
 * 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
@@ -117,7 +112,6 @@
 * 10:00. "Gourmet". 0-40 Ranked Tournament.
 * 10:00, December 20. "Orion". Grand Children's Christmas Tournament. [Details](https://t.me/ttorion/5025).
 * 10:00. "Raketka". Ranked Tournament.
-  * December 13: 0-10 and 0-30 Ranked Tournaments will start at the same time.
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 10:30. "Orion". 0-30 Ranked Tournament.
@@ -131,7 +125,6 @@
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00. "Club 17". Tournament.
-  * December 13: 0-60 Ranked Tournament.
   * December 20: 0-60 Ranked Tournament.
   * December 27: New Year Tournament.
 * 19:00 - 22:00. "KUTT". Ladder.
