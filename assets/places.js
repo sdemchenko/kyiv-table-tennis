@@ -224,7 +224,8 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Orion", en: "Orion"},
         aliases: ["Orion Sport", "Оріон Спорт"],
-        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}]
+        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}],
+        neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
         id: "place-parkovo-syretska-12a",
@@ -771,27 +772,31 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-onore-de-balzaka-6",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 6", en: "Honoré de Balzac Street, 6"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
         id: "place-vulytsya-onore-de-balzaka-61a",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 61А", en: "Honoré de Balzac Street, 61A"},
         aliases: [],
-        metro: [{station: "Chernihivska"}]
+        metro: [{station: "Chernihivska"}],
+        neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
         id: "place-vulytsya-onore-de-balzaka-63",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 63", en: "Honoré de Balzac Street, 63"},
         aliases: [],
-        metro: [{station: "Chernihivska"}]
+        metro: [{station: "Chernihivska"}],
+        neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
         id: "place-vulytsya-onore-de-balzaka-92a",
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 92А", en: "Honoré de Balzac Street, 92A"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
         id: "place-vulytsya-ostafiya-dashkevycha-2v",
