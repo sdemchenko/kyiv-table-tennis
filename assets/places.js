@@ -95,8 +95,7 @@ window.PLACE_ALIASES = [
         id: "place-grand-prix",
         type: club,
         title: {uk: "Grand-Prix", en: "Grand-Prix"},
-        aliases: ["Гран-Прі", "ГранПрі"],
-        neighbourhood: {uk: "метро «Олімпійська»", en: "Olimpiiska metro station"}
+        aliases: ["Гран-Прі", "ГранПрі"]
     },
     {
         id: "place-gymmaxx",
@@ -116,8 +115,7 @@ window.PLACE_ALIASES = [
         id: "place-holosiiv",
         type: club,
         title: {uk: "Голосіїв", en: "Holosiïv"},
-        aliases: ["Holosiiv"],
-        neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
+        aliases: ["Holosiiv"]
     },
     {
         id: "place-holosiivsky-park",
@@ -212,8 +210,7 @@ window.PLACE_ALIASES = [
         id: "place-master",
         type: club,
         title: {uk: "Мастер", en: "Master"},
-        aliases: ["Майстер"],
-        neighbourhood: {uk: "метро «Вокзальна»", en: "Vokzalna metro station"}
+        aliases: ["Майстер"]
     },
     {
         id: "place-nau-sports-complex",
@@ -241,8 +238,7 @@ window.PLACE_ALIASES = [
         id: "place-pechersk",
         type: club,
         title: {uk: "Печерськ", en: "Pechersk"},
-        aliases: ["Кловська", "Klovska"],
-        neighbourhood: {uk: "Печерськ", en: "Pechersk"}
+        aliases: ["Кловська", "Klovska"]
     },
     {
         id: "place-ping-pong-point",
@@ -264,8 +260,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Podacha#9", en: "Podacha#9"},
         aliases: ["Подача 9"],
-        metro: [{station: "Pecherska"}, {station: "Palats Ukraina"}],
-        neighbourhood: {uk: "метро «Печерська»", en: "Pecherska metro station"}
+        metro: [{station: "Pecherska"}, {station: "Palats Ukraina"}]
     },
     {
         id: "place-podolskiy",
@@ -357,8 +352,7 @@ window.PLACE_ALIASES = [
         id: "place-solomyanka",
         type: club,
         title: {uk: "Соломʼянка", en: "Solomyanka"},
-        aliases: ["Солом'янка", "Solomianka", "Соломенка"],
-        neighbourhood: {uk: "Соломʼянка", en: "Solomianka"}
+        aliases: ["Солом'янка", "Solomianka", "Соломенка"]
     },
     {
         id: "place-spin-up",
@@ -395,8 +389,7 @@ window.PLACE_ALIASES = [
         id: "place-start",
         type: club,
         title: {uk: "Старт", en: "Start"},
-        aliases: [],
-        neighbourhood: {uk: "метро «Лук'янівська»", en: "Lukianivska metro station"}
+        aliases: []
     },
     {
         id: "place-telbin",
@@ -461,8 +454,7 @@ window.PLACE_ALIASES = [
         id: "place-teremky",
         type: club,
         title: {uk: "Teremky", en: "Teremky"},
-        aliases: ["Теремки"],
-        neighbourhood: {uk: "Теремки", en: "Teremky"}
+        aliases: ["Теремки"]
     },
     {
         id: "place-toni-tops",
