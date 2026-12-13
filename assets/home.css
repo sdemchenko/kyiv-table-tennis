@@ -532,11 +532,20 @@ details.place-card.place-unplayable > summary {
 }
 
 .place-card .place-schedule {
-    margin-top: 0.5rem;
+    /* Bleed to the card edges (like the overlay), so that the summary's hover background has no gap around it. */
+    margin: 0.5rem -0.75rem -0.6rem -0.75rem;
+    border-top: 1px dashed var(--table-border-color);
+    border-radius: 0 0 0.5rem 0.5rem;
+    overflow: hidden;
+}
+
+.place-card .place-schedule .competitions-summary {
+    padding: 0.5rem 0.75rem;
 }
 
 .place-card .place-schedule .competitions-content {
-    padding-left: 0;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
 }
 
 .place-card .place-schedule .competitions-cell-title {
