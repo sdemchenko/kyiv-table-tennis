@@ -279,7 +279,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Покоління", en: "Pokolinnia"},
         aliases: [],
-        neighbourhood: {uk: "Микільська Борщагівка", en: "Mykilska Borshchahivka"}
+        neighbourhood: {uk: "Борщагівка (швидкісний трамвай)", en: "Borshchahivka (high-speed tram)"}
     },
     {
         id: "place-pulse",
@@ -673,8 +673,8 @@ window.PLACE_ALIASES = [
     {
         id: "place-prospekt-pravdy-17a",
         type: spot,
-        title: {uk: "проспект Правди, 17А", en: "Pravdy Avenue, 17A"},
-        aliases: [],
+        title: {uk: "проспект Європейського Союзу, 17А", en: "Yevropeiskoho Soiuzu Avenue, 17A"},
+        aliases: ["проспект Правди, 17А", "Правди 17А", "Pravdy Avenue, 17A"],
         metro: [{station: "Minska"}],
         neighbourhood: {uk: "Виноградар (початок)", en: "Vynohradar (beginning)"}
     },
