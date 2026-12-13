@@ -89,7 +89,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Гурман", en: "Gourmet"},
         aliases: ["Gurman", "Поділ"],
-        neighbourhood: {uk: "Поділ (метро «Тараса Шевченка»)", en: "Podil (Taras Shevchenko metro station)"}
+        neighbourhood: {uk: "Поділ", en: "Podil"}
     },
     {
         id: "place-grand-prix",
@@ -274,7 +274,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Покоління", en: "Pokolinnia"},
         aliases: [],
-        neighbourhood: {uk: "Борщагівка (швидкісний трамвай)", en: "Borshchahivka (high-speed tram)"}
+        neighbourhood: {uk: "Микільська Борщагівка (швидкісний трамвай)", en: "Mykilska Borshchahivka (high-speed tram)"}
     },
     {
         id: "place-pulse",
@@ -926,7 +926,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Оболонська, 12", en: "Obolonska Street, 12"},
         aliases: [],
-        neighbourhood: {uk: "Поділ (метро «Тараса Шевченка»)", en: "Podil (Taras Shevchenko metro station)"}
+        neighbourhood: {uk: "Поділ", en: "Podil"}
     },
     {
         id: "place-vulytsya-ovanesa-tumanyana-8",
