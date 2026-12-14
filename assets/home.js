@@ -395,8 +395,7 @@ function populatePlacesMap() {
                 $card.text(),
                 matchedAlias ? getPlaceSearchTexts(matchedAlias).join(' ') : '',
                 // The neighbourhood line is added to the card later, and may be the only place that names the town.
-                matchedAlias?.neighbourhood?.uk,
-                matchedAlias?.neighbourhood?.en,
+                matchedAlias?.neighbourhood?.[getCurrentLanguage()],
                 // Stations within a short walk, so that a search by a station finds the places near it.
                 getNearbyMetroSearchText($card)
             ].filter(Boolean).join(' ')
