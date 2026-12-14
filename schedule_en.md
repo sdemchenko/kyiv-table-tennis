@@ -3,7 +3,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 17:00 - 19:00. "Gourmet". Ladder.
+* 17:00 - 20:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00 - 20:30. "Himars". Match Play.
@@ -19,7 +19,7 @@
 * 12:30 - 15:30. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
-* 18:00. "Gourmet". 0-30 Ranked Tournament.
+* 18:00 - 20:00. "Gourmet". Ladder.
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00 - 22:30. "Volia". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
@@ -33,7 +33,7 @@
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
 * 13:00. "Quiks". 0-10 Ranked Tournament.
-* 17:00 - 19:00. "Gourmet". Ladder.
+* 17:00 - 20:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00. "Quiks". 0-25 Ranked Tournament.
@@ -51,7 +51,7 @@
 * 11:00 - 15:00. "Orion". Ladder.
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
-* 18:00. "Gourmet". 0-30 Ranked Tournament.
+* 18:00 - 20:00. "Gourmet". Ladder.
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-15 Ranked Tournament.
 * 18:30. "Volia". 0-45 Ranked Tournament.
@@ -68,7 +68,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 17:00 - 19:00. "Gourmet". Ladder.
+* 17:00 - 20:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00 - 20:30. "Himars". Match Play.
@@ -109,7 +109,7 @@
 <h3 id="sunday">Sunday</h3>
 
 * 10:00 - 14:00. "Drahomanov University Sports Complex". Ladder.
-* 10:00. "Gourmet". 0-40 Ranked Tournament.
+* 10:00. "Gourmet". 0-100 Ranked Tournament.
 * 10:00, December 20. "Orion". Grand Children's Christmas Tournament. [Details](https://t.me/ttorion/5025).
 * 10:00. "Raketka". Ranked Tournament.
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
