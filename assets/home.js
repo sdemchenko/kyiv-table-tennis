@@ -396,7 +396,9 @@ function populatePlacesMap() {
                 matchedAlias ? getPlaceSearchTexts(matchedAlias).join(' ') : '',
                 // The neighbourhood line is added to the card later, and may be the only place that names the town.
                 matchedAlias?.neighbourhood?.uk,
-                matchedAlias?.neighbourhood?.en
+                matchedAlias?.neighbourhood?.en,
+                // Stations within a short walk, so that a search by a station finds the places near it.
+                getNearbyMetroSearchText($card)
             ].filter(Boolean).join(' ')
         });
     });
@@ -646,6 +648,64 @@ function appendMetroStation($line, station, km, lang) {
     $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
 }
 
+// A station within this distance counts as close enough for the place search to find the place by it.
+const METRO_SEARCH_MAX_KM = 1.0;
+
+/**
+ * The metro stations shown on a place card, as [{station, km}] (km is null when it cannot be known).
+ * places.js can list the stations people realistically use (metro: [{station, km?}], first = main, by English name)
+ * where the nearest one is not it, with the real walking or riding distance as km. They are chosen by hand,
+ * because hills make a distance alone a poor guide. Without km, the distance is computed (with overhead) if the
+ * place has coordinates, and left out otherwise; a place that hides its location needs the list to get a line.
+ */
+function getPlaceMetroEntries($card, stations) {
+    const coordinates = getCardCoordinates($card);
+    let listed = (getPlaceRegistryEntry($card.attr('id'))?.metro || [])
+        .map(item => ({station: stations.find(station => station.en === item.station), km: item.km > 0 ? item.km : null}))
+        .filter(item => item.station);
+    if (!listed.length) {
+        if (!coordinates) return [];
+        let nearest = null, nearestKm = Infinity;
+        for (const station of stations) {
+            const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng);
+            if (km < nearestKm) {
+                nearest = station;
+                nearestKm = km;
+            }
+        }
+        listed = [{station: nearest, km: null}];
+    }
+    // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
+    return listed.map(({station, km}) => ({
+        station,
+        km: km === null && coordinates
+            ? getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng) * METRO_ROUTE_OVERHEAD
+            : km
+    }));
+}
+
+/**
+ * Names of the stations a place should be found by in the search: those shown on its card within
+ * METRO_SEARCH_MAX_KM, and any other station that close by computed distance.
+ */
+function getNearbyMetroSearchText($card) {
+    const stations = Array.isArray(window.METRO_STATIONS) ? window.METRO_STATIONS : [];
+    const near = new Map();
+    getPlaceMetroEntries($card, stations).forEach(({station, km}) => {
+        if (km !== null && km <= METRO_SEARCH_MAX_KM) near.set(station, km);
+    });
+    const coordinates = getCardCoordinates($card);
+    if (coordinates) {
+        for (const station of stations) {
+            const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng) * METRO_ROUTE_OVERHEAD;
+            if (km <= METRO_SEARCH_MAX_KM && !near.has(station)) near.set(station, km);
+        }
+    }
+    // Only the page's own language: other-language aliases are curated per place, not a general rule.
+    const lang = getCurrentLanguage();
+    return [...near.keys()].map(station => station[lang]).join(' ');
+}
+
 function configureNearestMetroInfo() {
     const stations = Array.isArray(window.METRO_STATIONS) ? window.METRO_STATIONS : [];
     if (!stations.length) return;
@@ -655,34 +715,12 @@ function configureNearestMetroInfo() {
 
     $('details.place-card').each(function () {
         const $card = $(this);
-        const coordinates = getCardCoordinates($card);
-        // places.js can list the stations people realistically use (metro: [{station, km?}], first = main, by English name)
-        // where the nearest one is not it, with the real walking or riding distance as km. They are chosen by hand,
-        // because hills make a distance alone a poor guide. Without km, the distance is computed (with overhead) if the
-        // place has coordinates, and left out otherwise; a place that hides its location needs the list to get a line.
-        let listed = (getPlaceRegistryEntry($card.attr('id'))?.metro || [])
-            .map(item => ({station: stations.find(station => station.en === item.station), km: item.km > 0 ? item.km : null}))
-            .filter(item => item.station);
-        if (!listed.length) {
-            if (!coordinates) return;
-            let nearest = null, nearestKm = Infinity;
-            for (const station of stations) {
-                const km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng);
-                if (km < nearestKm) {
-                    nearest = station;
-                    nearestKm = km;
-                }
-            }
-            listed = [{station: nearest, km: null}];
-        }
+        const listed = getPlaceMetroEntries($card, stations);
+        if (!listed.length) return;
 
         const $line = $('<p class="place-metro"></p>')
             .append($('<span class="place-label"></span>').text(label + ' '));
         listed.forEach(({station, km}, index) => {
-            // Nobody travels in a straight line, so a computed distance gets an overhead; an explicit one does not.
-            if (km === null && coordinates) {
-                km = getDistanceBetweenKm(coordinates.lat, coordinates.lng, station.lat, station.lng) * METRO_ROUTE_OVERHEAD;
-            }
             if (index) $line.append(document.createTextNode('; '));
             appendMetroStation($line, station, km, lang);
         });
