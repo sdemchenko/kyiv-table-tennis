@@ -16,7 +16,6 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 12:30 - 15:30. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:00. "Gourmet". Ladder.
@@ -74,6 +73,7 @@
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-5 Ranked Tournament.
 * 18:00. "Sports School #21". 0-100 Unranked Tournament, round-robin, best‑of‑five matches.
+* 18:00 - 21:00. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 18:00 - 22:30. "Volia". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Mon, Wed, Fri).
@@ -95,6 +95,7 @@
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
+* 12:00 - 15:00. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 15:00. "DBK-4 Sports Complex". Ladder.
 * 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
@@ -116,6 +117,7 @@
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00. "Quiks". 0-15 Ranked Tournament.
 * 11:00. "Start". 0-100 Unranked Tournament.
+* 12:00 - 15:00. "Teremky". 0-10 Ranked Tournament. Pre-registration required.
 * 15:00. "Gourmet". 0-10 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
 * 16:00. "Orion". 0-35 Ranked Tournament.
