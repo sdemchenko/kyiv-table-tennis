@@ -110,6 +110,8 @@
 <h3 id="sunday">Sunday</h3>
 
 * 10:00 - 14:00. "Drahomanov University Sports Complex". Ladder.
+  * December 27: ❌
+* 10:00 - 14:00, December 27. "Drahomanov University Sports Complex". Open Doubles Tournament. [Details](https://www.instagram.com/p/Dg-ZyEZtStn/).
 * 10:00. "Gourmet". 0-100 Ranked Tournament.
 * 10:00, December 20. "Orion". Children's Christmas Tournament 🎄❄⛄. [Details](https://t.me/ttorion/5046).
 * 10:00. "Raketka". Ranked Tournament.
