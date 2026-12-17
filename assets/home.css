@@ -341,6 +341,26 @@ details.place-card.place-flash > summary {
     }
 }
 
+/* For people who ask for less motion: one calm fade instead of two flashes, and no turning arrow. */
+@keyframes place-flash-calm {
+    0% {
+        background-color: var(--today-highlight);
+    }
+    100% {
+        background-color: transparent;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    details.place-card.place-flash > summary {
+        animation: place-flash-calm 2.8s ease-out;
+    }
+
+    details.place-card > summary::before {
+        transition: none;
+    }
+}
+
 
 /* jQuery UI points list-style-image at a data: GIF (an old-IE hack), which our CSP img-src blocks. */
 .ui-menu .ui-menu-item {
