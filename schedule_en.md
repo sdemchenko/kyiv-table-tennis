@@ -67,6 +67,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
+* 16:00, December 18. "SC Gatne" (Yurivka). Youth Tournament "Yurivka Open". [Details](https://www.instagram.com/p/Dg9kxPbtsE_/).
 * 17:00 - 20:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
@@ -96,7 +97,6 @@
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
 * 12:00 - 15:00. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
-* 14:30, December 19. "SC Gatne" (Yurivka). 0-20 Charity Ranked Tournament. Prior registration is mandatory.
 * 15:00. "DBK-4 Sports Complex". Ladder.
 * 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
