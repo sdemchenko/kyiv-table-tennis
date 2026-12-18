@@ -648,9 +648,10 @@ function appendMetroStation($line, station, km, lang) {
     $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
 }
 
-// A tiny table-tennis table: the table top, the net and two legs.
-const TABLE_ICON_SVG = '<svg viewBox="0 0 16 11" width="14" height="10" aria-hidden="true" focusable="false">'
-    + '<path d="M1 2h14l-1.5 4h-11zM8 2v4M3.5 6v4M12.5 6v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>';
+// A tiny table-tennis table, seen from the end: the net, the top with its centre line, the front edge and two legs.
+const TABLE_ICON_SVG = '<svg viewBox="0 0 20 15" width="15" height="11.25" fill="currentColor" aria-hidden="true" focusable="false">'
+    + '<path fill-rule="evenodd" d="M3.3.3h13.4a.8.8 0 0 1 .8.8v2a.8.8 0 0 1-.8.8H3.3a.8.8 0 0 1-.8-.8v-2a.8.8 0 0 1 .8-.8zM3.3 1.1v2h13.4v-2z"/>'
+    + '<path d="M2.6 4.6h6.9v3H0zM10.5 4.6h6.9L20 7.6h-9.5zM.4 8.6h19.2a.4.4 0 0 1 .4.4v1.2a.4.4 0 0 1-.4.4H.4a.4.4 0 0 1-.4-.4V9a.4.4 0 0 1 .4-.4zM2.6 11.1h2.8v3.5a.4.4 0 0 1-.4.4H3a.4.4 0 0 1-.4-.4zM14.6 11.1h2.8v3.5a.4.4 0 0 1-.4.4H15a.4.4 0 0 1-.4-.4z"/></svg>';
 
 /**
  * Shows the number of tables at the end of each card's summary row, so that places can be compared at a glance.

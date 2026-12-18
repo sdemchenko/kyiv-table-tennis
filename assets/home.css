@@ -538,6 +538,7 @@ details.place-card.place-unplayable > summary {
 
 .place-tables.empty {
     visibility: hidden;
+    min-height: 1em; /* a float without height does not push the next float aside */
 }
 
 .place-distance {
