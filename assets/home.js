@@ -648,11 +648,6 @@ function appendMetroStation($line, station, km, lang) {
     $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
 }
 
-// A tiny table-tennis table, seen from the end: the net, the top with its centre line, the front edge and two legs.
-const TABLE_ICON_SVG = '<svg viewBox="0 0 20 13.6" width="15" height="10.2" fill="currentColor" aria-hidden="true" focusable="false">'
-    + '<path fill-rule="evenodd" d="M3.3.3h13.4a.8.8 0 0 1 .8.8v1.4a.8.8 0 0 1-.8.8H3.3a.8.8 0 0 1-.8-.8V1.1a.8.8 0 0 1 .8-.8zM3.3 1.1v1.4h13.4V1.1z"/>'
-    + '<path d="M2.6 3.7h6.9v3H0zM10.5 3.7h6.9L20 6.7h-9.5zM.4 7.2h19.2a.4.4 0 0 1 .4.4v1.2a.4.4 0 0 1-.4.4H.4a.4.4 0 0 1-.4-.4V7.6a.4.4 0 0 1 .4-.4zM2.6 9.7h2.8v3.5a.4.4 0 0 1-.4.4H3a.4.4 0 0 1-.4-.4zM14.6 9.7h2.8v3.5a.4.4 0 0 1-.4.4H15a.4.4 0 0 1-.4-.4z"/></svg>';
-
 /**
  * Shows the number of tables at the end of each card's summary row, so that places can be compared at a glance.
  * The number is read from the card's own "Tables: N." sentence (the single source of truth): a range stays a range,
@@ -676,7 +671,7 @@ function configureTableCounts() {
         $('<span class="place-tables" role="img"></span>')
             .attr('aria-label', `${label}: ${text}`)
             .attr('title', `${label}: ${text}`)
-            .append($('<span></span>').text(text), $(TABLE_ICON_SVG))
+            .append($('<span class="table-top"></span>').append($('<span></span>').text(text)))
             .prependTo($card.children('summary')); // before the distance, so that it is the rightmost item
     });
 }

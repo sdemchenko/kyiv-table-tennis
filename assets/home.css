@@ -523,17 +523,53 @@ details.place-card.place-unplayable > summary {
 }
 
 .place-tables {
+    --table-color: #2c7dd2; /* official table blue: clubs */
     float: right;
     display: inline-flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 0.3rem;
-    min-width: 3.2em; /* a column: the counts line up down the list */
+    min-width: 3.4em; /* a column: the counts line up down the list */
     margin-left: 0.5rem;
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: normal;
-    opacity: 0.7;
     white-space: nowrap;
+}
+
+#t_courts .place-tables {
+    --table-color: #0b5a3a; /* spots: green */
+}
+
+/* The count on a table top: 9 x 5 proportions, official blue, a white edge and a centre line. */
+.place-tables .table-top {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-width: 2.7em;
+    height: 1.5em;
+    padding: 0 0.3em;
+    border-radius: 2px;
+    background: var(--table-color);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+    color: #fff;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.place-tables .table-top::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border-top: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.place-tables .table-top > span {
+    position: relative; /* above the line, its own background cuts the line */
+    padding: 0 0.2em;
+    background: var(--table-color);
 }
 
 .place-tables.empty {
