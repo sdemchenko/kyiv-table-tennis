@@ -568,7 +568,7 @@ details.place-card.place-unplayable > summary {
 
 .place-tables .table-top > span {
     position: relative; /* above the line, its own background cuts the line */
-    padding: 0 0.2em;
+    padding: 0 0.45em; /* a clear gap, so that the line does not look like a strikethrough */
     background: var(--table-color);
 }
 
