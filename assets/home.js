@@ -676,7 +676,7 @@ function configureTableCounts() {
         $('<span class="place-tables" role="img"></span>')
             .attr('aria-label', `${label}: ${text}`)
             .attr('title', `${label}: ${text}`)
-            .append($(TABLE_ICON_SVG), $('<span></span>').text(text))
+            .append($('<span></span>').text(text), $(TABLE_ICON_SVG))
             .prependTo($card.children('summary')); // before the distance, so that it is the rightmost item
     });
 }
