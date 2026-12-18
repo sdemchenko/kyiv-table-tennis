@@ -96,6 +96,7 @@
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
+  * December 19: 0-45
 * 12:00 - 15:00. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 15:00. "DBK-4 Sports Complex". Ladder.
 * 15:00. "Orion". 0-10 Ranked Tournament.
