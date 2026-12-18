@@ -12,6 +12,7 @@ $(document).ready(function () {
     configureSharePlaceSearch();
     configurePlaceCards();
     configureDistanceToCenter();
+    configureTableCounts();
     configureNearestMetroInfo();
     configureNeighbourhoodInfo();
     fetchSchedule().finally(() => reAnchorIfUserLandedViaWeekdayHashBookmark());
@@ -407,7 +408,7 @@ function populatePlacesMap() {
 
 function getPlaceCardName($card) {
     const $summary = $card.children('summary').clone();
-    $summary.find('.place-distance').remove();
+    $summary.find('.place-distance, .place-tables').remove();
     return $summary.text().trim();
 }
 
@@ -645,6 +646,38 @@ function appendMetroStation($line, station, km, lang) {
         $line.append($('<span class="metro-dot"></span>').addClass('metro-m' + line).attr('title', 'M' + line));
     }
     $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
+}
+
+// A tiny table-tennis table: the table top, the net and two legs.
+const TABLE_ICON_SVG = '<svg viewBox="0 0 16 11" width="14" height="10" aria-hidden="true" focusable="false">'
+    + '<path d="M1 2h14l-1.5 4h-11zM8 2v4M3.5 6v4M12.5 6v4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>';
+
+/**
+ * Shows the number of tables at the end of each card's summary row, so that places can be compared at a glance.
+ * The number is read from the card's own "Tables: N." sentence (the single source of truth): a range stays a range,
+ * and a sentence that lists several halls ("6 (Yurivka) / 7 (Hatne)") becomes the range of its numbers.
+ * A card without that sentence gets an empty, invisible slot, so that the columns stay aligned.
+ */
+function configureTableCounts() {
+    const label = isUkrainian() ? 'Столів' : 'Tables';
+    $('details.place-card').each(function () {
+        const $card = $(this);
+        const sentence = $card.find('.place-description').first().text().match(/(?:Столів|Tables):\s*([^.]*)/);
+        const numbers = (sentence?.[1].match(/\d+/g) || []).map(Number);
+        if (!numbers.length) {
+            // Keep the column: an empty slot, so that the distance of such a card lines up with the others.
+            $('<span class="place-tables empty" aria-hidden="true"></span>').prependTo($card.children('summary'));
+            return;
+        }
+        const min = Math.min(...numbers), max = Math.max(...numbers);
+        const text = min === max ? String(min) : `${min}–${max}`;
+
+        $('<span class="place-tables" role="img"></span>')
+            .attr('aria-label', `${label}: ${text}`)
+            .attr('title', `${label}: ${text}`)
+            .append($(TABLE_ICON_SVG), $('<span></span>').text(text))
+            .prependTo($card.children('summary')); // before the distance, so that it is the rightmost item
+    });
 }
 
 // A station within this distance counts as close enough for the place search to find the place by it.

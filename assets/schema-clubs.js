@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     clubsTable.querySelectorAll('details.place-card').forEach((row) => {
         const summary = row.querySelector(':scope > summary')?.cloneNode(true);
-        summary?.querySelectorAll('.place-distance').forEach((el) => el.remove());
+        summary?.querySelectorAll('.place-distance, .place-tables').forEach((el) => el.remove());
         const name = summary?.textContent.trim();
         const addressEl = row.querySelector('.place-address')?.cloneNode(true); // absent for places without an address
         const descriptionEl = row.querySelector('.place-description');

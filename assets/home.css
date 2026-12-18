@@ -522,6 +522,24 @@ details.place-card.place-unplayable > summary {
     cursor: pointer;
 }
 
+.place-tables {
+    float: right;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.3rem;
+    min-width: 3.2em; /* a column: the counts line up down the list */
+    margin-left: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
+.place-tables.empty {
+    visibility: hidden;
+}
+
 .place-distance {
     display: none;
     float: right;
