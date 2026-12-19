@@ -529,7 +529,7 @@ details.place-card.place-unplayable > summary {
     align-items: center;
     justify-content: flex-end;
     min-width: 3.8em; /* a column: the counts line up down the list */
-    margin-left: 0.5rem;
+    margin: -0.25em 0 -0.25em 0.5rem; /* the taller box must not make the row taller than its text line */
     font-size: 0.72rem;
     font-weight: normal;
     white-space: nowrap;
