@@ -529,7 +529,7 @@ details.place-card.place-unplayable > summary {
     align-items: center;
     justify-content: flex-end;
     min-width: 3.8em; /* a column: the counts line up down the list */
-    margin: -0.25em 0 -0.25em 0.5rem; /* the taller box must not make the row taller than its text line */
+    margin: -0.17em 0 -0.17em 0.5rem; /* the taller box must not make the row taller than its text line */
     font-size: 0.72rem;
     font-weight: normal;
     white-space: nowrap;
@@ -582,6 +582,7 @@ details.place-card.place-unplayable > summary {
     float: right;
     align-items: center;
     gap: 0.5rem;
+    height: 1lh; /* as tall as the text line, so it is centred in the row, not stuck to its top */
     margin-left: 0.5rem;
     font-weight: normal;
 }
