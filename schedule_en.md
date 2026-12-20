@@ -113,6 +113,7 @@
 * 10:00 - 14:00, December 27. "Drahomanov University Sports Complex". Open Doubles Tournament. [Details](https://www.instagram.com/p/Dg-ZyEZtStn/).
 * 10:00. "Gourmet". 0-100 Ranked Tournament.
 * 10:00. "Raketka". Ranked Tournament.
+* 10:00, December 27. "SC Gatne" (Yurivka). "[Setka Cup Youth Battle](https://www.instagram.com/p/Dgp0tYNKvwR/)" Tournament. [Registration](https://docs.google.com/forms/d/e/1FAIpQLSdn6P5DBfxwVrdiftTHfwo99crwR-uI7Xz54UGj1NJo5z9zrw/viewform).
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00. "Quiks". 0-15 Ranked Tournament.

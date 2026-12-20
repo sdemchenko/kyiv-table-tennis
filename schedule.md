@@ -108,6 +108,7 @@
 
 <h3 id="sunday">Неділя</h3>
 
+* 10:00, 27 грудня. "SC Gatne" (Юрівка). Турнір "[Setka Cup Youth Battle](https://www.instagram.com/p/Dgp0tYNKvwR/)". [Реєстрація](https://docs.google.com/forms/d/e/1FAIpQLSdn6P5DBfxwVrdiftTHfwo99crwR-uI7Xz54UGj1NJo5z9zrw/viewform).
 * 10:00 - 16:00. "Воля". Гра на столи.
 * 10:00. "Гурман". Рейтинговий турнір 0-100.
 * 10:00. "Настільний теніс на Ревуцького". Нерейтинговий турнір 0-100.
