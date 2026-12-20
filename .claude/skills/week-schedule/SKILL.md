@@ -36,4 +36,6 @@ Source: `schedule.md` (Ukrainian) in the repo root. Read it fresh every time; it
   but no blank line between a weekday heading and its first item (the source has one; drop it).
 - Print the result inside a single fenced code block, so the terminal does not turn ` -` under a heading into a
   setext heading or `*` into rendered bullets. No extra commentary inside the block.
+- Also copy the exact same text (without the code fence) to the clipboard via Bash: `pbcopy <<'EOF' ... EOF`.
+  Say that it was copied.
 - After the block, mention briefly anything noteworthy (e.g. out-of-order times in the source). Do not edit `schedule.md`.
