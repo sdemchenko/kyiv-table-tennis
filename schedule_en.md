@@ -60,14 +60,12 @@
 * 19:00. "Orion". 0-15 Unranked Tournament.
 * 19:15 - 23:00. "Raketka". Match Play (Mon & Thu).
 * 20:15. "Club 17". Tournament.
-  * December 17: 0-60 Unranked Tournament
   * December 24: 0-60 Ranked Tournament
 
 <h3 id="friday">Friday</h3>
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 16:00, December 18. "SC Gatne" (Yurivka). Youth Tournament "Yurivka Open". [Details](https://www.instagram.com/p/Dg9kxPbtsE_/).
 * 17:00 - 20:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
@@ -96,7 +94,6 @@
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
-  * December 19: 0-45
 * 12:00 - 15:00. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 15:00. "DBK-4 Sports Complex". Ladder.
 * 15:00. "Orion". 0-10 Ranked Tournament.
@@ -115,9 +112,7 @@
   * December 27: ❌
 * 10:00 - 14:00, December 27. "Drahomanov University Sports Complex". Open Doubles Tournament. [Details](https://www.instagram.com/p/Dg-ZyEZtStn/).
 * 10:00. "Gourmet". 0-100 Ranked Tournament.
-* 10:00, December 20. "Orion". Children's Christmas Tournament 🎄❄⛄. [Details](https://t.me/ttorion/5046).
 * 10:00. "Raketka". Ranked Tournament.
-  * December 20: 0-10.
 * 10:00. "Table Tennis at Revutskoho". 0-100 Unranked Tournament.
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00. "Quiks". 0-15 Ranked Tournament.
@@ -129,7 +124,6 @@
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00. "Club 17". Tournament.
-  * December 20: 0-60 Ranked Tournament.
   * December 27: New Year Tournament.
 * 19:00 - 22:00. "KUTT". Ladder.
 
