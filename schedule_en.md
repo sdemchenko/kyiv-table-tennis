@@ -127,4 +127,3 @@
 * 19:00. "Club 17". Tournament.
   * December 27: New Year Tournament.
 * 19:00 - 22:00. "KUTT". Ladder.
-
