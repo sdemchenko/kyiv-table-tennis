@@ -37,7 +37,10 @@ function getCompetitionScheduleHtml(placeName) {
             // So we check that it's not preceded by "at " or "у ".
             const escapedPlaceName = placeName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
             const regex = new RegExp(`(?<!\\(at\\s|\\(у\\s)<a[^>]*data-place=["']${escapedPlaceName}["'][^>]*>${escapedPlaceName}</a>\\.?\\s*`, 'g');
-            $clonedLi.html($clonedLi.html().replace(regex, ''));
+            const htmlWithoutPlace = $clonedLi.html().replace(regex, '');
+            // Events of other organizers that a place merely hosts, i.e. "Organizer" (at "Place"), are not listed as the place's own.
+            if (htmlWithoutPlace === $clonedLi.html()) return;
+            $clonedLi.html(htmlWithoutPlace);
 
             // Disable links in overlays to other overlays
             $clonedLi.find('a[data-place]').each(function () {
