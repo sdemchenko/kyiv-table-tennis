@@ -50,6 +50,7 @@
 * 11:00 - 15:00. "Orion". Ladder.
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
+* 17:15, December 24. "Leader (RC)". 0-100 Ranked Tournament "TOP-12 Leader".
 * 18:00 - 20:00. "Gourmet". Ladder.
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-15 Ranked Tournament.
