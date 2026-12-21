@@ -31,7 +31,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 13:00. "Quiks". 0-10 Ranked Tournament.
+* 13:00. "Quiks". 0-10 Ranked Tournament. Fee - ₴300.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00 - 20:00. "Gourmet". Ladder.
