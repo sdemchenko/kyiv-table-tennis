@@ -24,6 +24,9 @@ Source: `schedule.md` (Ukrainian) in the repo root. Read it fresh every time; it
    - Event with a dated sub-bullet: merge it into the line, capitalising the first letter:
      `* 19:00. "Club 17". Турнір.` + `  * 27 грудня: новорічний турнір.` -> `* 19:00. "Club 17". Новорічний турнір.`
      (the sub-bullet text replaces the generic text after the club name).
+   - Exception: if the sub-bullet is only a rank range (e.g. `  * 27 грудня: 0-25`), it clarifies the line instead of
+     replacing it: `* 10:00. "Ракетка". Рейтинговий турнір.` + that sub-bullet -> `* 10:00. "Ракетка". Рейтинговий турнір 0-25.`
+     (insert the range before the final period of the generic text).
 7. Links: keep the text, drop the URL: `[text](url)` -> `text`. Remove registration links completely
    (`[Реєстрація](...)`), together with their sentence. Other link-only sentences like `[Подробиці](...)` are removed too.
 8. Keep the original order of lines within each day. Keep every other word as is (including `Обовʼязкова попередня реєстрація.`).
