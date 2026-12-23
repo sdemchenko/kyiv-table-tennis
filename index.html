@@ -28,20 +28,20 @@
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/jquery-ui-dist@1.13.3/jquery-ui.min.css" rel="stylesheet"/>
-    <link href="assets/light-or-dark-mode.css?cacheBuster=135" rel="stylesheet">
-    <link href="assets/home.css?cacheBuster=135" rel="stylesheet">
+    <link href="assets/light-or-dark-mode.css?cacheBuster=137" rel="stylesheet">
+    <link href="assets/home.css?cacheBuster=137" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/jquery-ui-dist@1.13.3/jquery-ui.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/diff@5.0.0/dist/diff.min.js"></script>
-    <script src="assets/light-or-dark-mode.js?cacheBuster=135"></script>
-    <script src="assets/highlight-tournament-tiers.js?cacheBuster=135"></script>
-    <script src="assets/changelog.js?cacheBuster=135"></script>
-    <script src="assets/places.js?cacheBuster=135"></script>
-    <script src="assets/metro.js?cacheBuster=135"></script>
-    <script src="assets/home.js?cacheBuster=135"></script>
-    <script src="assets/schema-clubs.js?cacheBuster=135" defer></script>
-    <script src="assets/schema-schedule.js?cacheBuster=135" defer></script>
+    <script src="assets/light-or-dark-mode.js?cacheBuster=137"></script>
+    <script src="assets/highlight-tournament-tiers.js?cacheBuster=137"></script>
+    <script src="assets/changelog.js?cacheBuster=137"></script>
+    <script src="assets/places.js?cacheBuster=137"></script>
+    <script src="assets/metro.js?cacheBuster=137"></script>
+    <script src="assets/home.js?cacheBuster=137"></script>
+    <script src="assets/schema-clubs.js?cacheBuster=137" defer></script>
+    <script src="assets/schema-schedule.js?cacheBuster=137" defer></script>
     <!-- Google tag (gtag.js) -->
     <script>
         if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
@@ -63,17 +63,18 @@
 <nav>
     <ul id="toc">
         <li id="lang-switcher">🌐 UA | <a href="index_en.html" hreflang="en">EN</a></li>
-        <li><a href="#news">Новини</a></li>
-        <li><a href="#maps">Локації</a>
+        <li><a href="#maps">Мапи</a></li>
+        <li><a href="#t_clubs">Клуби та зали</a>
             <ul class="inline-list">
-                <li><a href="#maps">Мапи</a></li>
-                <li><a href="#t_clubs">Клуби та зали</a></li>
-                <li><a href="#t_courts">Майданчики</a></li>
-                <li>
-                    <a href="#sharePlace" aria-label="Скопіювати посилання на локацію" title="Скопіювати посилання на локацію">
-                        <i class="fa-solid fa-link" aria-hidden="true"></i>
-                    </a>
-                </li>
+                <li><a href="#clubs-right-bank">Правий берег</a></li>
+                <li><a href="#clubs-left-bank">Лівий берег</a></li>
+            </ul>
+        </li>
+        <li><a href="#t_courts">Майданчики</a>
+            <ul class="inline-list">
+                <li><a href="#spots-right-bank">Правий берег</a></li>
+                <li><a href="#spots-left-bank">Лівий берег</a></li>
+                <li><a href="#spots-islands">Острови</a></li>
             </ul>
         </li>
         <li><a href="#federation_events">Календарі змагань федерацій</a></li>
@@ -215,6 +216,13 @@
         </ul>
     </details>
 </div>
+
+<section id="placeSearch">
+    <h2>Знайти локацію</h2>
+    <label for="placeSearchInput">Знайдіть клуб або майданчик за назвою, орієнтиром чи адресою:</label>
+    <div class="hint">Оберіть локацію зі списку, щоб перейти до неї.</div>
+    <input id="placeSearchInput" type="search" autocomplete="off" placeholder="Наприклад: Orion, Оріон, ВДНГ, Бальзака">
+</section>
 
 <section id="t_clubs" class="places-section">
     <!-- Add a new place to the Area it is most conveniently reached from, in alphabetical order; register its id in assets/places.js. -->
@@ -3356,19 +3364,6 @@
     </section>
 </section>
 
-<section id="sharePlace">
-    <h2>Посилання на локацію</h2>
-    <label for="sharePlaceSearch">Знайдіть клуб або майданчик за назвою, орієнтиром чи адресою:</label>
-    <div class="hint">Оберіть локацію зі списку, щоб скопіювати посилання на неї.</div>
-    <input id="sharePlaceSearch" type="search" autocomplete="off" placeholder="Наприклад: Orion, Оріон, ВДНГ, Бальзака">
-    <div id="sharePlaceStatus" aria-live="polite"></div>
-    <div id="sharePlaceSelected" hidden>
-        <!--suppress HtmlFormInputWithoutLabel -->
-        <input id="sharePlaceLink" type="text" readonly>
-        <button id="sharePlaceCopy" type="button">Копіювати</button>
-    </div>
-</section>
-
 <h2 id="federation_events">Календарі змагань федерацій</h2>
 <ul>
     <li>
@@ -4001,7 +3996,7 @@
 </a>
 
 <div id="placeInfoOverlay"></div>
-<div id="sharePlaceToast"></div>
+<div id="placeLinkToast"></div>
 
 </body>
 </html>

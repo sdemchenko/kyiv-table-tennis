@@ -257,7 +257,7 @@ div.maps details {
     }
 }
 
-#sharePlace {
+#placeSearch {
     margin-top: 1.5rem;
     padding: 0.8rem;
     border: 1px solid var(--table-border-color);
@@ -265,22 +265,22 @@ div.maps details {
     background-color: var(--table-bg-color);
 }
 
-#sharePlace h2 {
+#placeSearch h2 {
     margin-top: 0;
 }
 
-#sharePlace label {
+#placeSearch label {
     display: block;
     margin-bottom: 0.4rem;
 }
 
-#sharePlace .hint {
+#placeSearch .hint {
     margin-bottom: 0.4rem;
     font-size: 0.9rem;
     color: #888888;
 }
 
-#sharePlaceSearch {
+#placeSearchInput {
     box-sizing: border-box;
     width: 100%;
     padding: 0.45rem 0.55rem;
@@ -289,34 +289,8 @@ div.maps details {
     color: var(--page-fg-color);
 }
 
-#sharePlaceStatus {
-    min-height: 1.2rem;
-    margin-top: 0.45rem;
-    font-size: 0.9rem;
-    color: #888888;
-}
-
-#sharePlaceSelected {
-    display: flex;
-    gap: 0.5rem;
-    margin-top: 0.5rem;
-}
-
-#sharePlaceSelected[hidden] {
-    display: none;
-}
-
-#sharePlaceLink {
-    flex: 1;
-    min-width: 0;
-    padding: 0.35rem 0.45rem;
-    border: 1px solid var(--table-border-color);
-    background-color: var(--page-bg-color);
-    color: var(--page-fg-color);
-}
-
-#sharePlaceCopy {
-    white-space: nowrap;
+.place-copy-link-row {
+    margin: 0.6rem 0 0;
 }
 
 details.place-card.place-flash > summary {
@@ -397,7 +371,7 @@ details.place-card.place-flash > summary {
     color: var(--page-fg-color);
 }
 
-.ui-autocomplete .share-place-result {
+.ui-autocomplete .place-search-result {
     display: flex;
     flex-direction: column;
     gap: 0.15rem;
@@ -405,11 +379,11 @@ details.place-card.place-flash > summary {
     overflow-wrap: anywhere;
 }
 
-.ui-autocomplete .share-place-result-title {
+.ui-autocomplete .place-search-result-title {
     font-weight: bold;
 }
 
-.ui-autocomplete .share-place-result-meta {
+.ui-autocomplete .place-search-result-meta {
     font-size: 0.85rem;
     opacity: 0.8;
     white-space: normal;
@@ -923,7 +897,7 @@ div#placeInfoOverlay {
     margin-top: 0.2rem;
 }
 
-#sharePlaceToast {
+#placeLinkToast {
     display: none;
     position: fixed;
     left: 50%;
@@ -939,6 +913,12 @@ div#placeInfoOverlay {
     box-shadow: 0 4px 12px var(--box-shadow-color);
     text-align: center;
     font-weight: bold;
+}
+
+#placeLinkToast.failed {
+    background-color: var(--page-bg-color);
+    color: var(--page-fg-color);
+    border-color: var(--table-border-color);
 }
 .metro-dot {
     display: inline-block;

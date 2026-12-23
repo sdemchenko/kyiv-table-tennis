@@ -1,15 +1,16 @@
 // place name (and its aliases) → the <details class="place-card"> of a club or spot
 const places = new Map();
 
-// Search/autocomplete records for shareable place links.
-const shareablePlaces = [];
+// Search/autocomplete records of the places.
+const searchablePlaces = [];
 
 $(document).ready(function () {
     configureBackToTopButton();
     configureCheckboxesFilteringCompetitions();
     populatePlacesMap();
     configurePlaceNameLinksToOpenPlaceInfoOverlay();
-    configureSharePlaceSearch();
+    configurePlaceSearch();
+    configurePlaceCopyLinkButtons();
     configurePlaceCards();
     configureDistanceToCenter();
     configureTableCounts();
@@ -381,7 +382,7 @@ function populatePlacesMap() {
             ? getPlaceAddressText($card)
             : $card.find('.place-description').first().text().replace(/\s+/g, ' ').trim();
 
-        shareablePlaces.push({
+        searchablePlaces.push({
             id,
             type,
             title,
@@ -767,14 +768,14 @@ function configureNearestMetroInfo() {
 }
 
 // -----------------------------------------------------------------------------
-// 'Share place' search/autocomplete
+// Place search (autocomplete) and the per-card "copy link" button
 // -----------------------------------------------------------------------------
 
-function configureSharePlaceSearch() {
-    const $search = $('#sharePlaceSearch');
+function configurePlaceSearch() {
+    const $search = $('#placeSearchInput');
     if (!$search.length || !$.ui || !$.ui.autocomplete) return;
 
-    const labels = getSharePlaceLabels();
+    const labels = getPlaceLinkLabels();
 
     $search.autocomplete({
         minLength: 1,
@@ -786,7 +787,7 @@ function configureSharePlaceSearch() {
                 return;
             }
 
-            const results = shareablePlaces
+            const results = searchablePlaces
                 .map(place => ({place, score: getPlaceMatchScore(place, query)}))
                 .filter(match => match.score > 0 && document.getElementById(match.place.id))
                 .sort((a, b) => b.score - a.score || a.place.title.localeCompare(b.place.title))
@@ -805,7 +806,8 @@ function configureSharePlaceSearch() {
         select: function (event, ui) {
             event.preventDefault();
             $search.val(ui.item.place.title);
-            selectSharePlace(ui.item.place);
+            history.replaceState(null, '', '#' + ui.item.place.id);
+            revealPlace(ui.item.place.id);
         },
         focus: function (event, ui) {
             event.preventDefault();
@@ -818,78 +820,82 @@ function configureSharePlaceSearch() {
 
         return $('<li>')
             .append(
-                $('<div class="share-place-result">')
-                    .append($('<span class="share-place-result-title">').text(place.title))
-                    .append($('<span class="share-place-result-meta">').text(meta))
+                $('<div class="place-search-result">')
+                    .append($('<span class="place-search-result-title">').text(place.title))
+                    .append($('<span class="place-search-result-meta">').text(meta))
             )
             .appendTo(ul);
     };
+}
 
-    $('#sharePlaceCopy').on('click', function () {
-        const url = $('#sharePlaceLink').val();
-        const placeId = $('#sharePlace').data('selectedPlaceId');
-        if (url) copySharePlaceUrl(url, placeId);
+/**
+ * Adds a "Copy link" button to the body of every card, above its schedule (the overlay clones the body, so it gets the button too).
+ */
+function configurePlaceCopyLinkButtons() {
+    const labels = getPlaceLinkLabels();
+
+    $('details.place-card').each(function () {
+        const $card = $(this);
+        const $button = $('<button type="button" class="place-copy-link"></button>')
+            .attr('data-place-id', $card.attr('id'))
+            .text(labels.copyLink);
+        const $row = $('<p class="place-copy-link-row"></p>').append($button);
+        // Before the schedule, which bleeds to the card edge (negative margins) and must stay last.
+        const $body = $card.children('.detail-body');
+        const $schedule = $body.children('.place-schedule');
+        if ($schedule.length) {
+            $schedule.before($row);
+        } else {
+            $body.append($row);
+        }
     });
 
+    $(document).on('click', '.place-copy-link', function () {
+        const url = makePlaceUrl($(this).attr('data-place-id'));
+        copyTextToClipboard(url).then(copied => showPlaceLinkToast(copied ? labels.copied : labels.copyFailed + ' ' + url, copied));
+    });
 }
 
-function selectSharePlace(place) {
-    const url = makeSharePlaceUrl(place.id);
-    history.replaceState(null, '', '#' + place.id);
-    $('#sharePlace').data('selectedPlaceId', place.id);
-    $('#sharePlaceLink').val(url);
-    $('#sharePlaceSelected').prop('hidden', false);
-
-    copySharePlaceUrl(url, place.id);
-    revealPlace(place.id);
-}
-
-function makeSharePlaceUrl(placeId) {
+function makePlaceUrl(placeId) {
     const url = new URL(window.location.href);
     url.hash = placeId;
     return url.toString();
 }
 
-function copySharePlaceUrl(url, placeId) {
-    const labels = getSharePlaceLabels();
-
+function copyTextToClipboard(text) {
     if (navigator.clipboard && window.isSecureContext) {
-        return navigator.clipboard.writeText(url)
-            .then(() => {
-                showSharePlaceStatus(labels.copied, placeId);
-                return true;
-            })
-            .catch(() => fallbackCopySharePlaceUrl(url, labels, placeId));
+        return navigator.clipboard.writeText(text).then(() => true).catch(() => fallbackCopyText(text));
     }
-
-    return Promise.resolve(fallbackCopySharePlaceUrl(url, labels, placeId));
+    return Promise.resolve(fallbackCopyText(text));
 }
 
-function fallbackCopySharePlaceUrl(url, labels, placeId) {
-    const input = document.getElementById('sharePlaceLink');
-    if (!input) return false;
-
-    input.value = url;
-    input.focus({preventScroll: true});
-    input.select();
-
+function fallbackCopyText(text) {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
     try {
-        const copied = document.execCommand('copy');
-        showSharePlaceStatus(copied ? labels.copied : labels.copyManually, copied ? placeId : null);
-        input.blur();
-        return copied;
+        return document.execCommand('copy');
     } catch (e) {
-        showSharePlaceStatus(labels.copyManually, null);
         return false;
+    } finally {
+        document.body.removeChild(textarea);
     }
 }
 
-function showSharePlaceStatus(message, placeId) {
-    $('#sharePlaceStatus').text(message);
+function showPlaceLinkToast(message, success) {
+    const $toast = $('#placeLinkToast');
+    if (!$toast.length) return;
 
-    if (placeId) {
-        showSharedPlaceCopyBadge();
-    }
+    $toast.text(message).toggleClass('failed', !success).stop(true, true).fadeIn(250);
+
+    clearTimeout(window.placeLinkToastTimeout);
+    window.placeLinkToastTimeout = setTimeout(() => {
+        $toast.fadeOut(250);
+    }, success ? 2800 : 6000);
 }
 
 /**
@@ -934,19 +940,6 @@ function configurePlaceCards() {
 
     revealPlaceFromLocationHash();
     $(window).on('hashchange', revealPlaceFromLocationHash);
-}
-
-function showSharedPlaceCopyBadge() {
-    const labels = getSharePlaceLabels();
-    const $toast = $('#sharePlaceToast');
-    if (!$toast.length) return;
-
-    $toast.text(labels.copiedBadge).fadeIn(250);
-
-    clearTimeout(window.sharePlaceToastTimeout);
-    window.sharePlaceToastTimeout = setTimeout(() => {
-        $toast.fadeOut(250);
-    }, 2800);
 }
 
 function getPlaceMatchScore(place, normalizedQuery) {
@@ -1053,21 +1046,21 @@ function getCurrentLanguage() {
     return isUkrainian() ? 'uk' : 'en';
 }
 
-function getSharePlaceLabels() {
+function getPlaceLinkLabels() {
     return isUkrainian()
         ? {
             club: 'клуб',
             spot: 'майданчик',
-            copied: 'Посилання скопійовано.',
-            copiedBadge: '✓ Посилання скопійовано',
-            copyManually: 'Не вдалося скопіювати автоматично. Скопіюйте посилання з поля нижче.'
+            copyLink: '🔗 Копіювати посилання',
+            copied: '✓ Посилання скопійовано',
+            copyFailed: 'Не вдалося скопіювати автоматично. Посилання:'
         }
         : {
             club: 'club',
             spot: 'spot',
-            copied: 'Link copied.',
-            copiedBadge: '✓ Link copied',
-            copyManually: 'Could not copy automatically. Please copy the link from the field below.'
+            copyLink: '🔗 Copy link',
+            copied: '✓ Link copied',
+            copyFailed: 'Could not copy automatically. Link:'
         };
 }
 

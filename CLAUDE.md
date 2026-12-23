@@ -36,7 +36,8 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
 - Ids are identical on both pages and are shared with `assets/places.js`.
 - JavaScript builds a `places` Map from the cards, and fills each `.place-schedule` at runtime from `schedule*.md`.
 - When schedule mentions a place in quotes (e.g., `"Orion"`), it becomes clickable and shows an overlay with a copy of the card body.
-- `#place-...` URLs (and the share-place search) expand the card, scroll to it, and flash its summary.
+- `#place-...` URLs (and picking a result in the place search above the clubs section) expand the card, scroll to it, and flash its summary.
+- JavaScript adds a "Copy link" button (copies the `#place-...` URL) to every card body, and so to the overlay copy.
 - The optional distance with a direction arrow (a checkbox under each Right Bank and Left Bank heading, independent per section)
   measures from a reference point per Area: Maidan Nezalezhnosti (Right Bank) or Livoberezhna metro (Left Bank);
   see `DISTANCE_REFERENCES` in `assets/home.js` (point, name). The distance is computed from the card's directions link
