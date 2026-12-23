@@ -119,6 +119,10 @@ ul#toc > li { padding-bottom: 0.5rem; }
 ul#toc > li:last-child { padding-bottom: 0; }
 /* Sub-links of the menu are chips. */
 ul#toc ul.inline-list { gap: 0.3rem; }
+/* On wide screens a label and its chips share a line; on narrow screens (same breakpoint as #moreNews) the chips take their own line. */
+@media (min-width: 651px) {
+    ul#toc > li > ul.inline-list { display: inline-flex; vertical-align: baseline; margin: 0; padding-inline-start: 0.4rem; }
+}
 ul#toc ul.inline-list li + li::before { content: none; }
 ul#toc ul.inline-list li a {
     border: 1px solid transparent;
