@@ -13,6 +13,9 @@ python3 -m http.server 8000
 
 **Cache busting:** Update `?cacheBuster=XXX` all query parameters in HTML when modifying CSS/JS files.
 
+**Inline scripts:** `_headers` pins each inline `<script>` by hash (CSP). After editing one, run
+`python3 scripts/check-csp-hashes.py` and paste the reported hash into `script-src`.
+
 ## Deployment
 Pushes to `main` automatically deploy to Cloudflare Pages.
 
