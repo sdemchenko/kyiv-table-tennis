@@ -632,7 +632,7 @@ details.place-card.place-unplayable > summary {
     font-style: italic;
 }
 
-#changelog { margin-top: 0.3rem; }
+#changelog { margin: 0.3rem 0 0; padding: 0; }
 
 #changelog li::marker { content: "- "; }
 #changelog li { margin-left: 0.4rem; }
