@@ -16,6 +16,9 @@ python3 -m http.server 8000
 **Inline scripts:** `_headers` pins each inline `<script>` by hash (CSP). After editing one, run
 `python3 scripts/check-csp-hashes.py` and paste the reported hash into `script-src`.
 
+**Icons:** Font Awesome Free 6.7.2 is self-hosted in `assets/fontawesome/` (full CSS, solid font only, so any `fa-solid` icon works).
+For `fa-brands` or `fa-regular` icons, also download `fa-brands-400.woff2` / `fa-regular-400.woff2` from cdnjs into `assets/fontawesome/webfonts/`.
+
 ## Deployment
 Pushes to `main` automatically deploy to Cloudflare Pages.
 
