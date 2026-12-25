@@ -1022,7 +1022,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "X-Парк", en: "X-Park"},
         aliases: [],
-        neighbourhood: {uk: "Острів Муромець", en: "Muromets Island"}
+        neighbourhood: {uk: "острів Муромець", en: "Muromets Island"}
     },
     {
         id: "place-zakrevsky-trts",
