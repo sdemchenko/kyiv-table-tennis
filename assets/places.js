@@ -66,7 +66,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Спорткомплекс ДБК-3", en: "DBK-3 Sports Complex"},
         aliases: [],
         address: {uk: "вулиця Олега Афанаса, 1", en: "1 Oleha Afanasa Street"},
-        neighbourhood: {uk: "Відрадний", en: "Vidradnyi"}
+        neighbourhood: {uk: "Відрадний (Пост-Волинський)", en: "Vidradnyi (Post-Volynskyi)"}
     },
     {
         id: "place-dbk-4",
@@ -89,20 +89,21 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Гурман", en: "Gourmet"},
         aliases: ["Gurman", "Поділ"],
-        neighbourhood: {uk: "Поділ", en: "Podil"}
+        neighbourhood: {uk: "Поділ (підніжжя Юрковиці)", en: "Podil (foot of Yurkovytsia)"}
     },
     {
         id: "place-grand-prix",
         type: club,
         title: {uk: "Grand-Prix", en: "Grand-Prix"},
-        aliases: ["Гран-Прі", "ГранПрі"]
+        aliases: ["Гран-Прі", "ГранПрі"],
+        neighbourhood: {uk: "Центр (Паньківщина)", en: "Center (Pankivshchyna)"}
     },
     {
         id: "place-gymmaxx",
         type: club,
         title: {uk: "Gymmaxx", en: "Gymmaxx"},
         aliases: ["Джиммакс", "Джим макс"],
-        neighbourhood: {uk: "Новопечерські Липки", en: "Novopecherski Lypky"}
+        neighbourhood: {uk: "Звіринець (Новопечерські Липки)", en: "Zvirynets (Novopecherski Lypky)"}
     },
     {
         id: "place-himars",
@@ -115,7 +116,8 @@ window.PLACE_ALIASES = [
         id: "place-holosiiv",
         type: club,
         title: {uk: "Голосіїв", en: "Holosiïv"},
-        aliases: ["Holosiiv"]
+        aliases: ["Holosiiv"],
+        neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
     },
     {
         id: "place-holosiivsky-park",
@@ -181,7 +183,7 @@ window.PLACE_ALIASES = [
         title: {uk: "KUTT", en: "KUTT"},
         aliases: ["КУТТ", "Кут"],
         metro: [{station: "Kontraktova Ploshcha"}, {station: "Zoloti Vorota"}],
-        neighbourhood: {uk: "Львівська площа", en: "Lvivska Ploshcha"}
+        neighbourhood: {uk: "Кудрявець (Львівська площа)", en: "Kudriavets (Lvivska Ploshcha)"}
     },
     {
         id: "place-kyiv-mohyla-academy",
@@ -210,7 +212,8 @@ window.PLACE_ALIASES = [
         id: "place-master",
         type: club,
         title: {uk: "Мастер", en: "Master"},
-        aliases: ["Майстер"]
+        aliases: ["Майстер"],
+        neighbourhood: {uk: "Центр (Галицька площа)", en: "Center (Halytska Square)"}
     },
     {
         id: "place-nau-sports-complex",
@@ -239,7 +242,8 @@ window.PLACE_ALIASES = [
         id: "place-pechersk",
         type: club,
         title: {uk: "Печерськ", en: "Pechersk"},
-        aliases: ["Кловська", "Klovska"]
+        aliases: ["Кловська", "Klovska"],
+        neighbourhood: {uk: "Печерськ (Клов)", en: "Pechersk (Klov)"}
     },
     {
         id: "place-ping-pong-point",
@@ -324,7 +328,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Настільний теніс на Рудницького", en: "Table Tennis at Rudnytskoho"},
         aliases: [],
-        neighbourhood: {uk: "Теремки", en: "Teremky"}
+        neighbourhood: {uk: "Теремки-2", en: "Teremky-2"}
     },
     {
         id: "place-samosad",
@@ -338,7 +342,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "SC Gatne", en: "SC Gatne"},
         aliases: ["Гатне", "Hatne", "Sport Club Gatne", "Sports Club Gatne", "Спортклуб Gatne", "Спорт клуб Gatne"],
-        neighbourhood: {uk: "Гатне (біля м. Теремки)", en: "Hatne (near Teremky metro station)"}
+        neighbourhood: {uk: "Юрівка (біля Гатного)", en: "Yurivka (near Hatne)"}
     },
     {
         id: "place-setka-cup",
@@ -353,7 +357,8 @@ window.PLACE_ALIASES = [
         id: "place-solomyanka",
         type: club,
         title: {uk: "Соломʼянка", en: "Solomyanka"},
-        aliases: ["Солом'янка", "Solomianka", "Соломенка"]
+        aliases: ["Солом'янка", "Solomianka", "Соломенка"],
+        neighbourhood: {uk: "Солом'янка", en: "Solomyanka"}
     },
     {
         id: "place-spin-up",
@@ -390,7 +395,8 @@ window.PLACE_ALIASES = [
         id: "place-start",
         type: club,
         title: {uk: "Старт", en: "Start"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Шулявка / Лук'янівка (на межі)", en: "Shuliavka / Lukianivka (border)"}
     },
     {
         id: "place-telbin",
@@ -433,7 +439,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Tennis Room 5", en: "Tennis Room 5"},
         aliases: ["Теніс Рум 5"],
         metro: [{station: "Lukianivska", km: 1.7}],
-        neighbourhood: {uk: "Татарка", en: "Tatarka"}
+        neighbourhood: {uk: "Лук'янівка / Tatarka (на межі)", en: "Lukianivka / Tatarka (border)"}
     },
     {
         id: "place-tennis-room-6",
@@ -455,7 +461,8 @@ window.PLACE_ALIASES = [
         id: "place-teremky",
         type: club,
         title: {uk: "Teremky", en: "Teremky"},
-        aliases: ["Теремки"]
+        aliases: ["Теремки"],
+        neighbourhood: {uk: "Теремки", en: "Teremky"}
     },
     {
         id: "place-toni-tops",
