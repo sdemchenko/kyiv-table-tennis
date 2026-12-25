@@ -58,8 +58,6 @@ The summary is the place name; `.detail-body` holds `.place-address` (clubs), `.
   or left out for a place with no coordinates). The first item is the main station and replaces the automatic nearest one;
   the rest are hand-picked extras, usually on another line (hills make distance alone a poor guide).
   A place that hides its location (no coordinates) gets a Metro line only if it has `metro`.
-- `index.html` also holds a hidden, unmaintained `<table id="t_clubs">` for the 40+ mobile app (1.5 and older).
-  It must stay below the clubs section, because `getElementById('t_clubs')` has to return the section. Delete it after 2027-01-31.
 
 The `#training` section lists which clubs run group or professional training, and each of those clubs repeats it in its own card description.
 When a club gains or loses a training type, update both the list and the card (both languages).
