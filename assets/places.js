@@ -265,7 +265,8 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Podacha#9", en: "Podacha#9"},
         aliases: ["Подача 9"],
-        metro: [{station: "Pecherska"}, {station: "Palats Ukraina"}]
+        metro: [{station: "Pecherska"}, {station: "Palats Ukraina"}],
+        neighbourhood: {uk: "Печерськ", en: "Pechersk"}
     },
     {
         id: "place-podolskiy",
@@ -439,7 +440,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Tennis Room 5", en: "Tennis Room 5"},
         aliases: ["Теніс Рум 5"],
         metro: [{station: "Lukianivska", km: 1.7}],
-        neighbourhood: {uk: "Лук'янівка / Tatarka (на межі)", en: "Lukianivka / Tatarka (border)"}
+        neighbourhood: {uk: "Лук'янівка / Татарка (на межі)", en: "Lukianivka / Tatarka (border)"}
     },
     {
         id: "place-tennis-room-6",
