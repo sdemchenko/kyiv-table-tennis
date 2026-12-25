@@ -138,14 +138,14 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Гідропарк - біля пляжу \"Венеція\"", en: "Hydropark - near Venice Beach"},
         aliases: ["Гидропарк"],
-        neighbourhood: {uk: "Гідропарк", en: "Hydropark"}
+        neighbourhood: {uk: "Долобецький острів", en: "Dolobetskyi Island"}
     },
     {
         id: "place-hydropark-veterans",
         type: spot,
         title: {uk: "Гідропарк - за кортами великого тенісу", en: "Hydropark - behind lawn tennis courts"},
         aliases: ["ветеранський", "veterans", "Гидропарк"],
-        neighbourhood: {uk: "Гідропарк", en: "Hydropark"}
+        neighbourhood: {uk: "Венеційський острів", en: "Venetsiiskyi Island"}
     },
     {
         id: "place-kink",
@@ -880,7 +880,7 @@ window.PLACE_ALIASES = [
         title: {uk: "вулиця Лісківська, 30", en: "Liskivska Street, 30"},
         aliases: [],
         metro: [{station: "Lisova"}],
-        neighbourhood: {uk: "кінець Троєщини", en: "Far end of Troieshchyna"}
+        neighbourhood: {uk: "Троєщина (кінець)", en: "Far end of Troieshchyna"}
     },
     {
         id: "place-vulytsya-liskivska-5",
@@ -924,7 +924,7 @@ window.PLACE_ALIASES = [
         title: {uk: "вулиця Милославська, 41/15", en: "Myloslavska Street, 41/15"},
         aliases: [],
         metro: [{station: "Chernihivska"}],
-        neighbourhood: {uk: "кінець Троєщини", en: "Far end of Troieshchyna"}
+        neighbourhood: {uk: "Троєщина (кінець)", en: "Far end of Troieshchyna"}
     },
     {
         id: "place-vulytsya-obolonska-12",
@@ -1022,7 +1022,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "X-Парк", en: "X-Park"},
         aliases: [],
-        neighbourhood: {uk: "парк Муромець", en: "Muromets Park"}
+        neighbourhood: {uk: "Острів Муромець", en: "Muromets Island"}
     },
     {
         id: "place-zakrevsky-trts",
