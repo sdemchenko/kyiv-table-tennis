@@ -366,6 +366,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Spin Up", en: "Spin Up"},
         aliases: ["Спін Ап", "СпінАп", "SpinUp"],
+        neighbourhood: {uk: "Шулявка і Соломʼянка", en: "Shuliavka and Solomianka"},
         distanceKm: 5.1,
         metro: [{station: "Shuliavska", km: 0.8}, {station: "Vasylkivska", km: 1.8}]
     },
