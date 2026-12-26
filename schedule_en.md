@@ -108,6 +108,7 @@
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00 - 22:00. "KUTT". Ladder.
+  * December 26: ❌
 * 19:15 - 23:00. "Raketka". Match Play (Wed & Sat).
 
 <h3 id="sunday">Sunday</h3>
