@@ -551,7 +551,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Кафе \"Каштан\"", en: "\"Kashtan\" coffeehouse"},
         aliases: [],
-        neighbourhood: {uk: "Золоті ворота", en: "Zoloti Vorota"}
+        neighbourhood: {uk: "Центр (Золоті ворота)", en: "Center (Zoloti Vorota)"}
     },
     {
         id: "place-kurenivskyy-park",
