@@ -917,7 +917,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-mykilsko-slobidska-4b",
         type: spot,
         title: {uk: "вулиця Микільсько-Слобідська, 4Б", en: "Mykilsko-Slobidska Street, 4B"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-mykilsko-slobidska-63",
