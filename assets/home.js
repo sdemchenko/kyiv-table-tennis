@@ -412,7 +412,7 @@ function populatePlacesMap() {
 
 function getPlaceCardName($card) {
     const $summary = $card.children('summary').clone();
-    $summary.find('.place-distance, .place-tables').remove();
+    $summary.find('.place-distance, .place-tables, .place-neighbourhood-hint').remove();
     return $summary.text().trim();
 }
 
@@ -630,6 +630,8 @@ function configureNeighbourhoodInfo() {
 
         const $line = $('<p class="place-neighbourhood"></p>')
             .append($('<span class="place-label"></span>').text(label), document.createTextNode(' ' + name));
+        // The same name under the place name while the card is collapsed (CSS hides it when open).
+        $('<span class="place-neighbourhood-hint"></span>').text(name).appendTo($card.children('summary'));
         const $body = $card.children('.detail-body');
         const $address = $body.children('.place-address');
         if ($address.length) {
@@ -757,6 +759,8 @@ function configureNearestMetroInfo() {
             appendMetroStation($line, station, km, lang);
         });
 
+        // The same name under the place name while the card is collapsed (CSS hides it when open).
+        $('<span class="place-neighbourhood-hint"></span>').text(name).appendTo($card.children('summary'));
         const $body = $card.children('.detail-body');
         const $address = $body.children('.place-address');
         if ($address.length) {

@@ -446,6 +446,21 @@ details.place-card:not([open]) > summary {
     text-overflow: ellipsis;
 }
 
+/* The neighbourhood under the name of a collapsed card; an opened card shows it in its body. */
+.place-neighbourhood-hint {
+    display: block;
+    overflow: hidden;
+    padding-left: 1.1rem; /* under the name, past the chevron */
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.6;
+    text-overflow: ellipsis;
+}
+
+details.place-card[open] > summary .place-neighbourhood-hint {
+    display: none;
+}
+
 /* A subtle chevron instead of the heavy +/- icon, which is too loud in long lists. */
 details.place-card > summary::before,
 details.place-card[open] > summary::before {
