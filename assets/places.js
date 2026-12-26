@@ -608,7 +608,8 @@ window.PLACE_ALIASES = [
         id: "place-park-partyzanskoyi-slavy",
         type: spot,
         title: {uk: "Парк Партизанської Слави", en: "Partisan Glory Park"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Нова Дарниця", en: "Nova Darnytsia"}
     },
     {
         id: "place-park-peremoha-brovary",
