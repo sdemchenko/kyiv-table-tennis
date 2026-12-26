@@ -343,7 +343,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "SC Gatne", en: "SC Gatne"},
         aliases: ["Гатне", "Hatne", "Sport Club Gatne", "Sports Club Gatne", "Спортклуб Gatne", "Спорт клуб Gatne"],
-        neighbourhood: {uk: "Юрівка (біля Гатного)", en: "Yurivka (near Hatne)"}
+        neighbourhood: {uk: "Юрівка і Гатне", en: "Yurivka and Hatne"}
     },
     {
         id: "place-setka-cup",
