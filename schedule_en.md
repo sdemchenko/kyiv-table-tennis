@@ -116,6 +116,9 @@
 * 10:00 - 14:00. "Drahomanov University Sports Complex". Ladder.
   * December 27: ❌
 * 10:00 - 14:00, December 27. "Drahomanov University Sports Complex". Open Doubles Tournament. [Details](https://www.instagram.com/p/Dg-ZyEZtStn/).
+  * 10:00 — men's and women's singles
+  * 14:00 — doubles
+  * 17:00 — award ceremony for winners and medalists
 * 10:00. "Gourmet". 0-40 Ranked Tournament.
 * 10:00. "Raketka". Ranked Tournament.
   * December 27: 0-25
