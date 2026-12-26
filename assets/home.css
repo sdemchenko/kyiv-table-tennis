@@ -961,7 +961,7 @@ div#placeInfoOverlay {
     font-weight: 700;
     line-height: calc(1.35em - 1px); /* 1px shorter line = digit 0.5px higher */
     text-align: center;
-    vertical-align: 1.5px; /* 0.5px keeps the circle level with the text; +1px raises it */
+    vertical-align: 1px; /* 0.5px keeps the circle level with the text; +0.5px raises it a little */
 }
 
 .metro-badge + .metro-badge { margin-left: -0.1em; }
