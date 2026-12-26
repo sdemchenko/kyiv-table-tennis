@@ -141,6 +141,11 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://tabletennis.kyiv.ua/assets/kashtan/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://tabletennis.kyiv.ua/assets/kashtanova-8a/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
@@ -271,6 +276,11 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://tabletennis.kyiv.ua/assets/politechnichnyy-provulok/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://tabletennis.kyiv.ua/assets/quiks/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
@@ -287,6 +297,11 @@
     </url>
     <url>
         <loc>https://tabletennis.kyiv.ua/assets/reagan-42/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://tabletennis.kyiv.ua/assets/rudenka-14d/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -316,6 +331,11 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://tabletennis.kyiv.ua/assets/shukhevycha-30/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://tabletennis.kyiv.ua/assets/skver-heroyiv-sevastopolya/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
@@ -331,12 +351,17 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://tabletennis.kyiv.ua/assets/shukhevycha-30/</loc>
+        <loc>https://tabletennis.kyiv.ua/assets/sport-and-joy/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://tabletennis.kyiv.ua/assets/telbin/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://tabletennis.kyiv.ua/assets/tuluzy-6a/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -351,47 +376,22 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://tabletennis.kyiv.ua/assets/voskresensky-avenue-3/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://tabletennis.kyiv.ua/assets/zakrevskyi-49а/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://tabletennis.kyiv.ua/assets/rudenka-14d/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://tabletennis.kyiv.ua/assets/tuluzy-6a/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://tabletennis.kyiv.ua/assets/kashtan/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://tabletennis.kyiv.ua/assets/politechnichnyy-provulok/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://tabletennis.kyiv.ua/assets/sport-and-joy/</loc>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>https://tabletennis.kyiv.ua/assets/voskresenska-14d/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://tabletennis.kyiv.ua/assets/voskresenska-16b/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://tabletennis.kyiv.ua/assets/voskresensky-avenue-3/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://tabletennis.kyiv.ua/assets/zakrevskyi-49а/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
