@@ -530,7 +530,8 @@ window.PLACE_ALIASES = [
         id: "place-bulvar-verkhovnoyi-rady-19b",
         type: spot,
         title: {uk: "бульвар Верховної Ради, 19Б", en: "Verkhovnoi Rady Boulevard, 19B"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Соцмісто", en: "Sotsmisto"}
     },
     {
         id: "place-dniprovska-naberezhna-2",
