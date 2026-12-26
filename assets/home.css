@@ -965,7 +965,7 @@ div#placeInfoOverlay {
 }
 
 .metro-badge + .metro-badge { margin-left: -0.1em; }
-.metro-m1 { background-color: #d9302c; }
+.metro-m1 { background-color: #d9302c; padding-right: 0.05em; } /* the glyph "1" is visually right-heavy: nudge it left */
 .metro-m2 { background-color: #1e6fd0; }
 .metro-m3 { background-color: #2e9e44; }
 
