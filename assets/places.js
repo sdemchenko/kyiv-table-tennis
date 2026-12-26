@@ -979,7 +979,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-sverstyuka-10a",
         type: spot,
         title: {uk: "вулиця Сверстюка, 10А", en: "Sverstuka Street, 10A"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-tuluzy-6a",
