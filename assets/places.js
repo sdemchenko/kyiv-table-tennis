@@ -545,7 +545,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Галактика, ЖК", en: "Galaktyka, Residential Complex"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Masyv"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-kafe-kashtan",
@@ -871,21 +871,21 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Пантелеймона Куліша, 1", en: "Panteleimona Kulisha Street, 1"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Massif"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-panteleymona-kulisha-17",
         type: spot,
         title: {uk: "вулиця Пантелеймона Куліша, 17", en: "Panteleimona Kulisha Street, 17"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Masyv"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-panteleymona-kulisha-5b",
         type: spot,
         title: {uk: "вулиця Пантелеймона Куліша, 5Б", en: "Panteleimona Kulisha Street, 5B"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Massif"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-liskivska-30",
@@ -922,14 +922,14 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Микільсько-Слобідська, 63", en: "Mykilsko-Slobidska Street, 63"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Masyv"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-mykilsko-slobidska-6a",
         type: spot,
         title: {uk: "вулиця Микільсько-Слобідська, 6А", en: "Mykilsko-Slobidska Street, 6A"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Masyv"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-myloslavska-41-15",
@@ -951,7 +951,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Ованеса Туманяна, 8", en: "Ovanesa Tumanyana Street, 8"},
         aliases: [],
-        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Massif"}
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Neighborhood"}
     },
     {
         id: "place-vulytsya-rayduzhna-3",
