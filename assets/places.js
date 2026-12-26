@@ -44,7 +44,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Барліг", en: "Barlig"},
         aliases: ["Берлога"],
         address: {uk: "вулиця Івана Виговського, 10Ж", en: "Ivana Vyhovskoho Street, 10Ж"},
-        neighbourhood: {uk: "Виноградар (початок)", en: "Vynohradar (beginning)"}
+        neighbourhood: {uk: "Сирець (Сирецькі сади)", en: "Syrets (Syretski Sady)"}
     },
     {
         id: "place-breiks",
