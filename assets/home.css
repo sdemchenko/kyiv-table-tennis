@@ -949,16 +949,22 @@ div#placeInfoOverlay {
     color: var(--page-fg-color);
     border-color: var(--table-border-color);
 }
-.metro-dot {
+.metro-badge {
     display: inline-block;
-    width: 0.65em;
-    height: 0.65em;
+    box-sizing: border-box;
+    min-width: 1.35em;
+    height: 1.35em;
     margin-right: 0.3em;
-    border-radius: 50%;
+    border-radius: 0.7em;
+    color: #fff;
+    font-size: 0.8em;
+    font-weight: 700;
+    line-height: 1.35em;
+    text-align: center;
     vertical-align: baseline;
 }
 
-.metro-dot + .metro-dot { margin-left: -0.1em; }
+.metro-badge + .metro-badge { margin-left: -0.1em; }
 .metro-m1 { background-color: #d9302c; }
 .metro-m2 { background-color: #1e6fd0; }
 .metro-m3 { background-color: #2e9e44; }

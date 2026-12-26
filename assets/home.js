@@ -646,10 +646,10 @@ function configureNeighbourhoodInfo() {
  * Adds a "Metro: <nearest station>, ~<distance>" line to the body of every card that has coordinates.
  * The distance is a straight line, so it is shown as approximate. Stations come from assets/metro.js.
  */
-/** Appends "[line dots] Station, ~distance"; the dot colors are the metro line colors (M1, M2, M3). */
+/** Appends "[line badges] Station, ~distance"; the badge colors are the metro line colors (M1, M2, M3). */
 function appendMetroStation($line, station, km, lang) {
     for (const line of station.lines || []) {
-        $line.append($('<span class="metro-dot"></span>').addClass('metro-m' + line).attr('title', 'M' + line));
+        $line.append($('<span class="metro-badge"></span>').addClass('metro-m' + line).attr('title', 'M' + line).text(line));
     }
     $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
 }
