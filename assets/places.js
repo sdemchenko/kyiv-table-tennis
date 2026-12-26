@@ -500,7 +500,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Твоя подача", en: "Tvoya Podacha"},
         aliases: ["ВДНХ", "VDNH"],
         address: {uk: "32 павільйон ВДНГ", en: "Pavilion 32 of VDNG"},
-        neighbourhood: {uk: "Голосіїв (ВДНГ)", en: "Holosiiv (VDNG)"}
+        neighbourhood: {uk: "ВДНГ", en: "VDNG"}
     },
     {
         id: "place-vdng-urban-park",
