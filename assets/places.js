@@ -586,7 +586,8 @@ window.PLACE_ALIASES = [
         id: "place-park-kioto",
         type: spot,
         title: {uk: "Парк Кіото", en: "Kyoto Park"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Лісовий масив (м. Чернігівська)", en: "Lisovyi Neighborhood (Chernihivska metro station)"}
     },
     {
         id: "place-park-natalka",
