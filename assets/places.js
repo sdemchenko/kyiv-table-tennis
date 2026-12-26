@@ -841,7 +841,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Олеся Гончара, 55Б", en: "Olesia Honchara Street, 55-B"},
         aliases: [],
-        neighbourhood: {uk: "метро «Університет»", en: "Universytet metro station"}
+        neighbourhood: {uk: "Центр (метро «Університет»)", en: "Center (Universytet metro station)"}
     },
     {
         id: "place-vulytsya-hradynska-10",
