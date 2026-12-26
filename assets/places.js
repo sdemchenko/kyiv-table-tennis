@@ -213,7 +213,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Мастер", en: "Master"},
         aliases: ["Майстер"],
-        neighbourhood: {uk: "Центр (Галицька площа)", en: "City Center (Halytska Square)"}
+        neighbourhood: {uk: "Центр (Вокзальна / Галицька площа)", en: "City Center (Vokzalna / Halytska Square)"}
     },
     {
         id: "place-nau-sports-complex",
