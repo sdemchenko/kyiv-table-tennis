@@ -7,7 +7,7 @@ window.PLACE_ALIASES = [
         title: {uk: "21 Craft", en: "21 Craft"},
         aliases: ["21 крафт"],
         metro: [{station: "Lukianivska"}],
-        neighbourhood: {uk: "Центр (Цирк)", en: "Center (Circus)"}
+        neighbourhood: {uk: "Центр (Цирк)", en: "City Center (Circus)"}
     },
     {
         id: "place-5-element",
@@ -82,7 +82,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Спорткомплекс УДУ", en: "Drahomanov University Sports Complex"},
         aliases: ["Dragomanov", "Тургенєвська", "Тургеневская", "НПУ", "національний педагогічний університет Драгоманова",
             "український державний університет імені Михайла Драгоманова"],
-        neighbourhood: {uk: "Центр (Цирк)", en: "Center (Circus)"}
+        neighbourhood: {uk: "Центр (Цирк)", en: "City Center (Circus)"}
     },
     {
         id: "place-gourmet",
@@ -96,7 +96,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Grand-Prix", en: "Grand-Prix"},
         aliases: ["Гран-Прі", "ГранПрі"],
-        neighbourhood: {uk: "Центр (Паньківщина)", en: "Center (Pankivshchyna)"}
+        neighbourhood: {uk: "Центр (Паньківщина)", en: "City Center (Pankivshchyna)"}
     },
     {
         id: "place-gymmaxx",
@@ -183,7 +183,7 @@ window.PLACE_ALIASES = [
         title: {uk: "KUTT", en: "KUTT"},
         aliases: ["КУТТ", "Кут"],
         metro: [{station: "Kontraktova Ploshcha"}, {station: "Zoloti Vorota"}],
-        neighbourhood: {uk: "Кудрявець (Львівська площа)", en: "Kudriavets (Lvivska Ploshcha)"}
+        neighbourhood: {uk: "Центр (Львівська площа)", en: "City Center (Lvivska Ploshcha)"}
     },
     {
         id: "place-kyiv-mohyla-academy",
@@ -213,7 +213,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Мастер", en: "Master"},
         aliases: ["Майстер"],
-        neighbourhood: {uk: "Центр (Галицька площа)", en: "Center (Halytska Square)"}
+        neighbourhood: {uk: "Центр (Галицька площа)", en: "City Center (Halytska Square)"}
     },
     {
         id: "place-nau-sports-complex",
@@ -552,7 +552,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Кафе \"Каштан\"", en: "\"Kashtan\" coffeehouse"},
         aliases: [],
-        neighbourhood: {uk: "Центр (Золоті ворота)", en: "Center (Zoloti Vorota)"}
+        neighbourhood: {uk: "Центр (Золоті ворота)", en: "City Center (Zoloti Vorota)"}
     },
     {
         id: "place-kurenivskyy-park",
@@ -587,7 +587,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Парк Кіото", en: "Kyoto Park"},
         aliases: [],
-        neighbourhood: {uk: "Лісовий масив (м. Чернігівська)", en: "Lisovyi Neighborhood (Chernihivska metro station)"}
+        neighbourhood: {uk: "Лісовий масив (метро Чернігівська)", en: "Lisovyi Neighborhood (Chernihivska metro)"}
     },
     {
         id: "place-park-natalka",
@@ -623,7 +623,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Парк Перемога (Київ)", en: "Peremoha Park (Kyiv)"},
         aliases: [],
-        neighbourhood: {uk: "метро «Дарниця»", en: "Darnytsia metro station"}
+        neighbourhood: {uk: "метро Дарниця", en: "Darnytsia metro"}
     },
     {
         id: "place-park-sovky",
@@ -844,7 +844,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Олеся Гончара, 55Б", en: "Olesia Honchara Street, 55-B"},
         aliases: [],
-        neighbourhood: {uk: "Центр (метро «Університет»)", en: "Center (Universytet metro station)"}
+        neighbourhood: {uk: "Центр (метро Університет)", en: "City Center (Universytet metro)"}
     },
     {
         id: "place-vulytsya-hradynska-10",
