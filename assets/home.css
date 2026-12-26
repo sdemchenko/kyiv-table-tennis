@@ -457,6 +457,15 @@ details.place-card:not([open]) > summary {
     text-overflow: ellipsis;
 }
 
+/* Wide screens: on the name's line, after it (the row's ellipsis cuts the neighbourhood first). */
+@media (min-width: 651px) {
+    .place-neighbourhood-hint {
+        display: inline;
+        padding-left: 0;
+        margin-left: 0.6rem;
+    }
+}
+
 details.place-card[open] > summary .place-neighbourhood-hint {
     display: none;
 }
