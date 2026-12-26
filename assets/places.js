@@ -175,7 +175,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Колорит", en: "Kolorit"},
         aliases: [],
-        neighbourhood: {uk: "Дарницька площа", en: "Darnytska Ploshcha"}
+        neighbourhood: {uk: "Дарницька площа", en: "Darnytska Square"}
     },
     {
         id: "place-kutt",
@@ -183,7 +183,7 @@ window.PLACE_ALIASES = [
         title: {uk: "KUTT", en: "KUTT"},
         aliases: ["КУТТ", "Кут"],
         metro: [{station: "Kontraktova Ploshcha"}, {station: "Zoloti Vorota"}],
-        neighbourhood: {uk: "Центр (Львівська площа)", en: "City Center (Lvivska Ploshcha)"}
+        neighbourhood: {uk: "Центр (Львівська площа)", en: "City Center (Lvivska Square)"}
     },
     {
         id: "place-kyiv-mohyla-academy",
