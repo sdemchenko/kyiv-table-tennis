@@ -1010,7 +1010,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Януша Корчака, 23", en: "Yanusha Korchaka Street, 23"},
         aliases: [],
-        neighbourhood: {uk: "Дехтярі", en: "Dekhtiari"}
+        neighbourhood: {uk: "Нивки", en: "Nyvky"}
     },
     {
         id: "place-vulytsya-yanusha-korchaka-25",
