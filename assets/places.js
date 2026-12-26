@@ -870,7 +870,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-panteleymona-kulisha-1",
         type: spot,
         title: {uk: "вулиця Пантелеймона Куліша, 1", en: "Panteleimona Kulisha Street, 1"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Massif"}
     },
     {
         id: "place-vulytsya-panteleymona-kulisha-17",
@@ -883,7 +884,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-panteleymona-kulisha-5b",
         type: spot,
         title: {uk: "вулиця Пантелеймона Куліша, 5Б", en: "Panteleimona Kulisha Street, 5B"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Massif"}
     },
     {
         id: "place-vulytsya-liskivska-30",
@@ -948,7 +950,8 @@ window.PLACE_ALIASES = [
         id: "place-vulytsya-ovanesa-tumanyana-8",
         type: spot,
         title: {uk: "вулиця Ованеса Туманяна, 8", en: "Ovanesa Tumanyana Street, 8"},
-        aliases: []
+        aliases: [],
+        neighbourhood: {uk: "Лівобережний масив", en: "Livoberezhnyi Massif"}
     },
     {
         id: "place-vulytsya-rayduzhna-3",
