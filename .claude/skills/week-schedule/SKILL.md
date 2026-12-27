@@ -42,5 +42,5 @@ Source: `schedule.md` (Ukrainian) in the repo root. Read it fresh every time; it
 - Also copy the exact same text (without the code fence) to the clipboard via Bash: `pbcopy <<'EOF' ... EOF`.
   Say that it was copied.
 - After the block, say only that it was copied. Add a note only for a real problem (e.g. genuinely out-of-order times
-  in the source, i.e. a later time listed before an earlier one); otherwise no notes, and never explain what was dropped.
+  in the source, i.e. a later time listed before an earlier one); otherwise no notes.
   Do not edit `schedule.md`.
