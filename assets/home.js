@@ -648,10 +648,16 @@ function configureNeighbourhoodInfo() {
  */
 /** Appends "[line badges] Station, ~distance"; the badge colors are the metro line colors (M1, M2, M3). */
 function appendMetroStation($line, station, km, lang) {
+    // The badges and the first word of the name sit in one no-wrap span, so a line never breaks right after a badge.
+    const text = km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`;
+    const firstSpace = text.search(/\s/);
+    const $head = $('<span class="metro-head"></span>');
     for (const line of station.lines || []) {
-        $line.append($('<span class="metro-badge"></span>').addClass('metro-m' + line).attr('title', 'M' + line).text(line));
+        $head.append($('<span class="metro-badge"></span>').addClass('metro-m' + line).attr('title', 'M' + line).text(line));
     }
-    $line.append(document.createTextNode(km === null ? station[lang] : `${station[lang]}, ~${formatDistance(km)}`));
+    $head.append(document.createTextNode(firstSpace === -1 ? text : text.slice(0, firstSpace)));
+    $line.append($head);
+    if (firstSpace !== -1) $line.append(document.createTextNode(text.slice(firstSpace)));
 }
 
 /**
