@@ -964,6 +964,12 @@ div#placeInfoOverlay {
     vertical-align: 1px; /* 0.5px keeps the circle level with the text; +0.5px raises it a little */
 }
 
+@media (max-width: 650px) { /* mobile fonts sit the digit slightly higher: lower it ~0.15px */
+    .metro-badge {
+        line-height: calc(1.35em + 0.3px);
+    }
+}
+
 .metro-badge + .metro-badge { margin-left: -0.1em; }
 .metro-m1 { background-color: #d9302c; padding-right: 0.05em; } /* the glyph "1" is visually right-heavy: nudge it left */
 .metro-m2 { background-color: #1e6fd0; }
