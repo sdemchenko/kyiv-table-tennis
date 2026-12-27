@@ -492,7 +492,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Tviy Tennis", en: "Tviy Tennis"},
         aliases: ["Твій Теніс", "Варшавський квартал"],
-        metro: [{station: "Nyvky", km: 6.5}, {station: "Minska", km: 6.5}],
+        metro: [{station: "Syrets", km: 6.7}, {station: "Nyvky", km: 6.5}, {station: "Minska", km: 6.5}],
         neighbourhood: {uk: "Виноградар", en: "Vynohradar"}
     },
     {
