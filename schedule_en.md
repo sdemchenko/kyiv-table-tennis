@@ -31,7 +31,8 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
-* 13:00. "Quiks". 0-10 Ranked Tournament. Fee — ₴300.
+* 13:00. "Quiks". 0-10 Ranked Tournament.
+  * December 30: Fee — ₴300.
 * 16:30 - 19:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
