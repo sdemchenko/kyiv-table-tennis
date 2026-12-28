@@ -298,6 +298,12 @@ div.maps details {
     margin: 0.6rem 0 0;
 }
 
+.place-copy-link-fallback {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 0.4rem;
+}
+
 details.place-card.place-flash > summary {
     animation: place-flash 2.8s ease-out;
 }
@@ -926,29 +932,6 @@ div#placeInfoOverlay {
     margin-top: 0.2rem;
 }
 
-#placeLinkToast {
-    display: none;
-    position: fixed;
-    left: 50%;
-    bottom: 1rem;
-    transform: translateX(-50%);
-    z-index: 10001;
-    max-width: min(92vw, 520px);
-    padding: 0.7rem 1rem;
-    border-radius: 0.5rem;
-    background-color: var(--diff-added-bg);
-    color: var(--diff-added-fg);
-    border: 2px solid var(--diff-added-fg);
-    box-shadow: 0 4px 12px var(--box-shadow-color);
-    text-align: center;
-    font-weight: bold;
-}
-
-#placeLinkToast.failed {
-    background-color: var(--page-bg-color);
-    color: var(--page-fg-color);
-    border-color: var(--table-border-color);
-}
 .metro-badge {
     display: inline-block;
     box-sizing: border-box;

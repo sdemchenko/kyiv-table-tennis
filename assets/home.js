@@ -862,7 +862,8 @@ function configurePlaceCopyLinkButtons() {
 
     $(document).on('click', '.place-copy-link', function () {
         const url = makePlaceUrl($(this).attr('data-place-id'));
-        copyTextToClipboard(url).then(copied => showPlaceLinkToast(copied ? labels.copied : labels.copyFailed + ' ' + url, copied));
+        const $button = $(this);
+        copyTextToClipboard(url).then(copied => showCopyResult($button, copied, url, labels));
     });
 }
 
@@ -896,16 +897,23 @@ function fallbackCopyText(text) {
     }
 }
 
-function showPlaceLinkToast(message, success) {
-    const $toast = $('#placeLinkToast');
-    if (!$toast.length) return;
-
-    $toast.text(message).toggleClass('failed', !success).stop(true, true).fadeIn(250);
-
-    clearTimeout(window.placeLinkToastTimeout);
-    window.placeLinkToastTimeout = setTimeout(() => {
-        $toast.fadeOut(250);
-    }, success ? 2800 : 6000);
+// Feedback sits on the button itself; on failure the URL is shown next to it to copy by hand.
+function showCopyResult($button, copied, url, labels) {
+    const $row = $button.closest('.place-copy-link-row');
+    $row.find('.place-copy-link-fallback').remove();
+    clearTimeout($button.data('resetTimeout'));
+    if (copied) {
+        $button.text(labels.copied);
+    } else {
+        $button.text(labels.copyFailed);
+        $row.append($('<input type="text" readonly class="place-copy-link-fallback">').val(url));
+        $row.find('.place-copy-link-fallback').trigger('focus').trigger('select');
+    }
+    $button.data('resetTimeout', setTimeout(() => {
+        $button.text(labels.copyLink);
+        if (copied) return;
+        $row.find('.place-copy-link-fallback').remove();
+    }, copied ? 2000 : 8000));
 }
 
 /**
@@ -1063,14 +1071,14 @@ function getPlaceLinkLabels() {
             spot: 'майданчик',
             copyLink: '🔗 Копіювати посилання',
             copied: '✓ Посилання скопійовано',
-            copyFailed: 'Не вдалося скопіювати автоматично. Посилання:'
+            copyFailed: 'Не вдалося скопіювати'
         }
         : {
             club: 'club',
             spot: 'spot',
             copyLink: '🔗 Copy link',
             copied: '✓ Link copied',
-            copyFailed: 'Could not copy automatically. Link:'
+            copyFailed: 'Copy failed'
         };
 }
 
