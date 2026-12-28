@@ -588,7 +588,7 @@ function configureDistanceToCenter() {
         const lang = getCurrentLanguage();
         const direction = bearing === null ? '' : COMPASS_NAMES[lang][Math.round(bearing / 45) % 8];
 
-        $('<span class="place-distance" role="img"></span>')
+        $('<span class="place-distance" role="img" data-nosnippet></span>')
             .attr('aria-label', `${text} ${isUkrainian() ? 'від' : 'from'} ${name}` + (direction ? `, ${direction}` : ''))
             .attr('title', direction ? `${direction} ${isUkrainian() ? 'від' : 'of'} ${name}` : null)
             .append($('<span class="place-distance-km"></span>').text(text),
@@ -631,7 +631,7 @@ function configureNeighbourhoodInfo() {
         const $line = $('<p class="place-neighbourhood"></p>')
             .append($('<span class="place-label"></span>').text(label), document.createTextNode(' ' + name));
         // The same name under the place name while the card is collapsed (CSS hides it when open).
-        $('<span class="place-neighbourhood-hint"></span>').text(name).appendTo($card.children('summary'));
+        $('<span class="place-neighbourhood-hint" data-nosnippet></span>').text(name).appendTo($card.children('summary'));
         const $body = $card.children('.detail-body');
         const $address = $body.children('.place-address');
         if ($address.length) {
@@ -674,13 +674,13 @@ function configureTableCounts() {
         const numbers = (sentence?.[1].match(/\d+/g) || []).map(Number);
         if (!numbers.length) {
             // Keep the column: an empty slot, so that the distance of such a card lines up with the others.
-            $('<span class="place-tables empty" aria-hidden="true"></span>').prependTo($card.children('summary'));
+            $('<span class="place-tables empty" aria-hidden="true" data-nosnippet></span>').prependTo($card.children('summary'));
             return;
         }
         const min = Math.min(...numbers), max = Math.max(...numbers);
         const text = min === max ? String(min) : `${min}–${max}`;
 
-        $('<span class="place-tables" role="img"></span>')
+        $('<span class="place-tables" role="img" data-nosnippet></span>')
             .attr('aria-label', `${label}: ${text}`)
             .attr('title', `${label}: ${text}`)
             .append($('<span class="table-top"></span>').append($('<span></span>').text(text)))
@@ -766,7 +766,7 @@ function configureNearestMetroInfo() {
         });
 
         // The same name under the place name while the card is collapsed (CSS hides it when open).
-        $('<span class="place-neighbourhood-hint"></span>').text(name).appendTo($card.children('summary'));
+        $('<span class="place-neighbourhood-hint" data-nosnippet></span>').text(name).appendTo($card.children('summary'));
         const $body = $card.children('.detail-body');
         const $address = $body.children('.place-address');
         if ($address.length) {

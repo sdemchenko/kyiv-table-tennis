@@ -32,7 +32,7 @@ function renderChangelog(history) {
             .data('sha', entry.sha)
             .data('prevsha', prevSha)
             .data('date', entry.date)
-            .append(`<span class="date">${entry.date}</span>`)
+            .append(`<span class="date">${entry.date} </span>`)
             .append(document.createTextNode(entry.message));  // safe text append
         $changelog.append($('<li>').append($a));
     }

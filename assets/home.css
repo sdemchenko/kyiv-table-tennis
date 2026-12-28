@@ -664,7 +664,7 @@ details.place-card.place-unplayable > summary {
     font-family: monospace;
     font-size: 0.75rem;
     opacity: 0.9;
-    margin-right: 0.5rem;
+    margin-right: 0.05rem; /* the span ends with a space (a monospace one is ~0.45rem wide) */
 }
 
 /* START DIFF DIALOG */
