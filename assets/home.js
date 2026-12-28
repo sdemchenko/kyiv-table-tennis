@@ -653,7 +653,7 @@ function appendMetroStation($line, station, km, lang) {
     const firstSpace = text.search(/\s/);
     const $head = $('<span class="metro-head"></span>');
     for (const line of station.lines || []) {
-        $head.append($('<span class="metro-badge"></span>').addClass('metro-m' + line).attr('title', 'M' + line).text(line));
+        $head.append($('<span class="metro-badge"></span>').addClass('metro-m' + line).attr('title', 'M' + line).attr('data-line', line)); // the digit is drawn by CSS, so it is not copied with the name
     }
     $head.append(document.createTextNode(firstSpace === -1 ? text : text.slice(0, firstSpace)));
     $line.append($head);
