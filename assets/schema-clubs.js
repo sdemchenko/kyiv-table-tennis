@@ -20,6 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const descriptionEl = row.querySelector('.place-description');
         if (!name || !descriptionEl) return;
 
+        // The link holds just the street address; the text around it is notes (floor, entrance, building name).
+        const streetAddress = addressEl?.querySelector('a')?.textContent.trim().replace(/\s+/g, ' ') || '';
         addressEl?.querySelectorAll('.place-label').forEach((el) => el.remove());
         const addressRaw = addressEl ? addressEl.textContent.trim().replace(/\s+/g, ' ') : '';
 
@@ -72,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (addressRaw) {
             locationObj.address = {
                 '@type': 'PostalAddress',
-                streetAddress: addressRaw,
+                ...(streetAddress && { streetAddress }),
                 addressLocality: locality,
                 addressCountry: 'UA'
             };
