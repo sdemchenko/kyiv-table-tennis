@@ -47,7 +47,10 @@
 <h3 id="thursday">Thursday</h3>
 
 * 10:00 - 16:00. "Volia". Ladder.
+* 11:00, December 31. "Orion". Unranked Tournament for players who have never had a UTTF rating.
+* 11:00, December 31. "Orion". 0-40 Ranked Tournament.
 * 11:00 - 15:00. "Orion". Ladder.
+  * December 31: from 14:30 to 17:00
 * 17:00 - 19:30. "Drahomanov University Sports Complex". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:00. "Gourmet". Ladder.
@@ -57,7 +60,9 @@
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 19:00. "Orion". 0-50 Ranked Tournament.
+  * December 31: ❌
 * 19:00. "Orion". 0-15 Unranked Tournament.
+  * December 31: ❌
 * 19:15 - 23:00. "Raketka". Match Play (Mon & Thu).
 * 20:15. "Club 17". Tournament.
 
@@ -65,6 +70,7 @@
 
 * 10:00 - 16:00. "Volia". Ladder.
 * 11:00 - 15:00. "Orion". Ladder.
+  * January 1: ❌
 * 16:30 - 19:00. "Gourmet". Ladder.
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
