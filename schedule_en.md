@@ -59,6 +59,7 @@
 * 18:00. "Quiks". 0-15 Ranked Tournament.
   * December 31: the tournament will start at 16:00.
 * 18:30. "Volia". 0-45 Ranked Tournament.
+  * December 31: ❌
 * 19:00 - 22:00. "KUTT". Ladder.
 * 19:00 - 21:00. "Leader (Sports School)". Ladder (Tue, Thu, Sat).
 * 19:00. "Orion". 0-50 Ranked Tournament.
