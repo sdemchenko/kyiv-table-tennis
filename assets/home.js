@@ -805,19 +805,25 @@ function configurePlaceSearch() {
                 .filter(match => match.score > 0 && document.getElementById(match.place.id))
                 .sort((a, b) => b.score - a.score || a.place.title.localeCompare(b.place.title));
 
-            const results = matches
-                .slice(0, PLACE_SEARCH_MAX_RESULTS)
-                .map(match => ({
+            const shown = matches.slice(0, PLACE_SEARCH_MAX_RESULTS);
+            const results = [];
+
+            // Clubs, then spots (each by relevance); both headings always show, with the number of matches in the group.
+            [['club', labels.clubs], ['spot', labels.spots]].forEach(([type, heading]) => {
+                const total = matches.filter(match => match.place.type === type).length;
+                results.push({heading: `${heading} (${total})`});
+                shown.filter(match => match.place.type === type).forEach(match => results.push({
                     label: match.place.title,
                     value: match.place.title,
                     place: match.place
                 }));
+            });
 
             // Non-selectable note rows: nothing found, or some matches left out.
             if (!matches.length) {
                 results.push({note: labels.noResults});
-            } else if (matches.length > results.length) {
-                results.push({note: labels.someOmitted(results.length, matches.length)});
+            } else if (matches.length > shown.length) {
+                results.push({note: labels.someOmitted(shown.length, matches.length)});
             }
 
             response(results);
@@ -827,33 +833,52 @@ function configurePlaceSearch() {
         },
         select: function (event, ui) {
             event.preventDefault();
-            if (ui.item.note) return;
+            if (!ui.item.place) return;
             $search.val(ui.item.place.title);
             history.replaceState(null, '', '#' + ui.item.place.id);
             revealPlace(ui.item.place.id);
         },
         focus: function (event, ui) {
             event.preventDefault();
-            if (ui.item.note) return;
+            if (!ui.item.place) return;
             $search.val(ui.item.place.title);
         }
     }).autocomplete('instance')._renderItem = function (ul, item) {
+        // "ui-widget-header" rows are skipped by the menu: not focusable, not selectable.
+        if (item.heading) {
+            return $('<li class="ui-widget-header place-search-heading">').text(item.heading).appendTo(ul);
+        }
         if (item.note) {
-            return $('<li class="ui-state-disabled place-search-note">').text(item.note).appendTo(ul);
+            return $('<li class="ui-widget-header place-search-note">').text(item.note).appendTo(ul);
         }
 
         const place = item.place;
-        const typeLabel = place.type === 'club' ? labels.club : labels.spot;
-        const meta = [typeLabel, place.displayDetail].filter(Boolean).join(' — ');
+        const meta = place.displayDetail || '';
 
         return $('<li>')
             .append(
                 $('<div class="place-search-result">')
-                    .append($('<span class="place-search-result-title">').text(place.title))
+                    .append(highlightMatch($('<span class="place-search-result-title">'), place.title, $search.val()))
                     .append($('<span class="place-search-result-meta">').text(meta))
             )
             .appendTo(ul);
     };
+}
+
+/**
+ * Fills $element with the text, the first literal occurrence of the query wrapped in <mark>.
+ * Matches that only hold after normalization (accents, aliases, other fields) are left unmarked.
+ */
+function highlightMatch($element, text, query) {
+    const needle = String(query || '').trim().toLowerCase();
+    const lower = text.toLowerCase();
+    const index = needle && lower.length === text.length ? lower.indexOf(needle) : -1;
+    if (index < 0) return $element.text(text);
+    return $element.append(
+        document.createTextNode(text.slice(0, index)),
+        $('<mark>').text(text.slice(index, index + needle.length)),
+        document.createTextNode(text.slice(index + needle.length))
+    );
 }
 
 /**
@@ -1085,20 +1110,20 @@ function getCurrentLanguage() {
 function getPlaceLinkLabels() {
     return isUkrainian()
         ? {
-            club: 'клуб',
-            spot: 'майданчик',
             copyLink: '🔗 Копіювати посилання',
             copied: '✓ Посилання скопійовано',
             copyFailed: 'Не вдалося скопіювати',
+            clubs: 'Клуби',
+            spots: 'Майданчики',
             noResults: 'Нічого не знайдено — спробуйте інший запит',
             someOmitted: (shown, total) => `Показано ${shown} із ${total} — уточніть запит`
         }
         : {
-            club: 'club',
-            spot: 'spot',
             copyLink: '🔗 Copy link',
             copied: '✓ Link copied',
             copyFailed: 'Copy failed',
+            clubs: 'Clubs',
+            spots: 'Spots',
             noResults: 'Nothing found — try another query',
             someOmitted: (shown, total) => `Showing ${shown} of ${total} — refine your query`
         };

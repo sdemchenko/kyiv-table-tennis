@@ -390,11 +390,39 @@ details.place-card.place-flash > summary {
     overflow-wrap: anywhere;
 }
 
-.ui-autocomplete .place-search-note {
+.ui-autocomplete .place-search-note,
+.ui-autocomplete .place-search-heading {
     padding: 3px 1em 3px 0.4em;
     font-size: 0.85rem;
+    border: 0;
+    background: none;
+    color: var(--page-fg-color);
+}
+
+.ui-autocomplete .place-search-note {
+    padding-top: 0.7em;
     font-style: italic;
     opacity: 0.8;
+}
+
+.ui-autocomplete .place-search-heading {
+    /* Two rows: a blank one, then the text. */
+    padding-top: 1.4em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    opacity: 0.7;
+}
+
+.ui-autocomplete .place-search-heading:first-child {
+    padding-top: 0.7em;
+}
+
+.ui-autocomplete .place-search-result-title mark {
+    background: none;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 .ui-autocomplete .place-search-result-title {
