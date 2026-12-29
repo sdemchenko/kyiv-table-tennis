@@ -784,6 +784,8 @@ function configureNearestMetroInfo() {
 
 // How many matches the search dropdown lists; a note says when there are more.
 const PLACE_SEARCH_MAX_RESULTS = 12;
+// Shorter queries match only at the start of a word.
+const PLACE_SEARCH_MID_WORD_MIN_LENGTH = 4;
 
 function configurePlaceSearch() {
     const $search = $('#placeSearchInput');
@@ -873,7 +875,17 @@ function configurePlaceSearch() {
 function highlightMatch($element, text, query) {
     const needle = String(query || '').trim().toLowerCase();
     const lower = text.toLowerCase();
-    const index = needle && lower.length === text.length ? lower.indexOf(needle) : -1;
+    let index = -1;
+    if (needle && lower.length === text.length) {
+        // Prefer an occurrence at the start of a word; one inside a word only for longer queries.
+        for (let i = lower.indexOf(needle); i >= 0; i = lower.indexOf(needle, i + 1)) {
+            if (i === 0 || !/[\p{L}\p{N}]/u.test(lower[i - 1])) {
+                index = i;
+                break;
+            }
+        }
+        if (index < 0 && needle.length >= PLACE_SEARCH_MID_WORD_MIN_LENGTH) index = lower.indexOf(needle);
+    }
     if (index < 0) return $element.text(text);
     return $element.append(
         document.createTextNode(text.slice(0, index)),
@@ -1016,15 +1028,29 @@ function getPlaceMatchScore(place, normalizedQuery) {
     if (title.startsWith(normalizedQuery)) return 900;
     if (nameVariants.some(name => name.startsWith(normalizedQuery))) return 880;
 
-    if (title.includes(normalizedQuery)) return 800;
-    if (nameVariants.some(name => name.includes(normalizedQuery))) return 780;
+    // A query starting a word counts; one inside a word ("орі" in "територій") only from MID_WORD_MIN_LENGTH characters, and ranks lower.
+    const midWord = normalizedQuery.length >= PLACE_SEARCH_MID_WORD_MIN_LENGTH;
+    if (startsAWord(title, normalizedQuery)) return 800;
+    if (nameVariants.some(name => startsAWord(name, normalizedQuery))) return 780;
 
     if (detail.startsWith(normalizedQuery)) return 700;
-    if (detail.includes(normalizedQuery)) return 650;
+    if (startsAWord(detail, normalizedQuery)) return 650;
 
-    if (full.includes(normalizedQuery)) return 500;
+    if (startsAWord(full, normalizedQuery)) return 500;
+
+    if (midWord) {
+        if (title.includes(normalizedQuery)) return 450;
+        if (nameVariants.some(name => name.includes(normalizedQuery))) return 440;
+        if (detail.includes(normalizedQuery)) return 430;
+        if (full.includes(normalizedQuery)) return 400;
+    }
 
     return 0;
+}
+
+// Normalized text turns punctuation into spaces, so a word starts at the beginning or after a space.
+function startsAWord(normalizedText, normalizedQuery) {
+    return normalizedText.startsWith(normalizedQuery) || normalizedText.includes(' ' + normalizedQuery);
 }
 
 function getPlaceSearchTexts(place) {
