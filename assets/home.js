@@ -395,6 +395,7 @@ function populatePlacesMap() {
                 ...(matchedAlias?.keywords || [])
             ].filter(Boolean),
             displayDetail,
+            neighbourhood: matchedAlias?.neighbourhood?.[currentLang] || '',
             searchText: [
                 name,
                 $card.text(),
@@ -853,7 +854,7 @@ function configurePlaceSearch() {
         }
 
         const place = item.place;
-        const meta = place.displayDetail || '';
+        const meta = [place.neighbourhood, place.displayDetail].filter(Boolean).join(' — ');
 
         return $('<li>')
             .append(
