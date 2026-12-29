@@ -392,13 +392,14 @@ details.place-card.place-flash > summary {
 
 .ui-autocomplete .place-search-note,
 .ui-autocomplete .place-search-heading {
-    /* A shaded band, so it reads as a heading and not as a result. */
+    /* A shaded band with an accent line, so it reads as a heading and not as a result. */
     margin-top: 0.8em;
     padding: 5px 1em 4px 0.6em;
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     background: var(--th-bg-color);
+    border-bottom: 2px solid var(--a-fg-color);
 }
 
 .ui-autocomplete .place-search-heading:first-child {
