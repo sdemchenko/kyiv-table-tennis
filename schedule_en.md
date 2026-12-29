@@ -68,6 +68,7 @@
   * December 31: ❌
 * 19:15 - 23:00. "Raketka". Match Play (Mon & Thu).
 * 20:15. "Club 17". Tournament.
+  * December 31: ❌
 
 <h3 id="friday">Friday</h3>
 
