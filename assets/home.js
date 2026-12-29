@@ -781,6 +781,9 @@ function configureNearestMetroInfo() {
 // Place search (autocomplete) and the per-card "copy link" button
 // -----------------------------------------------------------------------------
 
+// How many matches the search dropdown lists; a note says when there are more.
+const PLACE_SEARCH_MAX_RESULTS = 12;
+
 function configurePlaceSearch() {
     const $search = $('#placeSearchInput');
     if (!$search.length || !$.ui || !$.ui.autocomplete) return;
@@ -797,16 +800,25 @@ function configurePlaceSearch() {
                 return;
             }
 
-            const results = searchablePlaces
+            const matches = searchablePlaces
                 .map(place => ({place, score: getPlaceMatchScore(place, query)}))
                 .filter(match => match.score > 0 && document.getElementById(match.place.id))
-                .sort((a, b) => b.score - a.score || a.place.title.localeCompare(b.place.title))
-                .slice(0, 12)
+                .sort((a, b) => b.score - a.score || a.place.title.localeCompare(b.place.title));
+
+            const results = matches
+                .slice(0, PLACE_SEARCH_MAX_RESULTS)
                 .map(match => ({
                     label: match.place.title,
                     value: match.place.title,
                     place: match.place
                 }));
+
+            // Non-selectable note rows: nothing found, or some matches left out.
+            if (!matches.length) {
+                results.push({note: labels.noResults});
+            } else if (matches.length > results.length) {
+                results.push({note: labels.someOmitted(results.length, matches.length)});
+            }
 
             response(results);
         },
@@ -815,15 +827,21 @@ function configurePlaceSearch() {
         },
         select: function (event, ui) {
             event.preventDefault();
+            if (ui.item.note) return;
             $search.val(ui.item.place.title);
             history.replaceState(null, '', '#' + ui.item.place.id);
             revealPlace(ui.item.place.id);
         },
         focus: function (event, ui) {
             event.preventDefault();
+            if (ui.item.note) return;
             $search.val(ui.item.place.title);
         }
     }).autocomplete('instance')._renderItem = function (ul, item) {
+        if (item.note) {
+            return $('<li class="ui-state-disabled place-search-note">').text(item.note).appendTo(ul);
+        }
+
         const place = item.place;
         const typeLabel = place.type === 'club' ? labels.club : labels.spot;
         const meta = [typeLabel, place.displayDetail].filter(Boolean).join(' — ');
@@ -1071,14 +1089,18 @@ function getPlaceLinkLabels() {
             spot: 'майданчик',
             copyLink: '🔗 Копіювати посилання',
             copied: '✓ Посилання скопійовано',
-            copyFailed: 'Не вдалося скопіювати'
+            copyFailed: 'Не вдалося скопіювати',
+            noResults: 'Нічого не знайдено — спробуйте інший запит',
+            someOmitted: (shown, total) => `Показано ${shown} із ${total} — уточніть запит`
         }
         : {
             club: 'club',
             spot: 'spot',
             copyLink: '🔗 Copy link',
             copied: '✓ Link copied',
-            copyFailed: 'Copy failed'
+            copyFailed: 'Copy failed',
+            noResults: 'Nothing found — try another query',
+            someOmitted: (shown, total) => `Showing ${shown} of ${total} — refine your query`
         };
 }
 

@@ -390,6 +390,13 @@ details.place-card.place-flash > summary {
     overflow-wrap: anywhere;
 }
 
+.ui-autocomplete .place-search-note {
+    padding: 3px 1em 3px 0.4em;
+    font-size: 0.85rem;
+    font-style: italic;
+    opacity: 0.8;
+}
+
 .ui-autocomplete .place-search-result-title {
     font-weight: bold;
 }
