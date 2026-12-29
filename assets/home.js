@@ -784,6 +784,8 @@ function configureNearestMetroInfo() {
 
 // How many matches the search dropdown lists; a note says when there are more.
 const PLACE_SEARCH_MAX_RESULTS = 12;
+// Of those, how many go to clubs when there are plenty of both clubs and spots.
+const PLACE_SEARCH_MAX_CLUBS = 8;
 // Shorter queries match only at the start of a word.
 const PLACE_SEARCH_MID_WORD_MIN_LENGTH = 4;
 
@@ -808,16 +810,12 @@ function configurePlaceSearch() {
                 .filter(match => match.score > 0 && document.getElementById(match.place.id))
                 .sort((a, b) => b.score - a.score || a.place.title.localeCompare(b.place.title));
 
-            // Share the slots fairly: each type gets half, and leftover slots of a short type go to the other.
+            // Clubs get most of the slots (they matter more than spots); leftover slots of a short type go to the other.
             const types = ['club', 'spot'];
             const byType = Object.fromEntries(types.map(type => [type, matches.filter(match => match.place.type === type)]));
-            const half = Math.floor(PLACE_SEARCH_MAX_RESULTS / 2);
-            const quota = {};
-            types.forEach((type, i) => {
-                const other = byType[types[1 - i]].length;
-                quota[type] = Math.min(byType[type].length,
-                    Math.max(half, PLACE_SEARCH_MAX_RESULTS - other));
-            });
+            const clubCount = Math.min(byType.club.length,
+                Math.max(PLACE_SEARCH_MAX_CLUBS, PLACE_SEARCH_MAX_RESULTS - byType.spot.length));
+            const quota = {club: clubCount, spot: Math.min(byType.spot.length, PLACE_SEARCH_MAX_RESULTS - clubCount)};
             const shown = types.flatMap(type => byType[type].slice(0, quota[type]));
             const results = [];
 
