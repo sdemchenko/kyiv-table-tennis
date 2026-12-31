@@ -117,16 +117,16 @@ window.PLACE_ALIASES = [
     {
         id: "place-holosiiv",
         type: club,
-        title: {uk: "Голосіїв", en: "Holosiïv"},
+        title: {uk: "Голосіїв", en: "Holosiiv"},
         aliases: ["Holosiiv", "Голосеево"],
         neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
     },
     {
         id: "place-holosiivsky-park",
         type: spot,
-        title: {uk: "Голосіївський парк", en: "Holosiïvsky Park"},
+        title: {uk: "Голосіївський парк", en: "Holosiivsky Park"},
         aliases: ["Голосеевский парк", "Рильського", "Holosiivsky Park"],
-        address: {uk: "Голосіївський парк", en: "Holosiïvsky Park"},
+        address: {uk: "Голосіївський парк", en: "Holosiivsky Park"},
         neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
     },
     {
