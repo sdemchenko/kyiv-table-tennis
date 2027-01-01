@@ -166,6 +166,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Манеж КМШВСМ", en: "KMShVSM Arena"},
         aliases: ["Легкоатлетичний манеж", "Track and Field Arena", "Athletics Arena", "Легкоатлетический манеж"],
+        metro: [{station: "Livoberezhna", km: 4.0}],
         neighbourhood: {uk: "Березняки", en: "Berezniaky"}
     },
     {
@@ -312,6 +313,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Ракетка", en: "Raketka"},
         aliases: [],
+        metro: [{station: "Livoberezhna", km: 4.0}],
         neighbourhood: {uk: "Березняки", en: "Berezniaky"}
     },
     {
@@ -333,6 +335,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "RSP", en: "RSP"},
         aliases: ["РСП", "Кіото", "Kioto", "Kyoto", "Киото"],
+        metro: [{station: "Lisova", km: 0.7}],
         neighbourhood: {uk: "Лісовий масив", en: "Lisovyi Masyv"}
     },
     {
@@ -537,7 +540,6 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Воля", en: "Volia"},
         aliases: ["Перова"],
-        metro: [{station: "Livoberezhna", km: 7}],
         neighbourhood: {uk: "Воскресенка", en: "Voskresenka"}
     },
     {
@@ -784,7 +786,6 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Sport & Joy", en: "Sport & Joy"},
         aliases: [],
-        metro: [{station: "Livoberezhna"}],
         neighbourhood: {uk: "Воскресенка", en: "Voskresenka"}
     },
     {
