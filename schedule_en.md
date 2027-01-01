@@ -111,8 +111,8 @@
 * 12:00 - 15:30. "Teremky". 0-15 Tournament. Pre-registration required.
 * 14:00, January 2. "Holosiiv". New Year Unranked Tournament. Pre-registration required. [Announcment](https://t.me/nastilnyi_tenis/6202).
 * 15:00. "DBK-4 Sports Complex". Ladder.
+* 15:00. "Orion". 0-50 Ranked Tournament.
 * 15:00. "Orion". 0-10 Ranked Tournament.
-* 15:00. "Orion". Junior Beginner Tournament.
 * 15:00. "Quiks". 0-10 Ranked Tournament.
 * 16:00 - 18:00. "Pechersk". Ladder.
 * 16:00 - 19:00. "Teremky". 0-5 Ranked Tournament. Pre-registration required.
@@ -137,8 +137,8 @@
 * 11:00. "Start". 0-100 Unranked Tournament.
 * 12:00 - 16:00. "Teremky". 0-30 Tournament. Pre-registration required.
 * 15:00. "Gourmet". 0-10 Ranked Tournament.
-* 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
+* 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
 * 16:00 - 20:00. "Teremky". 0-10 Ranked Tournament. Pre-registration required.
 * 18:00 - 22:30. "Volia". Ladder.
