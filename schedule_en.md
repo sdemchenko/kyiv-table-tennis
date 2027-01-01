@@ -37,7 +37,7 @@
 * 17:00 - 20:00. "Pechersk". Ladder.
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00. "Quiks". 0-25 Ranked Tournament.
-* 18:00 - 21:00. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
+* 18:00 - 21:30. "Teremky". 0-15 Ranked Tournament. Pre-registration required.
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:10. "Himars". 0-45 Ranked Tournament.
 * 19:00 - 22:00. "KUTT". Ladder.
@@ -113,6 +113,7 @@
 * 15:00. "Orion". Junior Beginner Tournament.
 * 15:00. "Quiks". 0-10 Ranked Tournament.
 * 16:00 - 18:00. "Pechersk". Ladder.
+* 16:00 - 19:00. "Teremky". 0-5 Ranked Tournament. Pre-registration required.
 * 18:00. "Gourmet". 0-15 Ranked Tournament.
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
@@ -137,6 +138,7 @@
 * 15:00. "Orion". 0-10 Ranked Tournament.
 * 15:00. "Orion". 0-50 Ranked Tournament.
 * 15:00. "Quiks". 0-5 Ranked Tournament.
+* 16:00 - 20:00. "Teremky". 0-10 Ranked Tournament. Pre-registration required.
 * 18:00 - 22:30. "Volia". Ladder.
 * 18:30 - 21:00. "Orion". Ladder.
 * 19:00. "Club 17". Tournament.
