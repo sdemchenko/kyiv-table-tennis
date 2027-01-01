@@ -74,6 +74,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Спорткомплекс ДБК-4", en: "DBK-4 Sports Complex"},
         aliases: [],
+        metro: [{station: "Minska", km: 3.2}],
         address: {uk: "вулиця Сімʼї Кульженків, 13", en: "13 Simi Kulzhenkiv Street"},
         neighbourhood: {uk: "Мінський масив", en: "Minskyi Masyv"}
     },
@@ -173,6 +174,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Настільний теніс у КНУБА", en: "Table Tennis at KNUBA"},
         aliases: ["Університет будівництва i архітектури", "Настольный теннис в КНУБА",
             "Университет строительства и архитектуры"],
+        metro: [{station: "Vokzalna", km: 3.5}],
         neighbourhood: {uk: "Соломʼянка", en: "Solomianka"}
     },
     {
@@ -227,6 +229,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Спорткомплекс НАУ", en: "NAU Sports Complex"},
         aliases: ["Авиационный университет", "Национальный авиационный университет"],
+        metro: [{station: "Shuliavska", km: 3.2}],
         neighbourhood: {uk: "Караваєві Дачі", en: "Karavaievi Dachi"}
     },
     {
@@ -250,6 +253,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Печерськ", en: "Pechersk"},
         aliases: ["Кловська", "Klovska", "Печерск", "Кловская"],
+        metro: [{station: "Pecherska", km: 0.2}],
         neighbourhood: {uk: "Печерськ (Клов)", en: "Pechersk (Klov)"}
     },
     {
@@ -366,6 +370,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Соломʼянка", en: "Solomyanka"},
         aliases: ["Солом'янка", "Solomianka", "Соломенка"],
+        metro: [{station: "Vokzalna", km: 3.2}],
         neighbourhood: {uk: "Солом'янка", en: "Solomyanka"}
     },
     {
@@ -515,6 +520,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Твоя подача", en: "Tvoya Podacha"},
         aliases: ["ВДНХ", "VDNH"],
+        metro: [{station: "Vystavkovyi Tsentr", km: 0.8}],
         address: {uk: "32 павільйон ВДНГ", en: "Pavilion 32 of VDNG"},
         neighbourhood: {uk: "ВДНГ", en: "VDNG"}
     },
