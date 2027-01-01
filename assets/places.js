@@ -6,7 +6,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "21 Craft", en: "21 Craft"},
         aliases: ["21 крафт"],
-        metro: [{station: "Lukianivska"}],
+        metro: [{station: "Lukianivska", km: 1.4}, {station: "Universytet", km: 1.6}, {station: "Vokzalna", km: 1.7}],
         neighbourhood: {uk: "Центр (Цирк)", en: "City Center (Circus)"}
     },
     {
@@ -231,7 +231,7 @@ window.PLACE_ALIASES = [
         title: {uk: "Спорткомплекс НАУ", en: "NAU Sports Complex"},
         aliases: ["Авиационный университет", "Национальный авиационный университет"],
         metro: [{station: "Shuliavska", km: 3.2}],
-        neighbourhood: {uk: "Караваєві Дачі", en: "Karavaievi Dachi"}
+        neighbourhood: {uk: "Відрадний", en: "Vidradnyi"}
     },
     {
         id: "place-orion",
@@ -422,6 +422,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Озеро Тельбін", en: "Tel'bin Lake"},
         aliases: ["Озеро Тельбин", "Telbin"],
+        metro: [{station: "Livoberezhna", km: 4.0}],
         neighbourhood: {uk: "Березняки", en: "Berezniaky"}
     },
     {
@@ -537,8 +538,9 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Урбан-парк ВДНГ", en: "VDNG Urban-Park"},
         aliases: ["ВДНХ", "VDNH"],
+        metro: [{station: "Vystavkovyi Tsentr", km: 0.8}],
         address: {uk: "ВДНГ", en: "VDNG"},
-        neighbourhood: {uk: "Голосіїв", en: "Holosiiv"}
+        neighbourhood: {uk: "ВДНГ", en: "VDNG"}
     },
     {
         id: "place-volia",
@@ -595,6 +597,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "Квітневий провулок, 1Б", en: "Kvitnevyy Lane, 1B"},
         aliases: ["Апрельский переулок, 1Б"],
+        metro: [{station: "Syrets", km: 6.5}, {station: "Nyvky", km: 6.5}, {station: "Minska", km: 6.5}],
         neighbourhood: {uk: "Виноградар", en: "Vynohradar"}
     },
     {
@@ -822,7 +825,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 61А", en: "Honoré de Balzac Street, 61A"},
         aliases: ["улица Оноре де Бальзака, 61А"],
-        metro: [{station: "Chernihivska"}],
+        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}],
         neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
@@ -830,7 +833,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Оноре де Бальзака, 63", en: "Honoré de Balzac Street, 63"},
         aliases: ["улица Оноре де Бальзака, 63"],
-        metro: [{station: "Chernihivska"}],
+        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}],
         neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
@@ -874,14 +877,14 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Олеся Гончара, 55Б", en: "Olesia Honchara Street, 55-B"},
         aliases: ["улица Олеся Гончара, 55Б"],
-        neighbourhood: {uk: "Центр (метро Університет)", en: "City Center (Universytet metro)"}
+        neighbourhood: {uk: "Центр (Цирк)", en: "City Center (Circus)"}
     },
     {
         id: "place-vulytsya-hradynska-10",
         type: spot,
         title: {uk: "вулиця Градинська, 10", en: "Hradynska Street, 10"},
         aliases: ["улица Градинская, 10"],
-        metro: [{station: "Chernihivska"}],
+        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}],
         neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
@@ -933,7 +936,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Лісківська, 5", en: "Liskivska Street, 5"},
         aliases: ["улица Лисковская, 5"],
-        metro: [{station: "Chernihivska"}],
+        metro: [{station: "Chernihivska", km: 7.6}, {station: "Pochaina", km: 10}],
         neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
@@ -941,7 +944,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Сержа Лифаря, 1А", en: "Serzha Lyfaria Street, 1A"},
         aliases: ["улица Сержа Лифаря, 1А"],
-        metro: [{station: "Chernihivska"}],
+        metro: [{station: "Chernihivska", km: 6.2}, {station: "Pochaina", km: 9.1}],
         neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
@@ -1063,7 +1066,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Миколи Закревського, 49А", en: "Mykoly Zakrevsky Street, 49A"},
         aliases: ["улица Николая Закревского, 49А"],
-        metro: [{station: "Chernihivska"}],
+        metro: [{station: "Chernihivska", km: 6.2}, {station: "Pochaina", km: 9.1}],
         neighbourhood: {uk: "Троєщина", en: "Troieshchyna"}
     },
     {
