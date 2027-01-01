@@ -292,7 +292,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Покоління", en: "Pokolinnia"},
         aliases: ["Поколение"],
-        metro: [{station: "Zhytomyrska", km: 6.5}],
+        metro: [{station: "Sviatoshyn", km: 4.5}],
         neighbourhood: {uk: "Микільська Борщагівка (швидкісний трамвай)", en: "Mykilska Borshchahivka (high-speed tram)"}
     },
     {
@@ -554,7 +554,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "бульвар Миколи Руденка, 14Д", en: "Mykoly Rudenka Boulevard, 14D"},
         aliases: ["бульвар Николая Руденко, 14Д"],
-        metro: [{station: "Zhytomyrska", km: 6.5}],
+        metro: [{station: "Sviatoshyn", km: 4.5}],
         neighbourhood: {uk: "Микільська Борщагівка (швидкісний трамвай)", en: "Mykilska Borshchahivka (high-speed tram)"}
     },
     {
