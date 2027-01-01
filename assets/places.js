@@ -553,7 +553,7 @@ window.PLACE_ALIASES = [
         title: {uk: "бульвар Миколи Руденка, 14Д", en: "Mykoly Rudenka Boulevard, 14D"},
         aliases: ["бульвар Николая Руденко, 14Д"],
         metro: [{station: "Zhytomyrska", km: 6.5}],
-        neighbourhood: {uk: "Борщагівка (швидкісний трамвай)", en: "Borshchahivka (high-speed tram)"}
+        neighbourhood: {uk: "Микільська Борщагівка (швидкісний трамвай)", en: "Mykilska Borshchahivka (high-speed tram)"}
     },
     {
         id: "place-bulvar-verkhovnoyi-rady-19b",
