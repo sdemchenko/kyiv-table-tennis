@@ -105,6 +105,7 @@
 * 10:30. "Tviy Tennis". 0-5 Unranked Tournament. Pre-registration required.
 * 11:00. "Quiks". 0-35 Ranked Tournament.
 * 11:10. "Himars". 0-100 Ranked Tournament.
+  * January 2: 0-50
 * 12:00 - 15:30. "Teremky". 0-15 Tournament. Pre-registration required.
 * 14:00, January 2. "Holosiiv". New Year Unranked Tournament. Pre-registration required. [Announcment](https://t.me/nastilnyi_tenis/6202).
 * 15:00. "DBK-4 Sports Complex". Ladder.
