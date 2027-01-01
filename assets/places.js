@@ -1024,6 +1024,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Тулузи, 6А", en: "Tuluzy Street, 6A"},
         aliases: ["улица Тулузы, 6А"],
+        metro: [{station: "Sviatoshyn", km: 6.3}],
         neighbourhood: {uk: "Совки", en: "Sovky"}
     },
     {
