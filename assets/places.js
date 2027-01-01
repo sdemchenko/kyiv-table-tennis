@@ -43,7 +43,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Барліг", en: "Barlig"},
         aliases: ["Берлога"],
-        metro: [{station: "Syrets", km: 3.2}],
+        metro: [{station: "Syrets", km: 3}],
         address: {uk: "вулиця Івана Виговського, 10Ж", en: "Ivana Vyhovskoho Street, 10Ж"},
         neighbourhood: {uk: "Сирець (Сирецькі сади)", en: "Syrets (Syretski Sady)"}
     },
