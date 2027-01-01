@@ -201,6 +201,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Лідер (КМП)", en: "Leader (RC)"},
         aliases: ["Лідер КМП", "Leader RC", "Lider", "Лидер"],
+        metro: [{station: "Minska", km: 7.1}, {station: "Nyvky", km: 7.2}, {station: "Syrets", km: 8.1}],
         address: {uk: "проспект Гонгадзе, 32Г", en: "32Г Honhadze Avenue"},
         neighbourhood: {uk: "Виноградар", en: "Vynohradar"}
     },
