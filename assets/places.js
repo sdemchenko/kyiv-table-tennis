@@ -292,6 +292,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Покоління", en: "Pokolinnia"},
         aliases: ["Поколение"],
+        metro: [{station: "Zhytomyrska", km: 6.5}],
         neighbourhood: {uk: "Микільська Борщагівка (швидкісний трамвай)", en: "Mykilska Borshchahivka (high-speed tram)"}
     },
     {
@@ -428,6 +429,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Tennis Room 1", en: "Tennis Room 1"},
         aliases: ["Теніс Рум 1", "Теннис Рум 1"],
+        metro: [{station: "Zhytomyrska", km: 9.6}],
         neighbourhood: {uk: "Софіївська Борщагівка", en: "Sofiivska Borshchahivka"}
     },
     {
@@ -435,6 +437,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Tennis Room 2", en: "Tennis Room 2"},
         aliases: ["Теніс Рум 2", "Теннис Рум 2"],
+        metro: [{station: "Akademmistechko", km: 8}, {station: "Teremky", km: 8.6}],
         neighbourhood: {uk: "Софіївська Борщагівка", en: "Sofiivska Borshchahivka"}
     },
     {
@@ -442,6 +445,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Tennis Room 3", en: "Tennis Room 3"},
         aliases: ["Теніс Рум 3", "Теннис Рум 3"],
+        metro: [{station: "Akademmistechko", km: 8.8}, {station: "Ipodrom", km: 12}],
         neighbourhood: {uk: "Софіївська Борщагівка", en: "Sofiivska Borshchahivka"}
     },
     {
@@ -548,6 +552,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "бульвар Миколи Руденка, 14Д", en: "Mykoly Rudenka Boulevard, 14D"},
         aliases: ["бульвар Николая Руденко, 14Д"],
+        metro: [{station: "Zhytomyrska", km: 6.5}],
         neighbourhood: {uk: "Борщагівка (швидкісний трамвай)", en: "Borshchahivka (high-speed tram)"}
     },
     {
@@ -891,6 +896,7 @@ window.PLACE_ALIASES = [
         type: spot,
         title: {uk: "вулиця Якуба Коласа, 5", en: "Yakuba Kolasa Street, 5"},
         aliases: ["улица Якуба Коласа, 5"],
+        metro: [{station: "Sviatoshyn", km: 3.4}],
         neighbourhood: {uk: "Микільська Борщагівка", en: "Mykilska Borshchahivka"}
     },
     {
