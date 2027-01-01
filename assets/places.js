@@ -210,6 +210,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Лідер (ДЮСШ)", en: "Leader (Sports School)"},
         aliases: ["Лідер ДЮСШ", "Leader Sports School", "Lider", "Лидер"],
+        metro: [{station: "Sviatoshyn", km: 3.4}],
         address: {uk: "вулиця Коласа, 15Б", en: "15B Kolasa Street"},
         neighbourhood: {uk: "Микільська Борщагівка", en: "Mykilska Borshchahivka"}
     },
