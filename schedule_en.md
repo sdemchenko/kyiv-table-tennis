@@ -82,6 +82,7 @@
 * 18:00 - 20:30. "Breiks". Ladder.
 * 18:00 - 20:30. "Himars". Match Play.
 * 18:00. "Quiks". 0-5 Ranked Tournament.
+  * January 1: ❌
 * 18:00. "Sports School #21". 0-100 Unranked Tournament, round-robin, best‑of‑five matches.
 * 18:00 - 21:00. "Teremky". 0-15 Tournament. Pre-registration required.
 * 18:00 - 22:30. "Volia". Ladder.
