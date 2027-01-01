@@ -299,6 +299,7 @@ window.PLACE_ALIASES = [
         type: club,
         title: {uk: "Pulse", en: "Pulse"},
         aliases: ["Пульс", "Палс"],
+        metro: [{station: "Vokzalna", km: 5.2}, {station: "Lukianivska", km: 6.2}, {station: "Kontraktova Ploshcha", km: 8.0}],
         neighbourhood: {uk: "Чоколівка", en: "Chokolivka"}
     },
     {
